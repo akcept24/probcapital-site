@@ -7,6 +7,7 @@
 //   - POST /api/contact        -> api/contact.js handler (unchanged)
 //   - sensitive paths (/.env, /.git, ...) -> api/notfound.js joke 404
 import { createServer } from "node:http";
+import healthHandler from "../api/health.js";
 import { createReadStream, existsSync, statSync } from "node:fs";
 import { extname, join, normalize } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -105,6 +106,8 @@ const server = createServer(async (req, res) => {
       res.statusCode = 404;
       return res.end("Not Found");
     }
+
+    if (path === "/api/health") return healthHandler(req, shimRes(res));
 
     if (path === "/api/contact") {
       if (!contactHandler) {

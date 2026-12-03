@@ -2,22 +2,6 @@
 export interface ElectronAPI {
   platform: string;
 
-  // Dialog
-  showOpenDialog: (opts: {
-    title?: string;
-    filters?: { name: string; extensions: string[] }[];
-    properties?: string[];
-  }) => Promise<string[]>;
-  showSaveDialog: (opts: {
-    title?: string;
-    defaultPath?: string;
-    filters?: { name: string; extensions: string[] }[];
-  }) => Promise<string | null>;
-
-  // File system
-  readFile: (path: string) => Promise<string>;
-  writeFile: (path: string, data: string) => Promise<void>;
-
   // Notifications
   showNotification: (title: string, body: string) => Promise<void>;
 

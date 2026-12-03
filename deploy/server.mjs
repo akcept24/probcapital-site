@@ -8,8 +8,9 @@
 //   - sensitive paths (/.env, /.git, ...) -> api/notfound.js joke 404
 import { createServer } from "node:http";
 import healthHandler from "../api/health.js";
-import { createReadStream, existsSync, statSync } from "node:fs";
-import { extname, join, normalize } from "node:path";
+import { createReadStream } from "node:fs";
+import { parseRequestTarget, publicFile } from "./request-path.mjs";
+import { extname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 
 const ROOT = join(fileURLToPath(new URL(".", import.meta.url)), "..");
@@ -86,15 +87,27 @@ function serveFile(res, filePath, cacheControl) {
   const ext = extname(filePath).toLowerCase();
   res.setHeader("Content-Type", MIME[ext] || "application/octet-stream");
   if (cacheControl) res.setHeader("Cache-Control", cacheControl);
-  createReadStream(filePath).pipe(res);
+  const stream = createReadStream(filePath);
+  stream.on("error", () => {
+    if (!res.headersSent) {
+      res.statusCode = 404;
+      return res.end("Not Found");
+    }
+    res.destroy();
+  });
+  res.on("close", () => stream.destroy());
+  stream.pipe(res);
 }
 
 const server = createServer(async (req, res) => {
   for (const [k, v] of Object.entries(HEADERS)) res.setHeader(k, v);
-  const url = new URL(req.url, "http://localhost");
-  const path = decodeURIComponent(url.pathname);
-
   try {
+    const requestTarget = parseRequestTarget(req.url);
+    if (!requestTarget) {
+      res.statusCode = 400;
+      return res.end("Bad Request");
+    }
+    const { url, pathname: path } = requestTarget;
     if (SENSITIVE.test(path)) {
       if (notfoundHandler) return await notfoundHandler(req, shimRes(res));
       res.statusCode = 404;
@@ -151,20 +164,19 @@ const server = createServer(async (req, res) => {
     // vercel.json rewrite: /security.txt -> /.well-known/security.txt
     const effectivePath = path === "/security.txt" ? "/.well-known/security.txt" : path;
 
-    const safePath = normalize(effectivePath).replace(/^(\.\.[/\\])+/, "");
-    const filePath = join(DIST, safePath);
-    if (filePath.startsWith(DIST) && existsSync(filePath) && statSync(filePath).isFile()) {
-      const cache = safePath.startsWith("/assets/")
+    const filePath = publicFile(DIST, effectivePath);
+    if (filePath) {
+      const cache = effectivePath.startsWith("/assets/")
         ? "public, max-age=31536000, immutable"
-        : safePath.endsWith("index.html")
+        : effectivePath.endsWith("index.html")
           ? "no-cache"
           : "public, max-age=3600";
       return serveFile(res, filePath, cache);
     }
 
     // SPA fallback
-    const indexPath = join(DIST, "index.html");
-    if (existsSync(indexPath)) return serveFile(res, indexPath, "no-cache");
+    const indexPath = publicFile(DIST, "/index.html");
+    if (indexPath) return serveFile(res, indexPath, "no-cache");
     res.statusCode = 404;
     return res.end("Not Found");
   } catch (e) {

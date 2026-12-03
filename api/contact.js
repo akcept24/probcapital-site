@@ -17,9 +17,33 @@ const MAX_MESSAGE = 5000;
 
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
 
-// ip -> array of submission timestamps (ms). Module scope = per-instance,
-// which is fine for a naive best-effort limit on serverless.
-const hitsByIp = new Map();
+// The site may run behind multiple ingress configurations. IP-based
+// fairness is best effort; a separate per-process cap bounds total work
+// and recipient notifications even when addresses vary.
+const GLOBAL_CAP = 120;
+const GLOBAL_WINDOW_MS = 15 * 60 * 1000;
+
+export function createContactLimiter() {
+  const hitsByIp = new Map();
+  let globalHits = [];
+  return (ip, now = Date.now()) => {
+    globalHits = globalHits.filter(t => now - t < GLOBAL_WINDOW_MS);
+    if (globalHits.length >= GLOBAL_CAP) return true;
+    const recent = (hitsByIp.get(ip) || []).filter(t => now - t < RATE_WINDOW_MS);
+    if (recent.length >= RATE_LIMIT) return true;
+    for (const [key, times] of hitsByIp) {
+      if (now - times.at(-1) >= RATE_WINDOW_MS) hitsByIp.delete(key);
+    }
+    // A positive admission is the only mutation that allocates key state:
+    // with the global quota there can be at most 480 live IP entries.
+    recent.push(now);
+    hitsByIp.set(ip, recent);
+    globalHits.push(now);
+    return false;
+  };
+}
+
+const isRateLimited = createContactLimiter();
 
 function clientIp(req) {
   // x-real-ip is set by Vercel's edge and cannot be spoofed by the client.
@@ -37,30 +61,12 @@ function clientIp(req) {
   return (req.socket && req.socket.remoteAddress) || "unknown";
 }
 
-function isRateLimited(ip) {
-  const now = Date.now();
-  const recent = (hitsByIp.get(ip) || []).filter((t) => now - t < RATE_WINDOW_MS);
-  if (recent.length >= RATE_LIMIT) {
-    hitsByIp.set(ip, recent);
-    return true;
-  }
-  recent.push(now);
-  hitsByIp.set(ip, recent);
-  // Opportunistic cleanup so the map cannot grow without bound.
-  if (hitsByIp.size > 5000) {
-    for (const [key, arr] of hitsByIp) {
-      if (arr.every((t) => now - t >= RATE_WINDOW_MS)) hitsByIp.delete(key);
-    }
-  }
-  return false;
-}
-
 const MAX_BODY_BYTES = 32 * 1024; // legit payloads are ≤ ~7 KB
 
 async function readJsonBody(req) {
   if (req.body !== undefined && req.body !== null) {
     if (typeof req.body === "string") {
-      if (req.body.length > MAX_BODY_BYTES) throw new Error("body_too_large");
+      if (Buffer.byteLength(req.body, "utf8") > MAX_BODY_BYTES) throw new Error("body_too_large");
       return JSON.parse(req.body);
     }
     if (typeof req.body === "object") return req.body;

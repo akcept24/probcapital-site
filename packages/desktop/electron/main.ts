@@ -1,7 +1,6 @@
-import { app, BrowserWindow, ipcMain, dialog, Notification } from "electron";
+import { app, BrowserWindow, ipcMain, Notification } from "electron";
 import { fileURLToPath } from "node:url";
 import path from "node:path";
-import fs from "node:fs/promises";
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 
 const isDev = process.env.NODE_ENV !== "production";
@@ -29,26 +28,6 @@ function createWindow() {
 }
 
 // --- IPC Handlers ---
-
-// Dialog
-ipcMain.handle("dialog:open", async (_, opts) => {
-  const result = await dialog.showOpenDialog(opts);
-  return result.canceled ? [] : result.filePaths;
-});
-
-ipcMain.handle("dialog:save", async (_, opts) => {
-  const result = await dialog.showSaveDialog(opts);
-  return result.canceled ? null : result.filePath;
-});
-
-// File system
-ipcMain.handle("fs:read", async (_, filePath: string) => {
-  return fs.readFile(filePath, "utf-8");
-});
-
-ipcMain.handle("fs:write", async (_, filePath: string, data: string) => {
-  await fs.writeFile(filePath, data, "utf-8");
-});
 
 // Notifications
 ipcMain.handle("notification:show", (_, title: string, body: string) => {

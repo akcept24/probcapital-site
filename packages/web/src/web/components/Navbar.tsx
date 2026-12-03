@@ -71,11 +71,11 @@ export default function Navbar({ sticky = false }: { sticky?: boolean }) {
         borderBottom: scrolled ? "1px solid rgba(255,255,255,0.06)" : "none",
       }}
     >
-      <div className="max-w-[1200px] mx-auto px-6 py-4 flex items-center justify-between">
+      <div className="max-w-[1320px] mx-auto px-5 lg:px-6 py-3 flex items-center justify-between gap-5">
 
         {/* Logo */}
         <a href="/" onClick={handleLogoClick} className="flex items-center gap-2 shrink-0">
-          <img src="/logo.png" alt="ProbCapital" className="w-9 h-9 rounded-lg object-cover" />
+          <img src="/logo.png" alt="" className="w-9 h-9 rounded-lg object-cover" />
           <span className="font-bold text-[17px] tracking-tight whitespace-nowrap">
             <span className="gold-text">Prob</span>
             <span className="text-[#F0F2FF]">Capital</span>
@@ -83,7 +83,7 @@ export default function Navbar({ sticky = false }: { sticky?: boolean }) {
         </a>
 
         {/* Desktop links — only at lg (1024px+) */}
-        <div className="hidden lg:flex items-center gap-6 xl:gap-8">
+        <div className="hidden xl:flex items-center min-w-0 gap-3 2xl:gap-5">
           {navItems.map((item) => (
             <button
               key={item.key}
@@ -131,7 +131,7 @@ export default function Navbar({ sticky = false }: { sticky?: boolean }) {
         </div>
 
         {/* Right side — only at lg (1024px+) */}
-        <div className="hidden lg:flex items-center gap-2 xl:gap-3 shrink-0">
+        <div className="hidden xl:flex items-center gap-2 shrink-0">
           {/* Lang switcher */}
           <div
             className="flex items-center rounded-lg overflow-hidden"
@@ -168,9 +168,11 @@ export default function Navbar({ sticky = false }: { sticky?: boolean }) {
 
         {/* Hamburger — shows below lg (< 1024px) */}
         <button
-          className="lg:hidden flex flex-col gap-1.5 p-2"
+          className="xl:hidden flex flex-col items-center justify-center gap-1.5 min-w-11 min-h-11"
           onClick={() => setMenuOpen(!menuOpen)}
-          aria-label="Menu"
+          aria-label={lang === "ru" ? "Меню" : "Menu"}
+          aria-expanded={menuOpen}
+          aria-controls="site-mobile-nav"
         >
           <span className="block w-5 h-0.5 bg-[#F0F2FF] transition-all duration-200"
             style={{ transform: menuOpen ? "rotate(45deg) translate(3px,3px)" : "none" }} />
@@ -183,7 +185,7 @@ export default function Navbar({ sticky = false }: { sticky?: boolean }) {
 
       {/* Mobile/Tablet menu — below lg */}
       {menuOpen && (
-        <div className="lg:hidden border-t border-white/5 bg-[#0F1117]">
+        <div id="site-mobile-nav" className="xl:hidden border-t border-white/5 bg-[#0F1117] max-h-[calc(100dvh-70px)] overflow-y-auto">
           <div className="max-w-[1200px] mx-auto px-6 py-5 flex flex-col gap-4">
 
             {/* Lang switcher */}

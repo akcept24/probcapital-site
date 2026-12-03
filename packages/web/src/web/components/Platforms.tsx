@@ -1,24 +1,23 @@
 import { useLang } from "../i18n/LangContext";
-import { TRIAL_SIGNUP_URL } from "../lib/links";
+import { FREE_TRIAL_URL } from "../lib/links";
 
 const labels = {
   en: {
     badge: "Proprietary Platform",
     h2_1: "Trade on",
     h2_2: "ProbTrader",
-    sub: "Our fully in-house built platform — designed from scratch for funded traders.",
+    sub: "Our web terminal brings together charts, order entry and account information for simulated trading.",
     built: "Built in-house",
-    built_sub: "No third-party platform dependencies.",
+    built_sub: "ProbCapital web terminal with TradingView charting.",
     features: [
-      { icon: "⚡", title: "Ultra-Low Latency", desc: "Sub-millisecond order execution. No requotes, no slippage on limit orders." },
-      { icon: "📊", title: "Advanced Charting", desc: "50+ indicators, multi-timeframe analysis, custom drawing tools built in." },
+      { icon: "⚡", title: "Order entry", desc: "Set position size and order type from the same trading workspace." },
+      { icon: "📊", title: "Advanced Charting", desc: "Switch timeframes and use the TradingView drawing and indicator tools." },
       { icon: "🛡️", title: "Risk Dashboard", desc: "Real-time drawdown meter, daily P&L, equity curve — all on one screen." },
-      { icon: "📱", title: "Mobile & Desktop", desc: "Full-featured on iOS, Android, Windows and Mac. One account, all devices." },
-      { icon: "🤖", title: "Algo Trading", desc: "Native EA support via our open API. Backtest, optimize and deploy directly." },
-      { icon: "🔔", title: "Smart Alerts", desc: "Price alerts, drawdown warnings, news events — push notifications in real time." },
+      { icon: "📱", title: "Web access", desc: "Open the terminal in your browser without installing a trading application." },
+      { icon: "🤖", title: "Positions and orders", desc: "Review positions, orders and trading history from the terminal." },
+      { icon: "🔔", title: "Order protection", desc: "The order panel includes fields for stop loss and take profit." },
     ],
     available: "Available on",
-    devices: ["iOS", "Android", "Windows", "macOS", "Web"],
     cta: "Try ProbTrader Free →",
     exclusive: "Exclusive to ProbCapital traders",
   },
@@ -26,19 +25,18 @@ const labels = {
     badge: "Собственная платформа",
     h2_1: "Торгуйте на",
     h2_2: "ProbTrader",
-    sub: "Наша собственная платформа, разработанная с нуля для финансируемых трейдеров.",
+    sub: "Графики, ордера и информация о счёте для симулированной торговли в одном веб-терминале.",
     built: "Собственная разработка",
-    built_sub: "Никаких сторонних зависимостей. Полный контроль.",
+    built_sub: "Веб-терминал ProbCapital с графиками TradingView.",
     features: [
-      { icon: "⚡", title: "Сверхбыстрое исполнение", desc: "Исполнение ордеров за миллисекунды. Без реквот и проскальзываний на лимитных ордерах." },
-      { icon: "📊", title: "Продвинутые графики", desc: "50+ индикаторов, мультитаймфреймный анализ, встроенные инструменты рисования." },
+      { icon: "⚡", title: "Ордера", desc: "Выберите размер позиции и тип ордера в рабочем пространстве терминала." },
+      { icon: "📊", title: "Продвинутые графики", desc: "Меняйте таймфреймы и используйте индикаторы и инструменты рисования TradingView." },
       { icon: "🛡️", title: "Риск-дашборд", desc: "Счётчик просадки в реальном времени, дневной P&L, кривая доходности — всё на одном экране." },
-      { icon: "📱", title: "Мобильная и десктоп", desc: "Полноценная работа на iOS, Android, Windows и Mac. Один аккаунт — все устройства." },
-      { icon: "🤖", title: "Алготрейдинг", desc: "Нативная поддержка советников через открытый API. Бэктест, оптимизация и запуск прямо из платформы." },
-      { icon: "🔔", title: "Умные уведомления", desc: "Ценовые алерты, предупреждения о просадке, новостные события — push-уведомления в реальном времени." },
+      { icon: "📱", title: "Веб-доступ", desc: "Откройте терминал в браузере без установки торгового приложения." },
+      { icon: "🤖", title: "Позиции и заявки", desc: "Просматривайте позиции, заявки и историю сделок в терминале." },
+      { icon: "🔔", title: "Защита позиции", desc: "В панели ордера доступны поля стоп-лосса и тейк-профита." },
     ],
     available: "Доступно на",
-    devices: ["iOS", "Android", "Windows", "macOS", "Web"],
     cta: "Попробовать бесплатно →",
     exclusive: "Доступно только трейдерам ProbCapital",
   },
@@ -110,20 +108,20 @@ export default function Platforms() {
                 <div className="w-3 h-3 rounded-full bg-[#FF5F57]" />
                 <div className="w-3 h-3 rounded-full bg-[#FEBC2E]" />
                 <div className="w-3 h-3 rounded-full bg-[#28C840]" />
-                <div className="mx-3 flex-1 rounded-md px-3 py-1 text-[11px] text-[#555A72]"
+                <div className="mx-1 sm:mx-3 min-w-0 truncate flex-1 rounded-md px-1 sm:px-3 py-1 text-[12px] text-[#A5AFC5]"
                   style={{ background: "rgba(255,255,255,0.04)", maxWidth: "240px" }}>
-                  app.probtrader.io
+                  app.probcapital.com
                 </div>
-                <div className="ml-auto flex items-center gap-1.5 text-[11px] text-[#555A72]">
+                <div className="ml-auto flex items-center gap-1.5 text-[12px] text-[#A5AFC5]">
                   <span className="w-1.5 h-1.5 rounded-full bg-[#00D4AA] pulse-gold" />
-                  Live
+                  {lang === "ru" ? "Иллюстрация · не рыночные данные" : "Illustration · not market data"}
                 </div>
               </div>
 
               {/* Chart area mockup */}
-              <div className="p-4 grid grid-cols-12 gap-3" style={{ minHeight: "220px" }}>
+              <div className="p-3 sm:p-4 grid grid-cols-12 gap-2 sm:gap-3" aria-hidden="true" style={{ minHeight: "220px" }}>
                 {/* Left sidebar */}
-                <div className="col-span-2 flex flex-col gap-2">
+                <div className="col-span-2 hidden md:flex flex-col gap-2">
                   {["EUR/USD", "GBP/USD", "XAU/USD", "BTC/USD", "NAS100"].map((sym, i) => (
                     <div key={sym} className="px-2 py-1.5 rounded-lg text-[10px] font-semibold transition-all"
                       style={{
@@ -137,7 +135,7 @@ export default function Platforms() {
                 </div>
 
                 {/* Main chart */}
-                <div className="col-span-7 rounded-xl relative overflow-hidden"
+                <div className="col-span-12 md:col-span-7 rounded-xl relative overflow-hidden"
                   style={{ background: "rgba(255,255,255,0.02)", border: "1px solid rgba(255,255,255,0.04)" }}>
                   {/* Candlestick simulation */}
                   <div className="absolute inset-0 flex items-end px-4 pb-4 gap-1.5">
@@ -167,7 +165,7 @@ export default function Platforms() {
                 </div>
 
                 {/* Right panel */}
-                <div className="col-span-3 flex flex-col gap-2">
+                <div className="col-span-3 hidden md:flex flex-col gap-2">
                   {/* Order form */}
                   <div className="rounded-xl p-3 flex-1"
                     style={{ background: "rgba(255,255,255,0.02)", border: "1px solid rgba(255,255,255,0.05)" }}>
@@ -208,22 +206,6 @@ export default function Platforms() {
             <span className="text-[12px] text-[#555A72]">{l.available}:</span>
             {[
               {
-                name: "iOS",
-                icon: <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
-              },
-              {
-                name: "Android",
-                icon: <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M17.523 15.341A5.53 5.53 0 0118 12.95v-1.4A5.55 5.55 0 0012.45 6H11.6A5.55 5.55 0 006 11.55v1.4a5.53 5.53 0 00.477 2.391L5.1 20.7l4.2-1.5a5.53 5.53 0 002.3.5h.8a5.53 5.53 0 002.3-.5l4.2 1.5-1.377-5.359zM9 13a1 1 0 110-2 1 1 0 010 2zm6 0a1 1 0 110-2 1 1 0 010 2zM6.5 7.5l1.5-3 3 1.5M17.5 7.5l-1.5-3-3 1.5"/></svg>
-              },
-              {
-                name: "Windows",
-                icon: <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M3 12V6.75l6-1.32v6.57H3zm17 0V4.5l-8 1.41V12h8zM3 13h6v6.57l-6-1.32V13zm17 0h-8v6.09L20 20.5V13z"/></svg>
-              },
-              {
-                name: "macOS",
-                icon: <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
-              },
-              {
                 name: "Web",
                 icon: <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10 15.3 15.3 0 01-4-10 15.3 15.3 0 014-10z"/></svg>
               },
@@ -255,7 +237,7 @@ export default function Platforms() {
 
         {/* CTA row */}
         <div className="flex justify-center">
-          <a href={TRIAL_SIGNUP_URL} target="_blank" rel="noopener noreferrer"
+          <a href={FREE_TRIAL_URL} target="_blank" rel="noopener noreferrer"
             className="gold-gradient text-[#0F1117] text-[15px] font-bold px-8 py-4 rounded-full hover:opacity-90 transition-opacity text-center"
             style={{ boxShadow: "0 8px 24px rgba(0,212,170,0.25)" }}>
             {l.cta}

@@ -83,7 +83,7 @@ export default function LivePayouts() {
           ].map((s, i) => (
             <div key={i} className="text-center py-6 rounded-2xl"
               style={{ background: "#1A1D27", border: "1px solid rgba(255,255,255,0.06)" }}>
-              <div className="num-serif gold-text mb-1" style={{ fontSize: "clamp(34px, 4.5vw, 52px)", fontWeight: 600, letterSpacing: "-0.02em" }}>
+              <div className="num-tabular gold-text mb-1" style={{ fontSize: "clamp(34px, 4.5vw, 52px)", fontWeight: 600, letterSpacing: "-0.02em" }}>
                 {s.v}
               </div>
               <div className="text-[12px] text-[#8A8FA8] uppercase tracking-wider font-medium px-2">{s.label}</div>

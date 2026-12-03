@@ -118,7 +118,7 @@ export default function Challenges() {
               <div className="mb-6">
                 <div className="text-[13px] text-[#8A8FA8] font-medium uppercase tracking-widest mb-2">{plan.name}</div>
                 <div className="flex items-end gap-2">
-                  <span className="font-black num-serif" style={{
+                  <span className="font-black num-tabular" style={{
                     fontSize: "52px", letterSpacing: "-0.03em", lineHeight: 1,
                     ...(plan.highlight
                       ? { background: "linear-gradient(135deg, #00D4AA, #00FFCC)", WebkitBackgroundClip: "text", WebkitTextFillColor: "transparent" }
@@ -195,7 +195,7 @@ export default function Challenges() {
           style={{ background: "rgba(255,255,255,0.015)", border: "1px solid rgba(255,255,255,0.04)" }}>
           {lang === "ru"
             ? "Все счета являются симулированными торговыми средами; реальный капитал не используется. Оценочный взнос оплачивается единовременно — подписки отсутствуют. Рибейт взноса выплачивается вместе с первой одобренной выплатой по результатам оценки при соблюдении всех условий программы. Выплаты производятся ProbCapital LLC из собственных операционных средств и требуют прохождения KYC-верификации. Прошлые результаты не гарантируют будущих. Цены указаны в USD и могут не включать применимые налоги."
-            : "All accounts are simulated trading environments; no real capital is deployed. Evaluation fees are one-time payments — no subscription. The fee rebate is applied with the first approved performance payout upon meeting all program conditions. Payouts are made by ProbCapital LLC from its own operating funds and require completed KYC verification. Past performance does not guarantee future results. Prices are in USD and may exclude applicable taxes."}
+            : "All accounts are simulated trading environments; no real capital is deployed. FX evaluation fees are one-time payments. The fee rebate is applied with the first approved performance payout upon meeting all program conditions. Payouts are made by ProbCapital LLC from its own operating funds and require completed KYC verification. Past performance does not guarantee future results. Prices are in USD and may exclude applicable taxes."}
         </div>
       </div>
     </section>

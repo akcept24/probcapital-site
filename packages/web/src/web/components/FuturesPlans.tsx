@@ -97,7 +97,7 @@ export default function FuturesPlans({ hideHeader = false }: { hideHeader?: bool
               <div className="text-[22px] font-bold text-[#F0F2FF]">{data.size}{data.oneStep ? ` · ${tr.fut_1step_suffix}` : ""}</div>
               <div className="text-[12px] text-[#8A8FA8] mb-3">{tr.fut_size_label}</div>
               <div className="flex items-end gap-2">
-                <span className="font-black num-serif" style={{
+                <span className="font-black num-tabular" style={{
                   fontSize: "52px", letterSpacing: "-0.03em", lineHeight: 1,
                   background: "linear-gradient(135deg, #00D4AA, #00FFCC)", WebkitBackgroundClip: "text", WebkitTextFillColor: "transparent",
                 }}>

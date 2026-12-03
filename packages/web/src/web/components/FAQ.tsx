@@ -47,7 +47,7 @@ export default function FAQ() {
             style={{ boxShadow: "0 8px 32px rgba(0,212,170,0.3)" }}>
             {tr.faq_cta}
           </a>
-          <p className="mt-3 text-[12px] text-[#555A72]">{tr.faq_micro}</p>
+          <p className="mt-3 text-[13px] text-[#A5AFC5]">{tr.faq_micro}</p>
         </div>
       </div>
     </section>

@@ -56,7 +56,6 @@ const sectionsEn = [
     title: "13. Third-Party Sub-Processors",
     text: `The following third-party service providers may process your personal data on our behalf under data processing agreements. This list may be updated as our service providers change.
 
-— Plisio: crypto payment processing for evaluation fees.
 — Other providers (for example identity verification, cloud hosting and platform analytics vendors) process data only under written data processing agreements and only for the purposes described in this policy.
 
 Where any sub-processor is located outside your jurisdiction, appropriate safeguards (including standard contractual clauses) are in place. For an up-to-date list, contact privacy@probcapital.com.`,
@@ -134,7 +133,6 @@ const sectionsRu = [
     title: "13. Субобработчики персональных данных",
     text: `Следующие сторонние поставщики услуг могут обрабатывать ваши персональные данные от нашего имени в рамках соглашений об обработке данных. Список может обновляться по мере изменения состава провайдеров.
 
-— Plisio: обработка криптоплатежей за оценочные взносы.
 — [KYC-провайдер — уточняется]: верификация личности и аутентификация документов.
 — [Хостинг-провайдер — уточняется]: облачная инфраструктура и хранение данных.
 — [Аналитический провайдер — уточняется]: аналитика использования платформы (без межсайтового отслеживания).

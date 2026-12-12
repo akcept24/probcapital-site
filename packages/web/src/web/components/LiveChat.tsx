@@ -8,7 +8,7 @@ export const OPEN_CHAT_EVENT = "probcapital:open-chat";
 
 const labels = {
   en: {
-    tooltip: "Live Support",
+    tooltip: "Contact support",
     close: "Close",
     title: "How can we help?",
     email: "Email us",
@@ -19,7 +19,7 @@ const labels = {
     open: "Open support panel",
   },
   ru: {
-    tooltip: "Онлайн поддержка",
+    tooltip: "Связаться с поддержкой",
     close: "Закрыть",
     title: "Чем мы можем помочь?",
     email: "Написать на email",
@@ -35,7 +35,7 @@ export default function LiveChat() {
   const [hovered, setHovered] = useState(false);
   const [open, setOpen] = useState(false);
   const { lang } = useLang();
-  const [, navigate] = useLocation();
+  const [location, navigate] = useLocation();
   const l = labels[lang];
 
   const toggle = () => setOpen((v) => !v);
@@ -53,7 +53,7 @@ export default function LiveChat() {
       {/* Support panel */}
       {open && (
         <div
-          className="w-[280px] rounded-2xl p-5 mb-1"
+          className="w-[min(280px,calc(100vw-48px))] rounded-2xl p-5 mb-1"
           style={{
             background: "#15181F",
             border: "1px solid rgba(0,212,170,0.25)",
@@ -105,16 +105,16 @@ export default function LiveChat() {
               </span>
             </a>
 
-            <button
+            {location !== "/contact" && <button
               onClick={() => { setOpen(false); navigate("/contact"); }}
               className="flex items-center gap-3 px-3 py-2.5 rounded-xl text-[13px] font-medium text-[#F0F2FF] transition-all text-left cursor-pointer"
               style={{ background: "rgba(255,255,255,0.04)", border: "1px solid rgba(255,255,255,0.08)" }}
               onMouseEnter={(e) => { e.currentTarget.style.borderColor = "rgba(0,212,170,0.4)"; }}
               onMouseLeave={(e) => { e.currentTarget.style.borderColor = "rgba(255,255,255,0.08)"; }}
             >
-              <span className="text-[#00D4AA] text-[16px] shrink-0">💬</span>
+              <Send size={16} className="text-[#00D4AA] shrink-0" aria-hidden="true" />
               <span>{l.contact}</span>
-            </button>
+            </button>}
           </div>
         </div>
       )}

@@ -11,8 +11,8 @@ export default function FuturesPage() {
   usePageHead({
     title: ru ? "Фьючерсы ProbCapital — фьючерсная оценка по подписке" : "ProbCapital Futures — Futures Evaluation by Subscription",
     description: ru
-      ? "Фьючерсная оценка ProbCapital по подписке: покупательная способность $25,000–$150,000 от $67/мес, цели 6% + 3%, уплаченный месячный взнос один раз засчитывается в счёт первой одобренной выплаты."
-      : "ProbCapital Futures evaluation by subscription: $25K–$150K buying power from $67/mo, 6% + 3% targets, the monthly fee paid rebated once with your first approved payout.",
+      ? "Фьючерсная оценка ProbCapital по подписке: покупательная способность $25,000–$150,000 от $67/мес, планы в один и два этапа, уплаченный месячный взнос один раз засчитывается в счёт первой одобренной выплаты."
+      : "ProbCapital Futures evaluation by subscription: $25K–$150K buying power from $67/mo, 1-Step and 2-Step options; the monthly fee paid rebated once with your first approved payout.",
     path: "/futures",
     lang,
   });
@@ -29,6 +29,7 @@ export default function FuturesPage() {
     { size: "$50,000", step1: "$3,000", step2: "$1,500", dll: "$1,500", trailing: "$2,500" },
     { size: "$100,000", step1: "$6,000", step2: "$3,000", dll: "$3,000", trailing: "$5,000" },
     { size: "$150,000", step1: "$9,000", step2: "$4,500", dll: "$4,500", trailing: "$7,500" },
+    { size: `$50,000 · ${tr.fut_1step_suffix}`, step1: "$4,000", step2: "—", dll: "$1,500", trailing: "$2,500" },
   ];
 
   const cmpRows = [
@@ -94,7 +95,7 @@ export default function FuturesPage() {
             {tr.fut_h2}
           </h2>
           <FuturesPlans hideHeader />
-          <p style={{ color: "#555A72", fontSize: "13px", textAlign: "center", marginTop: "4px" }}>
+          <p style={{ color: "#A5AFC5", fontSize: "13px", textAlign: "center", marginTop: "4px" }}>
             {tr.ts_most_fail}
           </p>
         </div>
@@ -137,7 +138,7 @@ export default function FuturesPage() {
                     `${tr.fut_dll} (3%)`,
                     ru ? "Трейлинг-лимит просадки (конец дня)" : "Trailing drawdown limit (EOD)",
                   ].map(h => (
-                    <th key={h} style={{ padding: "12px 20px", textAlign: "left", fontSize: "11px", color: "#555A72", textTransform: "uppercase", letterSpacing: "0.06em", fontWeight: 600 }}>{h}</th>
+                    <th key={h} style={{ padding: "12px 20px", textAlign: "left", fontSize: "12px", color: "#A5AFC5", textTransform: "uppercase", letterSpacing: "0.06em", fontWeight: 600 }}>{h}</th>
                   ))}
                 </tr>
               </thead>
@@ -156,9 +157,9 @@ export default function FuturesPage() {
           </div>
           <div style={{ padding: "16px 24px", borderTop: "1px solid rgba(255,255,255,0.05)", color: "#8A8FA8", fontSize: "13.5px", lineHeight: 1.7 }}>
             {tr.fut_mindays}: {tr.fut_mindays_value} · {tr.fut_timelimit}: {tr.fut_timelimit_value} · {tr.fut_split}: {tr.fut_split_value} · {tr.fut_leverage}: {tr.fut_leverage_value}
-            <div style={{ color: "#555A72", fontSize: "13px", marginTop: "6px" }}>{tr.risk_eod_note}</div>
-            <div style={{ color: "#555A72", fontSize: "13px", marginTop: "6px" }}>{tr.fut_consistency}</div>
-            <div style={{ color: "#555A72", fontSize: "13px", marginTop: "6px" }}>{tr.fut_onestep_note}</div>
+            <div style={{ color: "#A5AFC5", fontSize: "13px", marginTop: "6px" }}>{tr.risk_eod_note}</div>
+            <div style={{ color: "#A5AFC5", fontSize: "13px", marginTop: "6px" }}>{tr.fut_consistency}</div>
+            <div style={{ color: "#A5AFC5", fontSize: "13px", marginTop: "6px" }}>{tr.fut_onestep_note}</div>
           </div>
         </div>
 

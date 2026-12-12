@@ -7,9 +7,9 @@ const labels = {
     badge: "Earn More",
     h2_1: "Refer Traders.",
     h2_2: "Earn Commission.",
-    sub: "Join our affiliate program and earn up to 15% commission on every challenge sold through your link. No cap. Lifetime tracking.",
+    sub: "Join our affiliate program and earn up to 15% commission on every challenge sold through your link.",
     stat1: "15%", label1: "Commission per sale",
-    stat2: "30d", label2: "Cookie duration",
+    stat2: "30d", label2: "Referral cookie duration",
     stat3: "Weekly", label3: "Payout cadence",
     stat4: "∞", label4: "No earnings cap",
     point1: "Unique referral link + dashboard",
@@ -25,9 +25,9 @@ const labels = {
     badge: "Зарабатывайте больше",
     h2_1: "Приводите трейдеров.",
     h2_2: "Получайте комиссию.",
-    sub: "Присоединяйтесь к нашей партнёрской программе и получайте до 15% комиссии с каждого проданного по вашей ссылке челленджа. Без лимита. Пожизненное отслеживание.",
+    sub: "Присоединяйтесь к нашей партнёрской программе и получайте до 15% комиссии с каждого проданного по вашей ссылке челленджа. ",
     stat1: "15%", label1: "Комиссия с продажи",
-    stat2: "30д", label2: "Срок куки",
+    stat2: "30д", label2: "Срок реферальных cookie",
     stat3: "Еженедельно", label3: "Периодичность выплат",
     stat4: "∞", label4: "Без ограничений",
     point1: "Уникальная ссылка + дашборд",
@@ -49,7 +49,7 @@ export default function Affiliate() {
     <section className="py-12 px-6">
       <div className="max-w-[1200px] mx-auto">
         <div
-          className="rounded-3xl p-10 md:p-14 relative overflow-hidden"
+          className="rounded-3xl p-5 sm:p-8 md:p-12 relative overflow-hidden"
           style={{ background: "#1A1D27", border: "1px solid rgba(255,255,255,0.07)" }}
         >
           {/* BG accent */}
@@ -120,7 +120,7 @@ export default function Affiliate() {
                   onMouseEnter={e => { const el = e.currentTarget as HTMLElement; el.style.borderColor = "rgba(0,212,170,0.2)"; el.style.boxShadow = "0 0 20px rgba(0,212,170,0.06)"; }}
                   onMouseLeave={e => { const el = e.currentTarget as HTMLElement; el.style.borderColor = "rgba(255,255,255,0.06)"; el.style.boxShadow = "none"; }}
                 >
-                  <div className="num-serif gold-text leading-none" style={{ fontSize: "clamp(34px, 4.5vw, 52px)", fontWeight: 600, letterSpacing: "-0.03em", wordBreak: "break-all" }}>
+                  <div className="num-tabular gold-text leading-none" style={{ fontSize: "clamp(34px, 4.5vw, 52px)", fontWeight: 600, letterSpacing: "-0.03em", wordBreak: "break-all" }}>
                     {s.v}
                   </div>
                   <div className="text-[12px] text-[#8A8FA8] uppercase tracking-wider font-medium mt-3">{s.label}</div>

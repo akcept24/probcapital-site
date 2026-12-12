@@ -24,7 +24,7 @@ export default function Stats() {
           {stats.map((s, i) => (
             <div key={i} className="text-center px-2 py-2">
               <div
-                className="num-serif gold-text mb-1 leading-tight"
+                className="num-tabular gold-text mb-1 leading-tight"
                 style={{ fontSize: "clamp(32px, 3.8vw, 46px)", fontWeight: 600, letterSpacing: "-0.02em" }}
               >
                 {s.value}

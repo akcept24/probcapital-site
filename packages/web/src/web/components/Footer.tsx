@@ -161,7 +161,7 @@ export default function Footer() {
         <div style={{
           padding: "16px 24px", borderRadius: "14px", marginBottom: "28px",
           background: "rgba(0,212,170,0.03)", border: "1px solid rgba(0,212,170,0.1)",
-          fontSize: "11px", color: "#5A6880", lineHeight: 1.7,
+          fontSize: "12px", color: "#A5AFC5", lineHeight: 1.7,
         }}>
           <strong style={{ color: "#7A8499" }}>Probcapital LLC</strong>
           {ru

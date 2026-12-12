@@ -1,52 +1,141 @@
 .pc-home-hero {
-  background-size: cover;
-  background-position: center top;
+  --pc-accent: #48dfc1;
+  background: radial-gradient(ellipse at 80% 15%, #152529 0%, transparent 58%), #090e16;
+  color: #f5f8fd;
+  padding: clamp(36px, 5.2vw, 82px) clamp(20px, 4vw, 52px) clamp(34px, 5vw, 68px);
 }
-
-.pc-home-hero__shade {
-  position: absolute;
-  inset: 0;
-  background: linear-gradient(to right, rgba(6,10,16,0.97) 0%, rgba(6,10,16,0.88) 30%, rgba(6,10,16,0.5) 55%, rgba(6,10,16,0) 80%);
+.pc-home-hero__grid {
+  display: grid;
+  grid-template-columns: minmax(0, .95fr) minmax(0, 1.05fr);
+  grid-template-areas: "intro photo" "actions photo" "meta meta";
+  column-gap: clamp(24px, 4vw, 60px);
+  row-gap: 24px;
+  max-width: 1200px;
+  margin-inline: auto;
 }
-
-.pc-home-hero__content {
-  padding: clamp(50px, 8vw, 110px) 40px;
+.pc-home-hero__intro { grid-area: intro; align-self: end; }
+.pc-home-hero__eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0 0 17px;
+  color: #83ead5;
+  font-size: 11px;
+  letter-spacing: .085em;
+  font-weight: 700;
+  text-transform: uppercase;
 }
-
 .pc-home-hero__title {
-  font-size: clamp(34px, 5.6vw, 76px);
+  margin: 0;
+  font-size: clamp(36px, 5.2vw, 76px);
+  font-weight: 800;
+  letter-spacing: -.049em;
+  line-height: 1.035;
+  text-wrap: balance;
 }
-
-.pc-home-hero__disclosure {
-  color: rgba(255,255,255,0.35);
+.pc-home-hero__title span { color: var(--pc-accent); }
+.pc-home-hero__lead {
+  max-width: 45ch;
+  margin: 20px 0 0;
+  font-size: clamp(16px, 1.43vw, 20px);
+  line-height: 1.55;
+  color: #bdcbd8;
 }
-
-@media (max-width: 639px) {
-  .pc-home-hero {
-    --portrait-height: clamp(170px, 51vw, 265px);
-    /* Size from the viewport, never from the combined height of the copy. */
-    background-size: 126% auto;
-    background-position: right top;
-    background-repeat: no-repeat;
-  }
-
-  .pc-home-hero__shade {
-    background: linear-gradient(to bottom,
-      rgba(6,10,16,0.08) 0,
-      rgba(6,10,16,0) calc(var(--portrait-height) * 0.46),
-      #060a10 calc(var(--portrait-height) + 12px));
-    pointer-events: none;
-  }
-
-  .pc-home-hero__content {
-    padding: calc(var(--portrait-height) + 8px) clamp(20px, 5.4vw, 32px) 40px;
-  }
-
-  .pc-home-hero__title {
-    font-size: clamp(28px, 8vw, 42px);
-  }
-
-  .pc-home-hero__disclosure {
-    color: rgba(255,255,255,0.60);
-  }
+.pc-home-hero__lead strong { color: #f7fafd; white-space: nowrap; }
+.pc-home-hero__visual {
+  grid-area: photo;
+  min-width: 0;
+  align-self: center;
+  position: relative;
+  border: 1px solid #394b53;
+  border-radius: 20px;
+  overflow: hidden;
+  margin: 0;
+  background: #152331;
+  box-shadow: 0 22px 55px #03060f66;
 }
+.pc-home-hero__visual img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  object-position: 56% 43%;
+}
+.pc-home-hero__caption {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 4px 14px;
+  padding: 11px 15px;
+  background: #101922;
+  font-size: 13px;
+  color: #dce5ea;
+}
+.pc-home-hero__caption small { color: #9cadbb; font-size: 11px; }
+.pc-home-hero__actions { grid-area: actions; }
+.pc-home-hero__buttons { display: flex; flex-wrap: wrap; gap: 10px; }
+.pc-home-hero__button {
+  min-height: 46px;
+  padding: 9px 17px;
+  border: 1px solid transparent;
+  border-radius: 10px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-size: 14px;
+  font-weight: 700;
+  transition: background-color .18s ease, border-color .18s ease;
+  text-decoration: none;
+}
+.pc-home-hero__button svg, .pc-home-hero__eyebrow svg, .pc-home-hero__disclosure svg { flex: none; }
+.pc-home-hero__button--primary { background: var(--pc-accent); color: #05241f; }
+.pc-home-hero__button--primary:hover { background: #8ef7e1; }
+.pc-home-hero__button--secondary { border-color: #354350; color: #edf2fa; background: #121c27; }
+.pc-home-hero__button--secondary:hover { border-color: #71c9b7; background: #172930; }
+.pc-home-hero a:focus-visible { outline: 2px solid #a6ffed; outline-offset: 4px; }
+.pc-home-hero__trial, .pc-home-hero__company a {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  color: #81ead3;
+  line-height: 1.45;
+}
+.pc-home-hero__trial:hover, .pc-home-hero__company a:hover { text-decoration: underline; }
+.pc-home-hero__trial { margin-top: 15px; font-size: 13px; font-weight: 650; }
+.pc-home-hero__note { max-width: 62ch; margin: 5px 0 0; color: #a9b7c8; font-size: 12px; line-height: 1.55; }
+.pc-home-hero__meta {
+  grid-area: meta;
+  display: grid;
+  grid-template-columns: minmax(0, .95fr) minmax(0, 1.05fr);
+  gap: 16px 22px;
+  align-items: center;
+  border-top: 1px solid #27383f;
+  margin-top: 5px;
+  padding-top: 17px;
+}
+.pc-home-hero__company, .pc-home-hero__disclosure { display: flex; align-items: center; gap: 10px; }
+.pc-home-hero__company strong { display: block; font-size: 13px; }
+.pc-home-hero__company a { font-size: 12px; }
+.pc-home-hero__disclosure { margin: 0; color: #a9b7c8; font-size: 12px; line-height: 1.48; }
+.pc-home-hero__disclosure svg { color: #79deca; }
+
+.pc-home-hero__company .pc-feature-icon { width: 36px; height: 36px; border-radius: 8px; }
+.pc-home-hero__company .pc-feature-icon > svg { width: 18px; height: 18px; }
+
+@media (max-width: 767px) {
+  .pc-home-hero { padding-top: 27px; }
+  .pc-home-hero__grid { grid-template-columns: minmax(0, 1fr); grid-template-areas: "intro" "photo" "actions" "meta"; gap: 18px; }
+  .pc-home-hero__title { font-size: clamp(32px, 8.65vw, 56px); text-wrap: pretty; }
+  .pc-home-hero__eyebrow { margin-bottom: 12px; }
+  .pc-home-hero__lead { margin-top: 11px; }
+  .pc-home-hero__visual { border-radius: 14px; }
+  .pc-home-hero__visual img { aspect-ratio: 1.8; object-position: 57% 18%; }
+  .pc-home-hero__caption { padding: 6px 10px; font-size: 12px; }
+  .pc-home-hero__buttons { gap: 8px; }
+  .pc-home-hero__button { padding-inline: 12px; font-size: 13px; }
+  .pc-home-hero__meta { grid-template-columns: minmax(0, 1fr); }
+}
+@media (prefers-reduced-motion: reduce) { .pc-home-hero__button { transition: none; } }

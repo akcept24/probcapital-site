@@ -1,46 +1,9 @@
 import { useLang } from "../i18n/LangContext";
 
-/* SVG icons */
-const IconVPS = () => (
-  <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
-    <rect x="2" y="3" width="20" height="7" rx="2" stroke="#00D4AA" strokeWidth="1.5"/>
-    <rect x="2" y="14" width="20" height="7" rx="2" stroke="#00D4AA" strokeWidth="1.5"/>
-    <circle cx="6" cy="6.5" r="1" fill="#00D4AA"/><circle cx="9" cy="6.5" r="1" fill="#00D4AA"/>
-    <circle cx="6" cy="17.5" r="1" fill="#00D4AA"/><circle cx="9" cy="17.5" r="1" fill="#00D4AA"/>
-  </svg>
-);
-const IconLatency = () => (
-  <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
-    <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z" stroke="#00D4AA" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"/>
-  </svg>
-);
-const IconRisk = () => (
-  <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
-    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" stroke="#00D4AA" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"/>
-    <path d="M9 12l2 2 4-4" stroke="#00D4AA" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"/>
-  </svg>
-);
-const IconDash = () => (
-  <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
-    <rect x="2" y="3" width="20" height="14" rx="2" stroke="#00D4AA" strokeWidth="1.5"/>
-    <path d="M8 21h8M12 17v4" stroke="#00D4AA" strokeWidth="1.5" strokeLinecap="round"/>
-    <path d="M7 10l3-3 2 2 3-3 2 1" stroke="#00D4AA" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"/>
-  </svg>
-);
-const IconAI = () => (
-  <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
-    <circle cx="12" cy="12" r="3" stroke="#00D4AA" strokeWidth="1.5"/>
-    <path d="M12 2v3M12 19v3M4.22 4.22l2.12 2.12M17.66 17.66l2.12 2.12M2 12h3M19 12h3M4.22 19.78l2.12-2.12M17.66 6.34l2.12-2.12" stroke="#00D4AA" strokeWidth="1.5" strokeLinecap="round"/>
-  </svg>
-);
-const IconGlobe = () => (
-  <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
-    <circle cx="12" cy="12" r="9" stroke="#00D4AA" strokeWidth="1.5"/>
-    <path d="M12 3c0 0-4 3.5-4 9s4 9 4 9M12 3c0 0 4 3.5 4 9s-4 9-4 9M3 12h18" stroke="#00D4AA" strokeWidth="1.5"/>
-  </svg>
-);
+import { Server, Zap, ShieldCheck, ChartNoAxesCombined, ScanLine, Globe2 } from "lucide-react";
+import { SectionIcon } from "./SectionIcon";
 
-const icons = [<IconVPS />, <IconLatency />, <IconRisk />, <IconDash />, <IconAI />, <IconGlobe />];
+const icons = [Server, Zap, ShieldCheck, ChartNoAxesCombined, ScanLine, Globe2];
 
 export default function Features() {
   const { tr, lang } = useLang();
@@ -183,13 +146,7 @@ export default function Features() {
                 el.style.transform = "none";
               }}>
               <div style={{ display: "flex", alignItems: "flex-start", justifyContent: "space-between", marginBottom: "18px" }}>
-                <div style={{
-                  width: "44px", height: "44px", borderRadius: "12px",
-                  display: "flex", alignItems: "center", justifyContent: "center",
-                  background: "rgba(0,212,170,0.08)", border: "1px solid rgba(0,212,170,0.15)",
-                }}>
-                  {icons[i]}
-                </div>
+                <SectionIcon icon={icons[i]} />
                 <span style={{
                   fontSize: "10px", fontWeight: 700, padding: "3px 10px", borderRadius: "100px",
                   background: "rgba(0,212,170,0.08)", color: "#00D4AA",

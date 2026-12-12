@@ -1,0 +1,13 @@
+.pc-feature-icon {
+  display: inline-grid;
+  place-items: center;
+  flex: none;
+  width: 44px;
+  height: 44px;
+  border-radius: 11px;
+  color: #66e5ca;
+  border: 1px solid #3ad6b649;
+  background: linear-gradient(145deg, #42d9ba21, #42d9ba08);
+  box-shadow: inset 0 1px 0 #d8fff813;
+}
+.pc-feature-icon > svg { width: 21px; height: 21px; stroke-width: 1.65; }

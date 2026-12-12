@@ -1,6 +1,9 @@
 import { useLang } from "../i18n/LangContext";
 import { TRIAL_SIGNUP_URL } from "../lib/links";
 
+import { Zap, ChartCandlestick, ShieldCheck, MonitorSmartphone, Bot, Bell } from "lucide-react";
+import { SectionIcon } from "./SectionIcon";
+
 const labels = {
   en: {
     badge: "Proprietary Platform",
@@ -10,12 +13,12 @@ const labels = {
     built: "Built in-house",
     built_sub: "No third-party platform dependencies.",
     features: [
-      { icon: "⚡", title: "Ultra-Low Latency", desc: "Sub-millisecond order execution. No requotes, no slippage on limit orders." },
-      { icon: "📊", title: "Advanced Charting", desc: "50+ indicators, multi-timeframe analysis, custom drawing tools built in." },
-      { icon: "🛡️", title: "Risk Dashboard", desc: "Real-time drawdown meter, daily P&L, equity curve — all on one screen." },
-      { icon: "📱", title: "Mobile & Desktop", desc: "Full-featured on iOS, Android, Windows and Mac. One account, all devices." },
-      { icon: "🤖", title: "Algo Trading", desc: "Native EA support via our open API. Backtest, optimize and deploy directly." },
-      { icon: "🔔", title: "Smart Alerts", desc: "Price alerts, drawdown warnings, news events — push notifications in real time." },
+      { icon: Zap, title: "Ultra-Low Latency", desc: "Sub-millisecond order execution. No requotes, no slippage on limit orders." },
+      { icon: ChartCandlestick, title: "Advanced Charting", desc: "50+ indicators, multi-timeframe analysis, custom drawing tools built in." },
+      { icon: ShieldCheck, title: "Risk Dashboard", desc: "Real-time drawdown meter, daily P&L, equity curve — all on one screen." },
+      { icon: MonitorSmartphone, title: "Mobile & Desktop", desc: "Full-featured on iOS, Android, Windows and Mac. One account, all devices." },
+      { icon: Bot, title: "Algo Trading", desc: "Native EA support via our open API. Backtest, optimize and deploy directly." },
+      { icon: Bell, title: "Smart Alerts", desc: "Price alerts, drawdown warnings, news events — push notifications in real time." },
     ],
     available: "Available on",
     devices: ["iOS", "Android", "Windows", "macOS", "Web"],
@@ -30,12 +33,12 @@ const labels = {
     built: "Собственная разработка",
     built_sub: "Никаких сторонних зависимостей. Полный контроль.",
     features: [
-      { icon: "⚡", title: "Сверхбыстрое исполнение", desc: "Исполнение ордеров за миллисекунды. Без реквот и проскальзываний на лимитных ордерах." },
-      { icon: "📊", title: "Продвинутые графики", desc: "50+ индикаторов, мультитаймфреймный анализ, встроенные инструменты рисования." },
-      { icon: "🛡️", title: "Риск-дашборд", desc: "Счётчик просадки в реальном времени, дневной P&L, кривая доходности — всё на одном экране." },
-      { icon: "📱", title: "Мобильная и десктоп", desc: "Полноценная работа на iOS, Android, Windows и Mac. Один аккаунт — все устройства." },
-      { icon: "🤖", title: "Алготрейдинг", desc: "Нативная поддержка советников через открытый API. Бэктест, оптимизация и запуск прямо из платформы." },
-      { icon: "🔔", title: "Умные уведомления", desc: "Ценовые алерты, предупреждения о просадке, новостные события — push-уведомления в реальном времени." },
+      { icon: Zap, title: "Сверхбыстрое исполнение", desc: "Исполнение ордеров за миллисекунды. Без реквот и проскальзываний на лимитных ордерах." },
+      { icon: ChartCandlestick, title: "Продвинутые графики", desc: "50+ индикаторов, мультитаймфреймный анализ, встроенные инструменты рисования." },
+      { icon: ShieldCheck, title: "Риск-дашборд", desc: "Счётчик просадки в реальном времени, дневной P&L, кривая доходности — всё на одном экране." },
+      { icon: MonitorSmartphone, title: "Мобильная и десктоп", desc: "Полноценная работа на iOS, Android, Windows и Mac. Один аккаунт — все устройства." },
+      { icon: Bot, title: "Алготрейдинг", desc: "Нативная поддержка советников через открытый API. Бэктест, оптимизация и запуск прямо из платформы." },
+      { icon: Bell, title: "Умные уведомления", desc: "Ценовые алерты, предупреждения о просадке, новостные события — push-уведомления в реальном времени." },
     ],
     available: "Доступно на",
     devices: ["iOS", "Android", "Windows", "macOS", "Web"],
@@ -244,7 +247,7 @@ export default function Platforms() {
               style={{ background: "#1A1D27", border: "1px solid rgba(255,255,255,0.07)" }}
               onMouseEnter={e => { const el = e.currentTarget as HTMLElement; el.style.borderColor = "rgba(0,212,170,0.2)"; el.style.boxShadow = "0 0 24px rgba(0,212,170,0.05)"; }}
               onMouseLeave={e => { const el = e.currentTarget as HTMLElement; el.style.borderColor = "rgba(255,255,255,0.07)"; el.style.boxShadow = "none"; }}>
-              <div className="text-[24px] shrink-0 mt-0.5">{f.icon}</div>
+              <SectionIcon icon={f.icon} />
               <div>
                 <div className="font-bold text-[15px] text-[#F0F2FF] mb-1">{f.title}</div>
                 <div className="text-[13px] text-[#8A8FA8] leading-relaxed">{f.desc}</div>

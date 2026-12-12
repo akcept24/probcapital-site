@@ -1,29 +1,11 @@
 import { useLang } from "../i18n/LangContext";
 import { TRIAL_SIGNUP_URL } from "../lib/links";
 
-const icons = [
-  // Clipboard / Evaluation
-  <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
-    <path d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2" stroke="#00D4AA" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"/>
-    <path d="M9 12h6M9 16h4" stroke="#00D4AA" strokeWidth="1.5" strokeLinecap="round"/>
-  </svg>,
-  // Checkmark shield / Verification
-  <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
-    <path d="M12 3l8 3.5v5c0 4.5-3.2 8.7-8 10-4.8-1.3-8-5.5-8-10v-5L12 3z" stroke="#00D4AA" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"/>
-    <path d="M9 12l2 2 4-4" stroke="#00D4AA" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"/>
-  </svg>,
-  // Chart / Capital Scaling
-  <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
-    <polyline points="22 7 13.5 15.5 8.5 10.5 2 17" stroke="#00D4AA" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"/>
-    <polyline points="16 7 22 7 22 13" stroke="#00D4AA" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"/>
-  </svg>,
-  // Crown / Elite
-  <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
-    <path d="M2 20h20M4 20l2-8 6 4 6-4 2 8" stroke="#00D4AA" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"/>
-    <circle cx="12" cy="8" r="2" stroke="#00D4AA" strokeWidth="1.5"/>
-    <path d="M4 12l3-5M20 12l-3-5" stroke="#00D4AA" strokeWidth="1.5" strokeLinecap="round"/>
-  </svg>,
-];
+import { ClipboardCheck, ShieldCheck, ChartNoAxesCombined, Layers3 } from "lucide-react";
+import type { LucideIcon } from "lucide-react";
+import { SectionIcon } from "./SectionIcon";
+
+const icons = [ClipboardCheck, ShieldCheck, ChartNoAxesCombined, Layers3];
 
 export default function HowItWorks() {
   const { lang } = useLang();
@@ -166,7 +148,7 @@ export default function HowItWorks() {
   );
 }
 
-function StepCard({ step, icon }: { step: any; icon: React.ReactNode }) {
+function StepCard({ step, icon }: { step: any; icon: LucideIcon }) {
   return (
     <div
       style={{
@@ -198,15 +180,7 @@ function StepCard({ step, icon }: { step: any; icon: React.ReactNode }) {
         </span>
       </div>
 
-      {/* Icon */}
-      <div style={{
-        width: 48, height: 48, borderRadius: 14,
-        display: "flex", alignItems: "center", justifyContent: "center",
-        background: "rgba(0,212,170,0.08)", border: "1px solid rgba(0,212,170,0.18)",
-        marginBottom: 18,
-      }}>
-        {icon}
-      </div>
+      <div style={{ marginBottom: 18 }}><SectionIcon icon={icon} /></div>
 
       {/* Title */}
       <h3 style={{ fontSize: 17, fontWeight: 700, color: "#F0F4FF", marginBottom: 10, lineHeight: 1.3 }}>

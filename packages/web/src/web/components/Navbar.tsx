@@ -34,7 +34,7 @@ export default function Navbar({ sticky = false }: { sticky?: boolean }) {
 
   // Close menu on resize to desktop
   useEffect(() => {
-    const onResize = () => { if (window.innerWidth >= 1024) setMenuOpen(false); };
+    const onResize = () => { if (window.innerWidth >= 1280) setMenuOpen(false); };
     window.addEventListener("resize", onResize);
     return () => window.removeEventListener("resize", onResize);
   }, []);
@@ -71,7 +71,7 @@ export default function Navbar({ sticky = false }: { sticky?: boolean }) {
         borderBottom: scrolled ? "1px solid rgba(255,255,255,0.06)" : "none",
       }}
     >
-      <div className="max-w-[1200px] mx-auto px-6 py-4 flex items-center justify-between">
+      <div className="max-w-[1280px] mx-auto px-6 py-4 flex items-center justify-between gap-5">
 
         {/* Logo */}
         <a href="/" onClick={handleLogoClick} className="flex items-center gap-2 shrink-0">
@@ -82,13 +82,13 @@ export default function Navbar({ sticky = false }: { sticky?: boolean }) {
           </span>
         </a>
 
-        {/* Desktop links — only at lg (1024px+) */}
-        <div className="hidden lg:flex items-center gap-6 xl:gap-8">
+        {/* Desktop links — only at xl (1280px+) */}
+        <div className="hidden xl:flex items-center gap-3 2xl:gap-4">
           {navItems.map((item) => (
             <button
               key={item.key}
               onClick={() => handleNavClick(item.id)}
-              className="text-[13px] xl:text-[14px] text-[#8A8FA8] hover:text-[#F0F2FF] transition-colors duration-200 font-medium bg-transparent border-none cursor-pointer p-0 whitespace-nowrap"
+              className="text-[13px] text-[#8A8FA8] hover:text-[#F0F2FF] transition-colors duration-200 font-medium bg-transparent border-none cursor-pointer p-0 whitespace-nowrap"
             >
               {tr[item.key]}
             </button>
@@ -96,42 +96,42 @@ export default function Navbar({ sticky = false }: { sticky?: boolean }) {
           <a
             href="/about"
             onClick={(e) => { e.preventDefault(); setMenuOpen(false); navigate("/about"); }}
-            className="text-[13px] xl:text-[14px] text-[#8A8FA8] hover:text-[#F0F2FF] transition-colors duration-200 font-medium whitespace-nowrap"
+            className="text-[13px] text-[#8A8FA8] hover:text-[#F0F2FF] transition-colors duration-200 font-medium whitespace-nowrap"
           >
             {lang === "ru" ? "О нас" : "About"}
           </a>
           <a
             href="/pricing"
             onClick={(e) => { e.preventDefault(); setMenuOpen(false); navigate("/pricing"); }}
-            className="text-[13px] xl:text-[14px] text-[#8A8FA8] hover:text-[#F0F2FF] transition-colors duration-200 font-medium whitespace-nowrap"
+            className="text-[13px] text-[#8A8FA8] hover:text-[#F0F2FF] transition-colors duration-200 font-medium whitespace-nowrap"
           >
             {lang === "ru" ? "Тарифы" : "Pricing"}
           </a>
           <a
             href="/futures"
             onClick={(e) => { e.preventDefault(); setMenuOpen(false); navigate("/futures"); }}
-            className="text-[13px] xl:text-[14px] text-[#8A8FA8] hover:text-[#F0F2FF] transition-colors duration-200 font-medium whitespace-nowrap"
+            className="text-[13px] text-[#8A8FA8] hover:text-[#F0F2FF] transition-colors duration-200 font-medium whitespace-nowrap"
           >
             {tr.nav_futures}
           </a>
           <a
             href="/scaling"
             onClick={(e) => { e.preventDefault(); setMenuOpen(false); navigate("/scaling"); }}
-            className="text-[13px] xl:text-[14px] text-[#8A8FA8] hover:text-[#F0F2FF] transition-colors duration-200 font-medium whitespace-nowrap"
+            className="text-[13px] text-[#8A8FA8] hover:text-[#F0F2FF] transition-colors duration-200 font-medium whitespace-nowrap"
           >
             {tr.nav_scaling}
           </a>
           <a
             href="/blog"
             onClick={(e) => { e.preventDefault(); setMenuOpen(false); navigate("/blog"); }}
-            className="text-[13px] xl:text-[14px] text-[#8A8FA8] hover:text-[#F0F2FF] transition-colors duration-200 font-medium whitespace-nowrap"
+            className="text-[13px] text-[#8A8FA8] hover:text-[#F0F2FF] transition-colors duration-200 font-medium whitespace-nowrap"
           >
             {lang === "ru" ? "Блог" : "Blog"}
           </a>
         </div>
 
-        {/* Right side — only at lg (1024px+) */}
-        <div className="hidden lg:flex items-center gap-2 xl:gap-3 shrink-0">
+        {/* Right side — only at xl (1280px+) */}
+        <div className="hidden xl:flex items-center gap-2 shrink-0">
           {/* Lang switcher */}
           <div
             className="flex items-center rounded-lg overflow-hidden"
@@ -166,11 +166,13 @@ export default function Navbar({ sticky = false }: { sticky?: boolean }) {
           </a>
         </div>
 
-        {/* Hamburger — shows below lg (< 1024px) */}
+        {/* Hamburger — shows below xl (< 1280px) */}
         <button
-          className="lg:hidden flex flex-col gap-1.5 p-2"
+          className="xl:hidden flex flex-col gap-1.5 p-2"
           onClick={() => setMenuOpen(!menuOpen)}
-          aria-label="Menu"
+          aria-label={lang === "ru" ? "Меню" : "Menu"}
+          aria-expanded={menuOpen}
+          aria-controls={menuOpen ? "pc-navbar-mobile" : undefined}
         >
           <span className="block w-5 h-0.5 bg-[#F0F2FF] transition-all duration-200"
             style={{ transform: menuOpen ? "rotate(45deg) translate(3px,3px)" : "none" }} />
@@ -181,9 +183,9 @@ export default function Navbar({ sticky = false }: { sticky?: boolean }) {
         </button>
       </div>
 
-      {/* Mobile/Tablet menu — below lg */}
+      {/* Mobile/Tablet menu — below xl */}
       {menuOpen && (
-        <div className="lg:hidden border-t border-white/5 bg-[#0F1117]">
+        <div id="pc-navbar-mobile" className="xl:hidden border-t border-white/5 bg-[#0F1117]">
           <div className="max-w-[1200px] mx-auto px-6 py-5 flex flex-col gap-4">
 
             {/* Lang switcher */}

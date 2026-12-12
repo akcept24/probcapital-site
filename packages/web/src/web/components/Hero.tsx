@@ -1,5 +1,6 @@
 import { useLang } from "../i18n/LangContext";
 import { TRIAL_SIGNUP_URL, FREE_TRIAL_URL } from "../lib/links";
+import "./hero.css";
 
 export default function Hero() {
   const { lang } = useLang();
@@ -7,39 +8,32 @@ export default function Hero() {
 
   return (
     <section style={{ background: "#060a10", paddingTop: "24px" }}>
-      <div style={{
+      <div className="pc-home-hero" style={{
         position: "relative",
         width: "100%",
         minHeight: "clamp(480px, 65vw, 700px)",
         overflow: "hidden",
         backgroundImage: `url(${ru ? "/hero-bg-ru.png" : "/hero-bg.png"})`,
-        backgroundSize: "cover",
-        backgroundPosition: "center top",
       }}>
 
         {/* Dark overlay — heavy on left where text goes */}
-        <div style={{
-          position: "absolute", inset: 0,
-          background: "linear-gradient(to right, rgba(6,10,16,0.97) 0%, rgba(6,10,16,0.88) 30%, rgba(6,10,16,0.5) 55%, rgba(6,10,16,0.0) 80%)",
-        }} />
+        <div className="pc-home-hero__shade" aria-hidden="true" />
         <div style={{
           position: "absolute", bottom: 0, left: 0, right: 0, height: "25%",
           background: "linear-gradient(to top, #060a10, transparent)",
         }} />
 
         {/* Content — left side */}
-        <div style={{
+        <div className="pc-home-hero__content" style={{
           position: "relative", zIndex: 10,
           maxWidth: "1200px", margin: "0 auto",
-          padding: "clamp(50px, 8vw, 110px) 40px",
           display: "flex", flexDirection: "column", alignItems: "flex-start",
         }}>
           <div style={{ maxWidth: "720px" }}>
 
             {/* Headline */}
-            <h1 className="font-display" style={{
+            <h1 className="font-display pc-home-hero__title" style={{
               margin: 0,
-              fontSize: "clamp(34px, 5.6vw, 76px)",
               fontWeight: 800,
               lineHeight: 1.04,
               letterSpacing: "-0.03em",
@@ -180,10 +174,9 @@ export default function Hero() {
             </div>
 
             {/* Simulated account disclosure */}
-            <p style={{
+            <p className="pc-home-hero__disclosure" style={{
               marginTop: "clamp(14px, 2vw, 22px)",
               fontSize: "11px",
-              color: "rgba(255,255,255,0.35)",
               lineHeight: 1.6,
               maxWidth: "400px",
             }}>

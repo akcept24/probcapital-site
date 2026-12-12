@@ -3,7 +3,7 @@ import { Instagram, Send } from "lucide-react";
 
 const SOCIAL_LINKS = [
   { label: "Instagram", href: "https://www.instagram.com/probcapital", Icon: Instagram },
-  { label: "Telegram", href: "https://t.me/probcapital_support", Icon: Send },
+  { label: "Telegram", href: "https://t.me/probcapital_support_bot", Icon: Send },
 ];
 
 export default function Footer() {

@@ -90,7 +90,7 @@ export default function LiveChat() {
             </a>
 
             <a
-              href="https://t.me/probcapital_support"
+              href="https://t.me/probcapital_support_bot"
               target="_blank"
               rel="noopener noreferrer"
               className="flex items-center gap-3 px-3 py-2.5 rounded-xl text-[13px] font-medium text-[#F0F2FF] transition-all"

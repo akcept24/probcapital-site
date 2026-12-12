@@ -9,7 +9,7 @@ export default function ContactPage() {
   const { lang } = useLang();
   usePageHead({
     title: lang === "ru" ? "Связаться с нами — ProbCapital" : "Contact Us — ProbCapital",
-    description: lang === "ru" ? "Свяжитесь с ProbCapital: живой чат, email support@probcapital.com, Telegram @probcapital_support." : "Contact ProbCapital: live chat, email support@probcapital.com, Telegram @probcapital_support.",
+    description: lang === "ru" ? "Свяжитесь с ProbCapital: живой чат, email support@probcapital.com, Telegram @probcapital_support_bot." : "Contact ProbCapital: live chat, email support@probcapital.com, Telegram @probcapital_support_bot.",
     path: "/contact",
     lang,
   });
@@ -22,7 +22,7 @@ export default function ContactPage() {
   const channels = [
     { icon: "💬", title: ru ? "Живой чат" : "Live Chat", desc: ru ? "Отвечаем в течение нескольких минут" : "We respond within minutes", action: ru ? "Открыть чат" : "Open Chat", onClick: openChat },
     { icon: "📧", title: "Email", desc: "support@probcapital.com", action: ru ? "Написать" : "Send Email", href: "mailto:support@probcapital.com" },
-    { icon: "📱", title: "Telegram", desc: "@probcapital_support", action: ru ? "Написать в Telegram" : "Message on Telegram", href: "https://t.me/probcapital_support_bot" },
+    { icon: "📱", title: "Telegram", desc: "@probcapital_support_bot", action: ru ? "Написать в Telegram" : "Message on Telegram", href: "https://t.me/probcapital_support_bot" },
   ];
 
   return (

@@ -228,7 +228,7 @@ export const t = {
     pop_1: "Profit split of up to 90%.",
     pop_2: "Payouts are requested from your trader dashboard.",
     pop_3: "Every payout passes a compliance review and KYC identity verification before payment.",
-    pop_4: "All payouts are paid by ProbCapital LLC from its own operating funds.",
+    pop_4: "All payouts are paid by Probcapital LLC from its own operating funds.",
     pop_5: "Futures program: the monthly fee you paid is rebated once, with your first approved payout.",
 
     // Features
@@ -256,11 +256,11 @@ export const t = {
     faq_items: [
       {
         q: "What is a prop trading evaluation?",
-        a: "A prop trading evaluation is a structured Evaluation Process where you prove your trading discipline by hitting a performance target while respecting our risk rules. Once passed, you receive access to an expanded simulation environment and earn performance-based compensation paid by ProbCapital LLC from its own operating funds.",
+        a: "A prop trading evaluation is a structured Evaluation Process where you prove your trading discipline by hitting a performance target while respecting our risk rules. Once passed, you receive access to an expanded simulation environment and earn performance-based compensation paid by Probcapital LLC from its own operating funds.",
       },
       {
         q: "Do I trade with real money in the evaluation?",
-        a: "The Evaluation Process is conducted entirely within a software simulation environment using real-time market data feeds. No real capital is deployed. Performance-based compensation is paid by ProbCapital LLC from its own operating funds based on your Evaluation Process metrics.",
+        a: "The Evaluation Process is conducted entirely within a software simulation environment using real-time market data feeds. No real capital is deployed. Performance-based compensation is paid by Probcapital LLC from its own operating funds based on your Evaluation Process metrics.",
       },
       {
         q: "How fast do I get paid?",
@@ -316,7 +316,7 @@ export const t = {
     footer_c4: ["Terms of Service", "Privacy Policy", "Risk Disclosure", "AML Policy"],
     footer_disclaimer_title: "Risk Disclaimer:",
     footer_disclaimer:
-      "ProbCapital LLC provides Skill Evaluation Software and Educational Trading Simulation services. ProbCapital LLC is NOT a financial broker, NOT an investment firm, and does NOT accept client deposits for investment. All evaluation environments are proprietary software simulations using real-time market data feeds — no real capital is deployed in financial markets. Performance-based compensation is paid by ProbCapital LLC from its own operating funds based solely on Evaluation Process metrics. Past simulation performance does not indicate future results. Participation fees are non-refundable once the service is rendered. Please read our Terms of Service, Refund Policy, and Risk Disclosure in full before participating.",
+      "Probcapital LLC provides Skill Evaluation Software and Educational Trading Simulation services. Probcapital LLC is NOT a financial broker, NOT an investment firm, and does NOT accept client deposits for investment. All evaluation environments are proprietary software simulations using real-time market data feeds — no real capital is deployed in financial markets. Performance-based compensation is paid by Probcapital LLC from its own operating funds based solely on Evaluation Process metrics. Past simulation performance does not indicate future results. Participation fees are non-refundable once the service is rendered. Please read our Terms of Service, Refund Policy, and Risk Disclosure in full before participating.",
     footer_copy: "© 2026 ProbCapital. All rights reserved.",
     footer_terms: "Terms",
     footer_privacy: "Privacy",
@@ -569,7 +569,7 @@ export const t = {
     pop_1: "Сплит прибыли — до 90%.",
     pop_2: "Выплата запрашивается из кабинета трейдера.",
     pop_3: "Перед выплатой каждый запрос проходит комплаенс-проверку и верификацию личности KYC.",
-    pop_4: "Все выплаты производит ProbCapital LLC из собственных операционных средств.",
+    pop_4: "Все выплаты производит Probcapital LLC из собственных операционных средств.",
     pop_5: "Фьючерсная программа: уплаченный месячный взнос один раз засчитывается в счёт первой одобренной выплаты.",
 
     // Features
@@ -597,11 +597,11 @@ export const t = {
     faq_items: [
       {
         q: "Что такое проп-трейдинговая оценка?",
-        a: "Процесс оценки навыков — это структурированная симулированная оценка, в ходе которой вы демонстрируете торговую дисциплину, достигая целевых показателей производительности при соблюдении правил управления рисками. После прохождения вы получаете доступ к расширенной симулированной среде и вознаграждение за результаты, выплачиваемое ProbCapital LLC из собственных средств.",
+        a: "Процесс оценки навыков — это структурированная симулированная оценка, в ходе которой вы демонстрируете торговую дисциплину, достигая целевых показателей производительности при соблюдении правил управления рисками. После прохождения вы получаете доступ к расширенной симулированной среде и вознаграждение за результаты, выплачиваемое Probcapital LLC из собственных средств.",
       },
       {
         q: "Я торгую реальными деньгами в процессе оценки?",
-        a: "Процесс оценки полностью проводится в программной симулированной среде с использованием данных рынка в реальном времени. Реальный капитал не используется. Вознаграждение за результаты выплачивается ProbCapital LLC из собственных операционных средств на основании метрик процесса оценки.",
+        a: "Процесс оценки полностью проводится в программной симулированной среде с использованием данных рынка в реальном времени. Реальный капитал не используется. Вознаграждение за результаты выплачивается Probcapital LLC из собственных операционных средств на основании метрик процесса оценки.",
       },
       {
         q: "Как быстро происходят выплаты?",
@@ -657,7 +657,7 @@ export const t = {
     footer_c4: ["Условия использования", "Политика конфиденциальности", "Раскрытие рисков", "AML-политика"],
     footer_disclaimer_title: "Предупреждение о рисках:",
     footer_disclaimer:
-      "ProbCapital LLC предоставляет программное обеспечение для оценки торговых навыков и образовательные симуляции торговли. ProbCapital LLC НЕ является финансовым брокером, инвестиционной компанией и НЕ принимает клиентские средства для инвестирования. Все оценочные среды являются проприетарными программными симуляциями. Компенсация, основанная на показателях торговли, выплачивается из собственных операционных средств ProbCapital LLC исключительно на основании метрик процесса оценки. Прошлые результаты симуляций не свидетельствуют о будущих результатах. Взносы за участие не возвращаются после оказания услуги. Перед участием ознакомьтесь с Условиями использования, Политикой возврата и Раскрытием рисков.",
+      "Probcapital LLC предоставляет программное обеспечение для оценки торговых навыков и образовательные симуляции торговли. Probcapital LLC НЕ является финансовым брокером, инвестиционной компанией и НЕ принимает клиентские средства для инвестирования. Все оценочные среды являются проприетарными программными симуляциями. Компенсация, основанная на показателях торговли, выплачивается из собственных операционных средств Probcapital LLC исключительно на основании метрик процесса оценки. Прошлые результаты симуляций не свидетельствуют о будущих результатах. Взносы за участие не возвращаются после оказания услуги. Перед участием ознакомьтесь с Условиями использования, Политикой возврата и Раскрытием рисков.",
     footer_copy: "© 2026 ProbCapital. Все права защищены.",
     footer_terms: "Условия",
     footer_privacy: "Конфиденциальность",

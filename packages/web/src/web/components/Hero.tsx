@@ -65,15 +65,15 @@ export default function Hero() {
           <div className="pc-home-hero__company">
             <SectionIcon icon={Building2} />
             <div>
-              <strong>ProbCapital LLC · {ru ? "Делавэр, США" : "Delaware, USA"}</strong>
+              <strong>Probcapital LLC · {ru ? "Делавэр, США" : "Delaware, USA"}</strong>
               <a href="/about">{ru ? "О компании и правовые документы" : "Company & Legal Information"} <ChevronRight size={14} aria-hidden="true" /></a>
             </div>
           </div>
           <p className="pc-home-hero__disclosure">
             <ShieldCheck size={19} aria-hidden="true" />
             <span>{ru
-              ? "Все счета являются симулированными торговыми средами. Реальный капитал не используется. Выплаты производятся ProbCapital LLC из собственных операционных средств на основании метрик оценки. Прошлые результаты не гарантируют будущих."
-              : "All accounts are simulated trading environments. No real capital is deployed. Payouts are made by ProbCapital LLC from its own operating funds based on evaluation metrics. Past results do not guarantee future outcomes."}</span>
+              ? "Все счета являются симулированными торговыми средами. Реальный капитал не используется. Выплаты производятся Probcapital LLC из собственных операционных средств на основании метрик оценки. Прошлые результаты не гарантируют будущих."
+              : "All accounts are simulated trading environments. No real capital is deployed. Payouts are made by Probcapital LLC from its own operating funds based on evaluation metrics. Past results do not guarantee future outcomes."}</span>
           </p>
         </div>
       </div>

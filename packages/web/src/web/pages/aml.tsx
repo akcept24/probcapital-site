@@ -82,8 +82,8 @@ export default function AmlPage() {
           </h1>
           <p style={{ color: "#606880", fontSize: "13px", lineHeight: 1.7 }}>
             {ru
-              ? "Последнее обновление: апрель 2026 · ProbCapital LLC · Делавэр, США · Рег. №10541343"
-              : "Last updated: April 2026 · ProbCapital LLC · Delaware, USA · File #10541343"}
+              ? "Последнее обновление: апрель 2026 · Probcapital LLC · Делавэр, США · Рег. №10541343"
+              : "Last updated: April 2026 · Probcapital LLC · Delaware, USA · File #10541343"}
           </p>
         </div>
 
@@ -97,7 +97,7 @@ export default function AmlPage() {
           </div>
           <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(160px, 1fr))", gap: "16px" }}>
             {[
-              { l: ru ? "Компания" : "Legal Name", v: "ProbCapital LLC" },
+              { l: ru ? "Компания" : "Legal Name", v: "Probcapital LLC" },
               { l: ru ? "Штат" : "State of Formation", v: "Delaware, USA" },
               { l: ru ? "Рег. номер" : "File Number", v: "#10541343" },
               { l: ru ? "Адрес" : "Registered Address", v: "8 The Green, Suite B, Dover, DE 19901" },
@@ -114,8 +114,8 @@ export default function AmlPage() {
         <div style={{ marginBottom: "40px" }}>
           <InfoBox icon="🛡️" label={ru ? "KYC обязателен до выплат" : "KYC Required Before Any Payout"}>
             {ru
-              ? "ProbCapital LLC требует полного прохождения верификации личности (KYC) от всех клиентов перед обработкой любых выплат. Верификация не может быть пропущена или отсрочена независимо от суммы или статуса в программе оценки."
-              : "ProbCapital LLC requires complete Know Your Customer (KYC) identity verification from all clients before processing any payout of any amount. Verification cannot be bypassed or deferred regardless of payout amount or evaluation program status."}
+              ? "Probcapital LLC требует полного прохождения верификации личности (KYC) от всех клиентов перед обработкой любых выплат. Верификация не может быть пропущена или отсрочена независимо от суммы или статуса в программе оценки."
+              : "Probcapital LLC requires complete Know Your Customer (KYC) identity verification from all clients before processing any payout of any amount. Verification cannot be bypassed or deferred regardless of payout amount or evaluation program status."}
           </InfoBox>
           <InfoBox icon="🔍" label={ru ? "Проверка санкционных списков" : "Sanctions List Screening"}>
             {ru
@@ -129,9 +129,9 @@ export default function AmlPage() {
 
           <S title={ru ? "1. Цели и область применения" : "1. Purpose and Scope"}>
             {ru ? (
-              <p><strong style={{ color: "#E0E8FF" }}>ProbCapital LLC</strong> (далее — «Компания»), зарегистрированная в штате Делавэр, США (регистрационный номер: 10541343, юридический адрес: 8 The Green, Suite B, Dover, DE 19901), придерживается высочайших стандартов в области противодействия отмыванию денег (ПОД), финансированию терроризма (ФТ) и соблюдения санкционного законодательства. Настоящая Политика ПОД/ФТ и KYC («Политика») разработана в соответствии с федеральным законодательством США, включая Закон о банковской тайне (Bank Secrecy Act, BSA), применимыми правилами FinCEN, санкционными программами OFAC и законодательством штата Делавэр. Настоящая Политика распространяется на всех клиентов, сотрудников, подрядчиков и поставщиков услуг Компании.</p>
+              <p><strong style={{ color: "#E0E8FF" }}>Probcapital LLC</strong> (далее — «Компания»), зарегистрированная в штате Делавэр, США (регистрационный номер: 10541343, юридический адрес: 8 The Green, Suite B, Dover, DE 19901), придерживается высочайших стандартов в области противодействия отмыванию денег (ПОД), финансированию терроризма (ФТ) и соблюдения санкционного законодательства. Настоящая Политика ПОД/ФТ и KYC («Политика») разработана в соответствии с федеральным законодательством США, включая Закон о банковской тайне (Bank Secrecy Act, BSA), применимыми правилами FinCEN, санкционными программами OFAC и законодательством штата Делавэр. Настоящая Политика распространяется на всех клиентов, сотрудников, подрядчиков и поставщиков услуг Компании.</p>
             ) : (
-              <p><strong style={{ color: "#E0E8FF" }}>ProbCapital LLC</strong> (the "Company"), a Limited Liability Company registered in the State of Delaware, USA (File Number: 10541343; Registered Address: 8 The Green, Suite B, Dover, DE 19901), is committed to the highest standards of Anti-Money Laundering (AML), Counter-Terrorism Financing (CTF), and sanctions compliance. This AML/KYC Policy (the "Policy") is developed in accordance with applicable US federal law, including the Bank Secrecy Act (BSA), FinCEN regulations, OFAC sanctions programs, and the laws of the State of Delaware. This Policy applies to all clients, employees, contractors, and third-party service providers of the Company.</p>
+              <p><strong style={{ color: "#E0E8FF" }}>Probcapital LLC</strong> (the "Company"), a Limited Liability Company registered in the State of Delaware, USA (File Number: 10541343; Registered Address: 8 The Green, Suite B, Dover, DE 19901), is committed to the highest standards of Anti-Money Laundering (AML), Counter-Terrorism Financing (CTF), and sanctions compliance. This AML/KYC Policy (the "Policy") is developed in accordance with applicable US federal law, including the Bank Secrecy Act (BSA), FinCEN regulations, OFAC sanctions programs, and the laws of the State of Delaware. This Policy applies to all clients, employees, contractors, and third-party service providers of the Company.</p>
             )}
           </S>
 
@@ -167,7 +167,7 @@ export default function AmlPage() {
             {ru ? (
               <>
                 <p style={{ marginBottom: "10px" }}>
-                  <strong style={{ color: "#E0E8FF" }}>ProbCapital LLC требует успешного прохождения верификации KYC от всех клиентов до обработки любых выплат.</strong> Это требование является обязательным, безусловным и не допускает исключений. Верификация включает следующие этапы:
+                  <strong style={{ color: "#E0E8FF" }}>Probcapital LLC требует успешного прохождения верификации KYC от всех клиентов до обработки любых выплат.</strong> Это требование является обязательным, безусловным и не допускает исключений. Верификация включает следующие этапы:
                 </p>
                 <p style={{ margin: "14px 0 8px", fontWeight: 700, color: "#D0D8F0" }}>Стандартная проверка (Standard CDD):</p>
                 <Ul items={[
@@ -186,7 +186,7 @@ export default function AmlPage() {
             ) : (
               <>
                 <p style={{ marginBottom: "10px" }}>
-                  <strong style={{ color: "#E0E8FF" }}>ProbCapital LLC requires successful completion of KYC verification from all clients before processing any payout of any kind.</strong> This requirement is mandatory, unconditional, and admits no exceptions. Verification comprises the following components:
+                  <strong style={{ color: "#E0E8FF" }}>Probcapital LLC requires successful completion of KYC verification from all clients before processing any payout of any kind.</strong> This requirement is mandatory, unconditional, and admits no exceptions. Verification comprises the following components:
                 </p>
                 <p style={{ margin: "14px 0 8px", fontWeight: 700, color: "#D0D8F0" }}>Standard Customer Due Diligence (CDD):</p>
                 <Ul items={[
@@ -352,7 +352,7 @@ export default function AmlPage() {
                 }}>
                   <div style={{ fontSize: "12px", color: "#5A6278", marginBottom: "6px", textTransform: "uppercase", letterSpacing: "0.08em", fontWeight: 700 }}>Контакт</div>
                   <a href="mailto:compliance@probcapital.com" style={{ color: "#00D4AA", fontWeight: 600, textDecoration: "none", fontSize: "14px" }}>compliance@probcapital.com</a>
-                  <div style={{ fontSize: "12px", color: "#4A5268", marginTop: "4px" }}>ProbCapital LLC · 8 The Green, Suite B · Dover, DE 19901 · USA</div>
+                  <div style={{ fontSize: "12px", color: "#4A5268", marginTop: "4px" }}>Probcapital LLC · 8 The Green, Suite B · Dover, DE 19901 · USA</div>
                 </div>
               </>
             ) : (
@@ -371,7 +371,7 @@ export default function AmlPage() {
                 }}>
                   <div style={{ fontSize: "12px", color: "#5A6278", marginBottom: "6px", textTransform: "uppercase", letterSpacing: "0.08em", fontWeight: 700 }}>Contact</div>
                   <a href="mailto:compliance@probcapital.com" style={{ color: "#00D4AA", fontWeight: 600, textDecoration: "none", fontSize: "14px" }}>compliance@probcapital.com</a>
-                  <div style={{ fontSize: "12px", color: "#4A5268", marginTop: "4px" }}>ProbCapital LLC · 8 The Green, Suite B · Dover, DE 19901 · USA</div>
+                  <div style={{ fontSize: "12px", color: "#4A5268", marginTop: "4px" }}>Probcapital LLC · 8 The Green, Suite B · Dover, DE 19901 · USA</div>
                 </div>
               </>
             )}

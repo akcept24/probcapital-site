@@ -193,21 +193,21 @@ export default function AboutPage() {
   ];
 
   const compliancePoints = ru ? [
-    { strong: "Юридическая форма:", text: "ProbCapital LLC — компания с ограниченной ответственностью, зарегистрированная в штате Делавэр, США. Регистрационный номер: 10541343." },
+    { strong: "Юридическая форма:", text: "Probcapital LLC — компания с ограниченной ответственностью, зарегистрированная в штате Делавэр, США. Регистрационный номер: 10541343." },
     { strong: "Юридический адрес:", text: "8 The Green, Suite B, Dover, DE 19901, United States." },
     { strong: "Вид деятельности:", text: "Мы разрабатываем и предоставляем программное обеспечение для оценки навыков и анализа производительности. Мы не являемся брокером, дилером, инвестиционным советником или финансовым посредником." },
     { strong: "Без клиентских депозитов:", text: "Мы не принимаем, не храним и не управляем клиентскими средствами или активами любого рода." },
     { strong: "Симулированная среда:", text: "Все торговые операции в рамках процесса оценки выполняются исключительно в программной среде моделирования. Реальные средства клиентов не задействованы." },
     { strong: "Отсутствие регулирования ценных бумаг:", text: "Наш продукт является технологической SaaS-платформой. Мы не подпадаем под регулирование ценных бумаг, CFTC или аналогичное финансовое регулирование." },
-    { strong: "Вознаграждение:", text: "Выплаты за прохождение оценки производятся ProbCapital LLC из собственных операционных средств исключительно на основе показателей производительности в программной среде." },
+    { strong: "Вознаграждение:", text: "Выплаты за прохождение оценки производятся Probcapital LLC из собственных операционных средств исключительно на основе показателей производительности в программной среде." },
   ] : [
-    { strong: "Legal Entity:", text: "ProbCapital LLC is a Limited Liability Company registered in the State of Delaware, United States. File Number: 10541343." },
+    { strong: "Legal Entity:", text: "Probcapital LLC is a Limited Liability Company registered in the State of Delaware, United States. File Number: 10541343." },
     { strong: "Registered Address:", text: "8 The Green, Suite B, Dover, DE 19901, United States." },
     { strong: "Business Activity:", text: "We develop and provide Skill Assessment Software and Performance Analysis tools. We are not a broker, dealer, investment advisor, or financial intermediary of any kind." },
     { strong: "No Client Deposits:", text: "We do not accept, hold, or manage client funds or assets of any kind. Our platform is a SaaS product." },
     { strong: "Simulated Environment:", text: "All trading activity within the Evaluation Process takes place exclusively within a software simulation environment. No real client capital is deployed." },
     { strong: "No Securities Regulation:", text: "Our product is a technology SaaS platform. We are not subject to SEC, CFTC, FCA, or equivalent securities or financial services regulation." },
-    { strong: "Compensation:", text: "Performance-based payouts are made by ProbCapital LLC from its own operating funds, based solely on Evaluation Process metrics within the software environment." },
+    { strong: "Compensation:", text: "Performance-based payouts are made by Probcapital LLC from its own operating funds, based solely on Evaluation Process metrics within the software environment." },
   ];
 
   /* ── RENDER ── */
@@ -290,7 +290,7 @@ export default function AboutPage() {
                 {ru ? "Зарегистрировано в США" : "Incorporated in the USA"}
               </div>
               <div style={{ fontSize: "13px", color: "#8A92AA", marginTop: "2px" }}>
-                ProbCapital LLC · Delaware · {ru ? "Рег. №" : "File #"}10541343
+                Probcapital LLC · Delaware · {ru ? "Рег. №" : "File #"}10541343
               </div>
             </div>
           </div>
@@ -438,7 +438,7 @@ export default function AboutPage() {
           <GlassAccent style={{ marginBottom: "20px", padding: "28px 36px" }}>
             <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(160px, 1fr))", gap: "20px" }}>
               {[
-                { l: ru ? "Юридическое лицо" : "Legal Entity", v: "ProbCapital LLC" },
+                { l: ru ? "Юридическое лицо" : "Legal Entity", v: "Probcapital LLC" },
                 { l: ru ? "Штат" : "State", v: "Delaware, USA" },
                 { l: ru ? "Регистрационный номер" : "File Number", v: "#10541343" },
                 { l: ru ? "Юридический адрес" : "Registered Address", v: "8 The Green, Suite B, Dover, DE 19901" },

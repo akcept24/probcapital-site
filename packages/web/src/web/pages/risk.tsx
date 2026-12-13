@@ -6,7 +6,7 @@ import { usePageHead } from "../hooks/usePageHead";
 const sectionsEn = [
   {
     title: "1. Important Notice",
-    text: `This Risk Disclosure Statement is provided by ProbCapital LLC ("Company"), a technology provider registered in Delaware, USA (File #10541343), to ensure that all Users understand the nature and extent of risks associated with simulated financial trading within our Skill Evaluation Software. Please read this document carefully before participating in any Evaluation Process or Educational Trading Simulation.`,
+    text: `This Risk Disclosure Statement is provided by Probcapital LLC ("Company"), a technology provider registered in Delaware, USA (File #10541343), to ensure that all Users understand the nature and extent of risks associated with simulated financial trading within our Skill Evaluation Software. Please read this document carefully before participating in any Evaluation Process or Educational Trading Simulation.`,
   },
   {
     title: "2. Nature of Trading Activities",
@@ -42,7 +42,7 @@ const sectionsEn = [
   },
   {
     title: "10. Acknowledgement",
-    text: `By registering with ProbCapital LLC and participating in any Evaluation Process or Educational Trading Simulation, you acknowledge that you have read, understood, and accept the risks described in this disclosure. You confirm that you are participating voluntarily in a software simulation service and that your participation is appropriate given your knowledge and experience.`,
+    text: `By registering with Probcapital LLC and participating in any Evaluation Process or Educational Trading Simulation, you acknowledge that you have read, understood, and accept the risks described in this disclosure. You confirm that you are participating voluntarily in a software simulation service and that your participation is appropriate given your knowledge and experience.`,
   },
   {
     title: "11. Restricted Jurisdictions",
@@ -53,7 +53,7 @@ const sectionsEn = [
 const sectionsRu = [
   {
     title: "1. Важное уведомление",
-    text: `Настоящее Заявление о раскрытии рисков предоставляется ProbCapital LLC («Компания»), поставщиком технологий, зарегистрированным в штате Делавэр, США (Рег. №10541343), с целью обеспечить полное понимание Пользователями характера и масштабов рисков, связанных с имитационной торговлей в рамках нашего программного обеспечения для оценки навыков. Пожалуйста, внимательно ознакомьтесь с настоящим документом перед участием в Процессе оценки или Образовательной симуляции торговли.`,
+    text: `Настоящее Заявление о раскрытии рисков предоставляется Probcapital LLC («Компания»), поставщиком технологий, зарегистрированным в штате Делавэр, США (Рег. №10541343), с целью обеспечить полное понимание Пользователями характера и масштабов рисков, связанных с имитационной торговлей в рамках нашего программного обеспечения для оценки навыков. Пожалуйста, внимательно ознакомьтесь с настоящим документом перед участием в Процессе оценки или Образовательной симуляции торговли.`,
   },
   {
     title: "2. Характер торговой деятельности",
@@ -89,7 +89,7 @@ const sectionsRu = [
   },
   {
     title: "10. Подтверждение",
-    text: `Регистрируясь в ProbCapital LLC и участвуя в Процессе оценки или Образовательной симуляции торговли, вы подтверждаете, что ознакомились с настоящим раскрытием рисков, понимаете его содержание и принимаете описанные риски. Вы подтверждаете, что добровольно пользуетесь программным обеспечением для имитации торговли и что ваше участие соответствует вашим знаниям и опыту.`,
+    text: `Регистрируясь в Probcapital LLC и участвуя в Процессе оценки или Образовательной симуляции торговли, вы подтверждаете, что ознакомились с настоящим раскрытием рисков, понимаете его содержание и принимаете описанные риски. Вы подтверждаете, что добровольно пользуетесь программным обеспечением для имитации торговли и что ваше участие соответствует вашим знаниям и опыту.`,
   },
   {
     title: "11. Ограниченные юрисдикции",

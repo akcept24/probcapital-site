@@ -86,8 +86,8 @@ export default function RefundPage() {
           </h1>
           <p style={{ color: "#606880", fontSize: "13px", lineHeight: 1.7 }}>
             {ru
-              ? "Последнее обновление: сентябрь 2026 · ProbCapital LLC · Делавэр, США · Рег. №10541343"
-              : "Last updated: September 2026 · ProbCapital LLC · Delaware, USA · File #10541343"}
+              ? "Последнее обновление: сентябрь 2026 · Probcapital LLC · Делавэр, США · Рег. №10541343"
+              : "Last updated: September 2026 · Probcapital LLC · Delaware, USA · File #10541343"}
           </p>
         </div>
 
@@ -102,7 +102,7 @@ export default function RefundPage() {
           </div>
           <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(160px, 1fr))", gap: "16px" }}>
             {[
-              { l: ru ? "Компания" : "Company", v: "ProbCapital LLC" },
+              { l: ru ? "Компания" : "Company", v: "Probcapital LLC" },
               { l: ru ? "Штат регистрации" : "State", v: "Delaware, USA" },
               { l: ru ? "Регистрационный №" : "File Number", v: "#10541343" },
               { l: ru ? "Юридический адрес" : "Address", v: "8 The Green, Suite B, Dover, DE 19901" },
@@ -149,13 +149,13 @@ export default function RefundPage() {
           <SectionBlock title={ru ? "1. Область применения и определение услуги" : "1. Scope and Service Definition"}>
             {ru ? (
               <p>
-                Настоящая Политика возврата средств регулирует все платежи, осуществлённые в пользу <strong style={{ color: "#E0E6F8" }}>ProbCapital LLC</strong> (далее — «Компания»), зарегистрированной в штате Делавэр, США (регистрационный номер: 10541343), юридический адрес: 8 The Green, Suite B, Dover, DE 19901.
+                Настоящая Политика возврата средств регулирует все платежи, осуществлённые в пользу <strong style={{ color: "#E0E6F8" }}>Probcapital LLC</strong> (далее — «Компания»), зарегистрированной в штате Делавэр, США (регистрационный номер: 10541343), юридический адрес: 8 The Green, Suite B, Dover, DE 19901.
                 <br /><br />
                 Приобретая доступ на платформе ProbCapital, вы приобретаете <strong style={{ color: "#E0E6F8" }}>программное обеспечение и услугу по оценке торговых навыков</strong> («Услуга по оценке навыков»). Данная услуга включает доступ к проприетарной программной среде симуляции, аналитическим инструментам, данным о производительности и панели управления для оценки. Мы не являемся брокером, инвестиционным советником или финансовым посредником.
               </p>
             ) : (
               <p>
-                This Refund Policy governs all payments made to <strong style={{ color: "#E0E6F8" }}>ProbCapital LLC</strong> (the "Company"), a Limited Liability Company registered in the State of Delaware, USA (File Number: 10541343), with a registered address at 8 The Green, Suite B, Dover, DE 19901.
+                This Refund Policy governs all payments made to <strong style={{ color: "#E0E6F8" }}>Probcapital LLC</strong> (the "Company"), a Limited Liability Company registered in the State of Delaware, USA (File Number: 10541343), with a registered address at 8 The Green, Suite B, Dover, DE 19901.
                 <br /><br />
                 By purchasing access on the ProbCapital platform, you are purchasing a <strong style={{ color: "#E0E6F8" }}>Skill Evaluation Software and Service</strong> (the "Skill Assessment Service"). This service comprises access to a proprietary software simulation environment, analytical tooling, performance data, and an evaluation management dashboard. The Company is not a broker, investment advisor, or financial intermediary.
               </p>
@@ -361,7 +361,7 @@ export default function RefundPage() {
                   borderRadius: "12px", padding: "20px 24px", marginBottom: "14px",
                 }}>
                   <div style={{ marginBottom: "6px" }}>📧 <a href="mailto:support@probcapital.com" style={{ color: "#00D4AA", fontWeight: 600, textDecoration: "none" }}>support@probcapital.com</a></div>
-                  <div style={{ fontSize: "13px", color: "#6A7090" }}>ProbCapital LLC · 8 The Green, Suite B · Dover, DE 19901 · USA</div>
+                  <div style={{ fontSize: "13px", color: "#6A7090" }}>Probcapital LLC · 8 The Green, Suite B · Dover, DE 19901 · USA</div>
                 </div>
                 <p>В запросе укажите: зарегистрированный email, идентификатор транзакции/заказа, описание ситуации. Мы стремимся отвечать на все обращения в течение <strong style={{ color: "#E0E6F8" }}>2 рабочих дней</strong>.</p>
               </>
@@ -373,7 +373,7 @@ export default function RefundPage() {
                   borderRadius: "12px", padding: "20px 24px", marginBottom: "14px",
                 }}>
                   <div style={{ marginBottom: "6px" }}>📧 <a href="mailto:support@probcapital.com" style={{ color: "#00D4AA", fontWeight: 600, textDecoration: "none" }}>support@probcapital.com</a></div>
-                  <div style={{ fontSize: "13px", color: "#6A7090" }}>ProbCapital LLC · 8 The Green, Suite B · Dover, DE 19901 · USA</div>
+                  <div style={{ fontSize: "13px", color: "#6A7090" }}>Probcapital LLC · 8 The Green, Suite B · Dover, DE 19901 · USA</div>
                 </div>
                 <p>Please include your registered email address, transaction/order ID, and a clear description of your request. We aim to respond to all refund inquiries within <strong style={{ color: "#E0E6F8" }}>2 business days</strong>.</p>
               </>

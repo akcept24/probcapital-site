@@ -81,8 +81,8 @@ export default function TermsPage() {
           </h1>
           <p style={{ color: "#606880", fontSize: "13px", lineHeight: 1.7 }}>
             {ru
-              ? "Последнее обновление: сентябрь 2026 · ProbCapital LLC · Делавэр, США · Рег. №10541343"
-              : "Last updated: September 2026 · ProbCapital LLC · Delaware, USA · File #10541343"}
+              ? "Последнее обновление: сентябрь 2026 · Probcapital LLC · Делавэр, США · Рег. №10541343"
+              : "Last updated: September 2026 · Probcapital LLC · Delaware, USA · File #10541343"}
           </p>
         </div>
 
@@ -96,7 +96,7 @@ export default function TermsPage() {
           </div>
           <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(160px, 1fr))", gap: "16px" }}>
             {[
-              { l: ru ? "Компания" : "Legal Name", v: "ProbCapital LLC" },
+              { l: ru ? "Компания" : "Legal Name", v: "Probcapital LLC" },
               { l: ru ? "Штат" : "State of Formation", v: "Delaware, USA" },
               { l: ru ? "Рег. номер" : "File Number", v: "#10541343" },
               { l: ru ? "Юридический адрес" : "Registered Office", v: "8 The Green, Suite B, Dover, DE 19901" },
@@ -112,11 +112,11 @@ export default function TermsPage() {
         {/* ── Legal Disclaimer Box ── */}
         {!ru ? (
           <DisclaimerBox>
-            <strong style={{ color: "#E0E8FF" }}>ProbCapital LLC is a technology company that provides Proprietary Trading Skill Evaluation and Educational Simulation software.</strong> The Company is <strong style={{ color: "#E0E8FF" }}>NOT a broker-dealer, NOT a registered investment adviser, NOT an investment firm, and does NOT manage, hold, or control client funds of any kind.</strong> All evaluation environments are software simulations. No real capital is deployed on any financial market on behalf of users. Nothing contained in these Terms of Service, on the Company's website, or within the platform constitutes investment advice, a solicitation, or an offer to buy or sell any financial instrument or security. None of the Services are subject to laws regulating the financial sector in the United States. The Company is not regulated by the Commodity Futures Trading Commission, the National Futures Association, or a similar authority. As a result, you will not receive regulatory protection associated with the financial sector with respect to the Services.
+            <strong style={{ color: "#E0E8FF" }}>Probcapital LLC is a technology company that provides Proprietary Trading Skill Evaluation and Educational Simulation software.</strong> The Company is <strong style={{ color: "#E0E8FF" }}>NOT a broker-dealer, NOT a registered investment adviser, NOT an investment firm, and does NOT manage, hold, or control client funds of any kind.</strong> All evaluation environments are software simulations. No real capital is deployed on any financial market on behalf of users. Nothing contained in these Terms of Service, on the Company's website, or within the platform constitutes investment advice, a solicitation, or an offer to buy or sell any financial instrument or security. None of the Services are subject to laws regulating the financial sector in the United States. The Company is not regulated by the Commodity Futures Trading Commission, the National Futures Association, or a similar authority. As a result, you will not receive regulatory protection associated with the financial sector with respect to the Services.
           </DisclaimerBox>
         ) : (
           <DisclaimerBox>
-            <strong style={{ color: "#E0E8FF" }}>ProbCapital LLC — технологическая компания, предоставляющая программное обеспечение для оценки торговых навыков и образовательного симулятора торговли.</strong> Компания <strong style={{ color: "#E0E8FF" }}>НЕ является брокером-дилером, НЕ является зарегистрированным инвестиционным советником, НЕ является инвестиционной фирмой и НЕ управляет, не хранит и не контролирует клиентские средства любого рода.</strong> Все оценочные среды являются программными симуляциями. Реальный капитал на финансовых рынках от имени пользователей не размещается. Ничто в настоящих Условиях, на сайте Компании или в платформе не является инвестиционной консультацией, предложением или призывом к покупке или продаже каких-либо финансовых инструментов или ценных бумаг. Ни одна из услуг Компании не подпадает под действие законодательства, регулирующего финансовый сектор США. Компания не регулируется Комиссией по торговле товарными фьючерсами (CFTC), Национальной фьючерсной ассоциацией (NFA) или аналогичным органом. Следовательно, в отношении услуг вам не предоставляется защита, связанная с регулированием финансового сектора.
+            <strong style={{ color: "#E0E8FF" }}>Probcapital LLC — технологическая компания, предоставляющая программное обеспечение для оценки торговых навыков и образовательного симулятора торговли.</strong> Компания <strong style={{ color: "#E0E8FF" }}>НЕ является брокером-дилером, НЕ является зарегистрированным инвестиционным советником, НЕ является инвестиционной фирмой и НЕ управляет, не хранит и не контролирует клиентские средства любого рода.</strong> Все оценочные среды являются программными симуляциями. Реальный капитал на финансовых рынках от имени пользователей не размещается. Ничто в настоящих Условиях, на сайте Компании или в платформе не является инвестиционной консультацией, предложением или призывом к покупке или продаже каких-либо финансовых инструментов или ценных бумаг. Ни одна из услуг Компании не подпадает под действие законодательства, регулирующего финансовый сектор США. Компания не регулируется Комиссией по торговле товарными фьючерсами (CFTC), Национальной фьючерсной ассоциацией (NFA) или аналогичным органом. Следовательно, в отношении услуг вам не предоставляется защита, связанная с регулированием финансового сектора.
           </DisclaimerBox>
         )}
 
@@ -125,9 +125,9 @@ export default function TermsPage() {
 
           <S title={ru ? "1. Принятие условий" : "1. Acceptance of Terms"}>
             {ru ? (
-              <p>Настоящие Условия использования («Условия») представляют собой юридически обязывающее соглашение между вами («Пользователь», «Клиент») и <strong style={{ color: "#E0E8FF" }}>ProbCapital LLC</strong>, компанией с ограниченной ответственностью, зарегистрированной в штате Делавэр (регистрационный номер: 10541343). Используя веб-сайт probcapital.com, приложение или любой сервис Компании, вы подтверждаете, что прочитали, поняли и безусловно принимаете настоящие Условия. Если вы не согласны с каким-либо положением, вы обязаны немедленно прекратить использование сервиса.</p>
+              <p>Настоящие Условия использования («Условия») представляют собой юридически обязывающее соглашение между вами («Пользователь», «Клиент») и <strong style={{ color: "#E0E8FF" }}>Probcapital LLC</strong>, компанией с ограниченной ответственностью, зарегистрированной в штате Делавэр (регистрационный номер: 10541343). Используя веб-сайт probcapital.com, приложение или любой сервис Компании, вы подтверждаете, что прочитали, поняли и безусловно принимаете настоящие Условия. Если вы не согласны с каким-либо положением, вы обязаны немедленно прекратить использование сервиса.</p>
             ) : (
-              <p>These Terms of Service ("Terms") constitute a legally binding agreement between you ("User", "Client") and <strong style={{ color: "#E0E8FF" }}>ProbCapital LLC</strong>, a Limited Liability Company organized under the laws of the State of Delaware (File Number: 10541343). By accessing or using the probcapital.com website, application, or any service offered by the Company, you confirm that you have read, understood, and unconditionally agree to be bound by these Terms. If you do not agree with any provision herein, you must immediately discontinue use of the Service.</p>
+              <p>These Terms of Service ("Terms") constitute a legally binding agreement between you ("User", "Client") and <strong style={{ color: "#E0E8FF" }}>Probcapital LLC</strong>, a Limited Liability Company organized under the laws of the State of Delaware (File Number: 10541343). By accessing or using the probcapital.com website, application, or any service offered by the Company, you confirm that you have read, understood, and unconditionally agree to be bound by these Terms. If you do not agree with any provision herein, you must immediately discontinue use of the Service.</p>
             )}
           </S>
 
@@ -142,7 +142,7 @@ export default function TermsPage() {
                   "Образовательные материалы и симуляционные сценарии.",
                 ]} />
                 <p style={{ marginTop: "12px" }}>Компания <strong style={{ color: "#E0E8FF" }}>не является</strong> брокером, дилером, инвестиционным советником, управляющей компанией или финансовым посредником. Все торговые среды являются исключительно программными симуляциями. Компания не управляет реальными активами пользователей и не размещает реальный капитал на финансовых рынках. Имитационная торговля в рамках Сервиса носит чисто фиктивный характер: сделки симулируются и не являются сделками с реальными финансовыми инструментами. Сумма, отображаемая в качестве капитала на вашем симулированном счёте в любой момент времени, носит симулированный характер, не является депозитом денежных средств и не имеет денежной стоимости. Вознаграждение или прибыль по результатам вашей имитационной торговли в процессе оценки не выплачиваются; выплаты по результатам производительности, где они предусмотрены, регулируются исключительно условиями выплат, описанными в разделе 6.</p>
-                <p style={{ marginTop: "12px" }}><strong style={{ color: "#E0E8FF" }}>Определение Simulated Funded.</strong> Сделки на оценочных счетах и на счетах этапа Simulated Funded не исполняются на живых рынках. Счёт Simulated Funded является симулированным счётом. Выплата — это контрактный платёж ProbCapital LLC на основе симулированных результатов, подлежащий проверке и правилам выплат; она не является долей прибыли от торговли на живом рынке.</p>
+                <p style={{ marginTop: "12px" }}><strong style={{ color: "#E0E8FF" }}>Определение Simulated Funded.</strong> Сделки на оценочных счетах и на счетах этапа Simulated Funded не исполняются на живых рынках. Счёт Simulated Funded является симулированным счётом. Выплата — это контрактный платёж Probcapital LLC на основе симулированных результатов, подлежащий проверке и правилам выплат; она не является долей прибыли от торговли на живом рынке.</p>
               </>
             ) : (
               <>
@@ -154,7 +154,7 @@ export default function TermsPage() {
                   "Educational resources and simulation scenario modules.",
                 ]} />
                 <p style={{ marginTop: "12px" }}>The Company is <strong style={{ color: "#E0E8FF" }}>NOT</strong> a broker-dealer, investment adviser, fund manager, or financial intermediary of any kind. All trading environments are software simulations only. The Company does not manage real user assets, does not deploy real capital on financial markets, and does not offer any form of investment product or financial service regulated under applicable securities law. Simulated trading within the Service is purely fictional: trades are simulated and are not trades in real financial instruments. The amount shown as capital in your simulated account at any point is simulated in nature, does not represent any deposit of funds, and has no monetary value. You will not be paid any remuneration or profits based on the results of your simulated trading in the Evaluation Process; performance-based payouts, where available, are governed exclusively by the payout terms described in Section 6.</p>
-                <p style={{ marginTop: "12px" }}><strong style={{ color: "#E0E8FF" }}>Simulated Funded — definition.</strong> Trades on evaluation accounts and on Simulated Funded accounts are not executed in live markets. A Simulated Funded account is a simulated account. A payout is a contractual payment by ProbCapital LLC based on simulated results, subject to review and the payout rules; it is not a share of live-market trading profits.</p>
+                <p style={{ marginTop: "12px" }}><strong style={{ color: "#E0E8FF" }}>Simulated Funded — definition.</strong> Trades on evaluation accounts and on Simulated Funded accounts are not executed in live markets. A Simulated Funded account is a simulated account. A payout is a contractual payment by Probcapital LLC based on simulated results, subject to review and the payout rules; it is not a share of live-market trading profits.</p>
               </>
             )}
           </S>
@@ -234,13 +234,13 @@ export default function TermsPage() {
               <>
                 <p style={{ marginBottom: "12px" }}>Программа оценки навыков ProbCapital — это структурированный процесс анализа торговой дисциплины и управления рисками в симулированной среде. После успешного прохождения всех этапов оценки клиент может получить доступ к расширенной симулированной торговой среде с условиями выплат, основанных на показателях производительности.</p>
                 <p style={{ marginBottom: "12px" }}>Если программа предусматривает выплаты по результатам производительности, такие выплаты представляют собой вознаграждение за торговые данные и сигналы, сгенерированные вами в рамках финансируемой симулированной среды, и регулируются условиями выплат, указанными в вашем личном кабинете. Для получения выплаты вы обязаны: (а) успешно пройти все обязательные этапы оценки; (б) пройти верификацию личности (KYC); (в) предоставить заполненную форму IRS W-9 (для резидентов США) или применимую форму W-8 (для нерезидентов США), если это требуется для налоговой отчётности; и (г) указать счёт для выплаты, открытый на ваше имя. Вы несёте единоличную ответственность за уплату любых налогов, сборов и пошлин, применимых к получаемым вами выплатам; Компания не оказывает налоговых консультаций.</p>
-                <WarnBox>Выплаты по результатам производительности производятся ProbCapital LLC из собственных операционных средств. Они не являются инвестиционной прибылью, доходностью ценных бумаг или какими-либо гарантированными доходами. Прошлые результаты оценки не гарантируют будущих выплат.</WarnBox>
+                <WarnBox>Выплаты по результатам производительности производятся Probcapital LLC из собственных операционных средств. Они не являются инвестиционной прибылью, доходностью ценных бумаг или какими-либо гарантированными доходами. Прошлые результаты оценки не гарантируют будущих выплат.</WarnBox>
               </>
             ) : (
               <>
                 <p style={{ marginBottom: "12px" }}>The ProbCapital Skill Evaluation Program is a structured process for assessing trading discipline and risk management within a software simulation environment. Upon successful completion of all required evaluation phases, a client may gain access to an expanded simulation environment with performance-based payout terms.</p>
                 <p style={{ marginBottom: "12px" }}>Where the program offers performance-based payouts, such payouts constitute a reward for the trading data and signals generated by you within the funded simulation environment, and are governed by the payout terms communicated in your Client Area. To receive a payout you must: (a) successfully complete all required evaluation phases; (b) complete identity verification (KYC); (c) provide a completed IRS Form W-9 (US persons) or applicable W-8 form (non-US persons) where required for tax reporting; and (d) designate a payout account held in your own name. You are solely responsible for the payment of any taxes, levies, or fees applicable to payouts you receive; the Company does not provide tax advice.</p>
-                <WarnBox>Performance-based payouts are made by ProbCapital LLC from its own operating funds. They do not constitute investment returns, securities income, or any form of guaranteed earnings. Past evaluation performance does not guarantee future payouts.</WarnBox>
+                <WarnBox>Performance-based payouts are made by Probcapital LLC from its own operating funds. They do not constitute investment returns, securities income, or any form of guaranteed earnings. Past evaluation performance does not guarantee future payouts.</WarnBox>
               </>
             )}
           </S>
@@ -275,9 +275,9 @@ export default function TermsPage() {
 
           <S title={ru ? "8. Интеллектуальная собственность" : "8. Intellectual Property"}>
             {ru ? (
-              <p>Весь контент, программное обеспечение, алгоритмы, торговые марки, логотипы, дизайн и материалы, доступные на сайте probcapital.com и в платформе ProbCapital, являются исключительной собственностью ProbCapital LLC и защищены действующим законодательством США и международным законодательством об интеллектуальной собственности. Вам предоставляется ограниченная, непередаваемая, отзывная лицензия на использование Сервиса исключительно в личных некоммерческих целях. Любое воспроизведение, распространение, изменение или создание производных материалов без предварительного письменного согласия Компании строго запрещено.</p>
+              <p>Весь контент, программное обеспечение, алгоритмы, торговые марки, логотипы, дизайн и материалы, доступные на сайте probcapital.com и в платформе ProbCapital, являются исключительной собственностью Probcapital LLC и защищены действующим законодательством США и международным законодательством об интеллектуальной собственности. Вам предоставляется ограниченная, непередаваемая, отзывная лицензия на использование Сервиса исключительно в личных некоммерческих целях. Любое воспроизведение, распространение, изменение или создание производных материалов без предварительного письменного согласия Компании строго запрещено.</p>
             ) : (
-              <p>All content, software, algorithms, trademarks, logos, design elements, and materials available on probcapital.com and within the ProbCapital platform are the exclusive property of ProbCapital LLC and are protected under applicable US and international intellectual property law. You are granted a limited, non-transferable, revocable license to use the Service solely for your own personal, non-commercial evaluation purposes. Any reproduction, distribution, modification, or creation of derivative works without the prior written consent of the Company is strictly prohibited.</p>
+              <p>All content, software, algorithms, trademarks, logos, design elements, and materials available on probcapital.com and within the ProbCapital platform are the exclusive property of Probcapital LLC and are protected under applicable US and international intellectual property law. You are granted a limited, non-transferable, revocable license to use the Service solely for your own personal, non-commercial evaluation purposes. Any reproduction, distribution, modification, or creation of derivative works without the prior written consent of the Company is strictly prohibited.</p>
             )}
           </S>
 
@@ -291,9 +291,9 @@ export default function TermsPage() {
 
           <S title={ru ? "10. Ограничение ответственности" : "10. Limitation of Liability"}>
             {ru ? (
-              <p>В максимальной степени, допускаемой применимым законодательством, ProbCapital LLC не несёт ответственности за косвенные, случайные, специальные, последующие или штрафные убытки, включая упущенную выгоду, потерю данных или деловой репутации. Совокупная ответственность Компании перед вами не может превышать общей суммы взносов, уплаченных вами за 12 месяцев, предшествующих предъявлению претензии. Данное ограничение не применяется в случаях умысла, грубой халатности или причинения вреда здоровью по вине Компании.</p>
+              <p>В максимальной степени, допускаемой применимым законодательством, Probcapital LLC не несёт ответственности за косвенные, случайные, специальные, последующие или штрафные убытки, включая упущенную выгоду, потерю данных или деловой репутации. Совокупная ответственность Компании перед вами не может превышать общей суммы взносов, уплаченных вами за 12 месяцев, предшествующих предъявлению претензии. Данное ограничение не применяется в случаях умысла, грубой халатности или причинения вреда здоровью по вине Компании.</p>
             ) : (
-              <p>To the maximum extent permitted by applicable law, ProbCapital LLC shall not be liable for any indirect, incidental, special, consequential, or punitive damages, including loss of profits, data, or goodwill, arising out of or in connection with your use of the Service. The Company's total aggregate liability to you for any claims arising under these Terms shall not exceed the total fees paid by you to the Company in the twelve (12) months immediately preceding the claim. Nothing herein limits liability for intentional misconduct, gross negligence, or personal injury caused by the Company's fault.</p>
+              <p>To the maximum extent permitted by applicable law, Probcapital LLC shall not be liable for any indirect, incidental, special, consequential, or punitive damages, including loss of profits, data, or goodwill, arising out of or in connection with your use of the Service. The Company's total aggregate liability to you for any claims arising under these Terms shall not exceed the total fees paid by you to the Company in the twelve (12) months immediately preceding the claim. Nothing herein limits liability for intentional misconduct, gross negligence, or personal injury caused by the Company's fault.</p>
             )}
           </S>
 
@@ -375,7 +375,7 @@ export default function TermsPage() {
                 }}>
                   <div style={{ marginBottom: "6px" }}>⚖️ <a href="mailto:legal@probcapital.com" style={{ color: "#00D4AA", fontWeight: 600, textDecoration: "none" }}>legal@probcapital.com</a></div>
                   <div style={{ marginBottom: "6px" }}>📧 <a href="mailto:support@probcapital.com" style={{ color: "#00D4AA", fontWeight: 600, textDecoration: "none" }}>support@probcapital.com</a></div>
-                  <div style={{ fontSize: "13px", color: "#5A6278", marginTop: "8px" }}>ProbCapital LLC · 8 The Green, Suite B · Dover, DE 19901 · USA</div>
+                  <div style={{ fontSize: "13px", color: "#5A6278", marginTop: "8px" }}>Probcapital LLC · 8 The Green, Suite B · Dover, DE 19901 · USA</div>
                 </div>
               </>
             ) : (
@@ -387,7 +387,7 @@ export default function TermsPage() {
                 }}>
                   <div style={{ marginBottom: "6px" }}>⚖️ <a href="mailto:legal@probcapital.com" style={{ color: "#00D4AA", fontWeight: 600, textDecoration: "none" }}>legal@probcapital.com</a></div>
                   <div style={{ marginBottom: "6px" }}>📧 <a href="mailto:support@probcapital.com" style={{ color: "#00D4AA", fontWeight: 600, textDecoration: "none" }}>support@probcapital.com</a></div>
-                  <div style={{ fontSize: "13px", color: "#5A6278", marginTop: "8px" }}>ProbCapital LLC · 8 The Green, Suite B · Dover, DE 19901 · USA</div>
+                  <div style={{ fontSize: "13px", color: "#5A6278", marginTop: "8px" }}>Probcapital LLC · 8 The Green, Suite B · Dover, DE 19901 · USA</div>
                 </div>
               </>
             )}

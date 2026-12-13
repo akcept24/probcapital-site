@@ -146,7 +146,7 @@ export default function ContactPage() {
               {ru ? "Юридический адрес" : "Registered Office"}
             </div>
             <div style={{ color: "#B0B8D1", fontSize: "14px", lineHeight: 1.7 }}>
-              ProbCapital LLC · 8 The Green, Suite B · Dover, DE 19901 · USA
+              Probcapital LLC · 8 The Green, Suite B · Dover, DE 19901 · USA
             </div>
             <div style={{ color: "#5A6278", fontSize: "12px", marginTop: "6px" }}>
               {ru

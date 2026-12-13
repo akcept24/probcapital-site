@@ -63,7 +63,7 @@ $ sudo make-me-a-millionaire
 Permission denied (and nice try 😄)</div>
     <p>But we respect the hustle. Here's a cookie 🍪 — now go trade honestly: our challenges go up to $400,000.</p>
     <a class="btn" href="https://www.probcapital.com/">← Back to trading</a>
-    <p class="tiny">ProbCapital LLC · This page is a 404 with a sense of humor. The status code is real, the secrets are not here.</p>
+    <p class="tiny">Probcapital LLC · This page is a 404 with a sense of humor. The status code is real, the secrets are not here.</p>
   </div>
 </body>
 </html>`;

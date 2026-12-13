@@ -4,7 +4,7 @@
 
 # === BRAND INFORMATION ===
 Brand: ProbCapital
-Legal Name: ProbCapital LLC
+Legal Name: Probcapital LLC
 Type: Proprietary Trading Evaluation Platform
 Industry: Financial Technology, Trading Education
 Founded: 2024
@@ -51,7 +51,7 @@ Risk-Disclosure: All accounts are simulated environments
 Compliance: Not a broker or investment adviser; all accounts are simulated environments
 
 # === SOCIAL PROOF ===
-Payouts: performance payouts are paid by ProbCapital LLC from its own operating funds under published terms
+Payouts: performance payouts are paid by Probcapital LLC from its own operating funds under published terms
 Countries-Served: Global
 Average-Payout-Time: 24-48 hours after approval (for performance-based compensation requests)
 

@@ -139,7 +139,7 @@ We don't micromanage your strategy. If it's profitable and within risk limits, t
 
 ### Real Numbers
 
-- **Payouts from company funds** — performance payouts are paid by ProbCapital LLC under published terms
+- **Payouts from company funds** — performance payouts are paid by Probcapital LLC under published terms
 - **Simulated accounts** — every account is a simulated trading environment
 - **24–48 hours after approval** — standard payout processing time
 

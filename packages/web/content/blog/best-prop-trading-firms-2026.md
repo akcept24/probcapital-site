@@ -96,7 +96,7 @@ Start with any account size and scale up based on performance:
 
 ## Pricing That Makes Sense
 
-### Transparent Pricing (One-Time Fee)
+### Transparent Pricing (One-Time Fee on FX Challenges)
 
 | Account Size | Standard | Aggressive |
 |--------------|----------|------------|

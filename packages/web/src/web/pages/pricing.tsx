@@ -98,12 +98,12 @@ export default function PricingPage() {
         <div style={{ marginBottom: "56px", textAlign: "center" }}>
           <Badge>{ru ? "Тарифные планы" : "Pricing"}</Badge>
           <h1 className="font-display" style={{ fontSize: "clamp(40px, 5.5vw, 72px)", fontWeight: 800, letterSpacing: "-0.03em", marginBottom: "16px", lineHeight: 1.05 }}>
-            {ru ? "Один взнос. Без скрытых сборов." : "One fee. No hidden charges."}
+            {ru ? "Прозрачные цены. Без скрытых сборов." : "Transparent pricing. No hidden charges."}
           </h1>
           <p style={{ color: "#606880", fontSize: "15px", lineHeight: 1.8, maxWidth: "560px", margin: "0 auto" }}>
             {ru
-              ? "Оплатите разовый оценочный взнос и получите доступ к симулированному торговому счёту. Взнос засчитывается в счёт первой выплаты при её получении."
-              : "Pay a one-time evaluation fee and get access to a simulated trading account. The fee is credited back on your first payout."}
+              ? "Разовый оценочный взнос на FX-челленджах или помесячный план для фьючерсов — каждый взнос засчитывается в счёт первой выплаты."
+              : "One-time evaluation fees on FX challenges, monthly plans for Futures — every fee is credited back on your first payout."}
           </p>
           <div style={{ marginTop: "16px" }}>
             <Chip label={ru ? "Симулированный счёт" : "Simulated Account"} />
@@ -435,14 +435,14 @@ export default function PricingPage() {
               ["💸", "Выплата до 90%", "При достижении целевых показателей"],
               ["🔄", "1 бесплатный рестарт", "На планах Aggressive, при первой неудачной попытке"],
               ["📞", "Поддержка 24/7", "Живой чат: ответ в течение пары минут"],
-              ["🛡️", "Без скрытых комиссий", "Один взнос, больше ничего"],
+              ["🛡️", "Без скрытых комиссий", "Разовый взнос на FX-челленджах"],
               ["📋", "Все инструменты", "Forex, индексы, металлы, крипто"],
             ] : [
               ["📊", "Simulated Account", "Live market data in real-time"],
               ["💸", "Up to 90% Payout", "Upon hitting profit targets"],
               ["🔄", "1 Free Re-take", "On Aggressive plans, on first failed attempt"],
               ["📞", "24/7 Support", "Live chat: replies within minutes"],
-              ["🛡️", "No Hidden Fees", "One fee, nothing else"],
+              ["🛡️", "No Hidden Fees", "One-time fee on FX challenges"],
               ["📋", "All Instruments", "Forex, indices, metals, crypto"],
             ]).map(([icon, title, desc]) => (
               <div key={title as string} style={{

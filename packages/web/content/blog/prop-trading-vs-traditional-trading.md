@@ -16,7 +16,7 @@ keywords: ["prop trading", "proprietary trading", "retail trading", "funded trad
 
 | Factor | **Prop Trading** | **Traditional Trading** |
 |--------|------------------|-------------------------|
-| **Capital Required** | $79-$1,299 (one-time) | $10,000+ minimum | ✅ **Prop wins**
+| **Capital Required** | $79-$1,299 one-time (FX challenges); futures from $67/mo | $10,000+ minimum | ✅ **Prop wins**
 | **Buying Power** | Up to $400,000 | Your own capital only | ✅ **Prop wins**
 | **Risk** | Lose evaluation fee only | Lose entire capital | ✅ **Prop wins**
 | **Profit Split** | 80-90% | 100% | ❌ **Traditional wins**

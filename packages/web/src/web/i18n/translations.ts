@@ -59,7 +59,7 @@ export const t = {
     ch_badge: "Pricing",
     ch_h2_1: "Choose Your",
     ch_h2_2: "Challenge",
-    ch_sub: "One-time fee. No subscriptions. Evaluation fee rebate on first approved payout.",
+    ch_sub: "On FX challenges: one-time fee, no subscriptions. Evaluation fee rebate on first approved payout.",
     ch_standard: "Standard",
     ch_aggressive: "Aggressive",
     ch_popular: "⭐ MOST POPULAR",
@@ -296,13 +296,13 @@ export const t = {
     cta_btn1: "Start Your Challenge →",
     cta_btn2: "Learn More",
     cta_t1: "Evaluation fee rebate on first approved payout",
-    cta_t2: "No subscriptions ever",
+    cta_t2: "One-time fee on FX challenges",
     cta_t3: "Funded account review within 24 hours",
     cta_t4: "Performance-based payouts",
 
     // FAQ section CTA + microcopy
     faq_cta: "Start Your Challenge →",
-    faq_micro: "Fee refunded on first payout · No subscriptions · Funded account review within 24 hours",
+    faq_micro: "Fee refunded on first payout · One-time fee on FX challenges · Funded account review within 24 hours",
 
     // Footer
     footer_desc: "Trading skill assessment platform for disciplined traders. Delaware LLC, File #10541343.",
@@ -400,7 +400,7 @@ export const t = {
     ch_badge: "Тарифы",
     ch_h2_1: "Выберите свой",
     ch_h2_2: "Челлендж",
-    ch_sub: "Разовая оплата. Без подписок. Рибейт оценочного взноса при первой одобренной выплате.",
+    ch_sub: "На FX-челленджах: разовая оплата, без подписок. Рибейт оценочного взноса при первой одобренной выплате.",
     ch_standard: "Стандартный",
     ch_aggressive: "Агрессивный",
     ch_popular: "⭐ ПОПУЛЯРНЫЙ",
@@ -637,13 +637,13 @@ export const t = {
     cta_btn1: "Начать челлендж →",
     cta_btn2: "Узнать больше",
     cta_t1: "Рибейт взноса при первой одобренной выплате",
-    cta_t2: "Никаких подписок",
+    cta_t2: "Разовый взнос на FX-челленджах",
     cta_t3: "Рассмотрение счёта в течение 24 часов",
     cta_t4: "Выплаты за результаты",
 
     // FAQ section CTA + microcopy
     faq_cta: "Начать челлендж →",
-    faq_micro: "Возврат взноса при первой выплате · Без подписок · Рассмотрение счёта в течение 24 часов",
+    faq_micro: "Возврат взноса при первой выплате · Разовый взнос на FX-челленджах · Рассмотрение счёта в течение 24 часов",
 
     // Footer
     footer_desc: "Программное обеспечение для оценки торговых навыков и образовательные симуляции. Делавэр LLC, Рег. №10541343.",

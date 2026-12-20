@@ -1,4 +1,5 @@
 import { useLang } from "../i18n/LangContext";
+import { FREE_TRIAL_URL } from "../lib/links";
 import { Instagram, Send } from "lucide-react";
 
 const SOCIAL_LINKS = [
@@ -29,6 +30,8 @@ export default function Footer() {
         { label: ru ? "Скейлинг" : "Scaling", href: "/scaling" },
         { label: ru ? "Возможности" : "Features", href: "/#features" },
         { label: ru ? "Выплаты" : "Payouts", href: "/payouts" },
+        { label: "FAQ", href: "/#faq" },
+        { label: ru ? "Бесплатный триал" : "Free Trial", href: FREE_TRIAL_URL },
       ],
     },
     {
@@ -45,7 +48,7 @@ export default function Footer() {
   ];
 
   return (
-    <footer style={{ borderTop: "1px solid rgba(255,255,255,0.06)", paddingTop: "56px", paddingBottom: "32px", paddingLeft: "24px", paddingRight: "24px" }}>
+    <footer className="pc-footer" style={{ borderTop: "1px solid rgba(255,255,255,0.06)", paddingTop: "56px", paddingBottom: "32px", paddingLeft: "24px", paddingRight: "24px" }}>
       <div style={{ maxWidth: "1200px", margin: "0 auto" }}>
 
         {/* Top grid: brand + columns */}

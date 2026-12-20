@@ -218,7 +218,7 @@ export default function AboutPage() {
       {/* ══════════ HERO ══════════ */}
       <section style={{ position: "relative", display: "flex", alignItems: "center", overflow: "hidden" }}>
         <GridLines />
-        <Glow top="10%" left="50%" size={900} opacity={0.06} />
+        <Glow top="-18%" left="50%" size={900} opacity={0.05} />
         <Glow top="60%" right="-5%" size={400} opacity={0.05} />
 
         {/* Thin horizontal accent line */}
@@ -269,7 +269,7 @@ export default function AboutPage() {
               <div key={s.l} style={{
                 display: "flex", alignItems: "center", gap: "10px",
                 padding: "10px 22px", borderRadius: "100px",
-                background: "rgba(255,255,255,0.04)",
+                background: "rgba(8,12,20,0.72)",
                 border: "1px solid rgba(255,255,255,0.08)",
               }}>
                 <span style={{ color: "#00D4AA", fontWeight: 800, fontSize: "14px", letterSpacing: "-0.01em" }}>{s.v}</span>

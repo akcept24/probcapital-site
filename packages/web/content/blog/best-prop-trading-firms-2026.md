@@ -82,14 +82,15 @@ Start with any account size and scale up based on performance:
 
 | Your Balance | Next Step | Max Scaling |
 |--------------|-----------|-------------|
+| $5,000 | $10,000 | → $2M |
 | $10,000 | $25,000 | → $2M |
 | $50,000 | $100,000 | → $2M |
 | $100,000 | $200,000 | → $2M |
 | $200,000 | $400,000 | → $2M |
 
 **Scaling Rules:**
-- Minimum 10% profit on current account
-- 60 days of trading
+- Make +10% net profit on your funded account
+- Account size increases by 25% after a review — at most once per 30 days
 - No breaches or major rule violations
 
 ---
@@ -210,7 +211,7 @@ Trade and monitor your account from anywhere:
 
 Visit [probcapital.com/pricing](https://probcapital.com/pricing) and select:
 
-1. **Account size** ($10k to $400k)
+1. **Account size** ($5k to $400k)
 2. **Challenge type** (Standard or Aggressive)
 3. **Payment method** (crypto)
 
@@ -236,7 +237,7 @@ No. We are a registered LLC in Delaware, USA. Performance payouts are made by th
 
 ### What happens if I fail?
 
-You can retake the challenge with a 20% discount. Many successful traders fail their first attempt — it's part of the learning process.
+On Aggressive plans, your first failed attempt comes with 1 free re-take. On other plans you can start a new challenge at the standard fee. Many successful traders fail their first attempt — it's part of the learning process.
 
 ### Can I have multiple accounts?
 

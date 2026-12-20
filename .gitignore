@@ -21,7 +21,10 @@ report.[0-9]_.[0-9]_.[0-9]_.[0-9]_.json
 # local databases
 *.db
 
-# dotenv environment variable files
+# dotenv environment variable files (SECURITY-STANDARD A.2: .env* wholesale)
+.env*
+vercel-env*.txt
+*-ready.txt
 .env
 .env.development.local
 .env.test.local

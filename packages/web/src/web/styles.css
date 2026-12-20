@@ -168,5 +168,32 @@ html { scroll-behavior: smooth; }
    entirely (ShipAudit cleanup, 2026-11-14). */
 @keyframes pc-pulse { 0%,100% { opacity: .35 } 50% { opacity: 1 } }
 @media (max-width: 900px) { .hiw-connector { display: none !important; } }
+
+/* Anchor targets must clear the sticky navbar when scrolled into view
+   (footer deep links: /#faq, /#challenges, /#features, /privacy#ccpa). */
+section[id], [id="ccpa"] { scroll-margin-top: 84px; }
+
+/* Support chat bubble on small screens: shrink it, tuck it into the
+   corner above the safe-area inset, and give the footer extra bottom
+   room so at max scroll the bubble never covers footer links
+   ("Do Not Sell My Info" etc.). */
+@media (max-width: 640px) {
+  .pc-chat-root { bottom: calc(0.75rem + env(safe-area-inset-bottom)) !important; right: 0.75rem !important; }
+  .pc-chat-bubble { width: 3rem !important; height: 3rem !important; }
+  .pc-footer { padding-bottom: 104px !important; }
+}
+
+/* Horizontally scrollable tables (e.g. /payouts Plan Conditions):
+   edge shadows appear only while there is more content off-screen,
+   so a clipped column is visibly scrollable instead of looking cut. */
+.pc-scroll-x {
+  overflow-x: auto;
+  background:
+    linear-gradient(90deg, #1A1D27 30%, rgba(26,29,39,0)) left center / 32px 100% no-repeat,
+    linear-gradient(-90deg, #1A1D27 30%, rgba(26,29,39,0)) right center / 32px 100% no-repeat,
+    radial-gradient(farthest-side at 0 50%, rgba(0,0,0,0.5), transparent) left center / 12px 100% no-repeat,
+    radial-gradient(farthest-side at 100% 50%, rgba(0,0,0,0.5), transparent) right center / 12px 100% no-repeat;
+  background-attachment: local, local, scroll, scroll;
+}
 .markdown-content { max-width: 800px; margin: 0 auto; padding: 0 20px; }
 .markdown-content * { scroll-margin-top: 100px; }

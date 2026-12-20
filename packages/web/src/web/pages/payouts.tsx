@@ -55,8 +55,8 @@ export default function PayoutsPage() {
           <div style={{ padding: "20px 24px", borderBottom: "1px solid rgba(255,255,255,0.07)" }}>
             <h2 style={{ fontSize: "17px", fontWeight: 700, margin: 0 }}>{ru ? "Условия по планам" : "Plan Conditions"}</h2>
           </div>
-          <div style={{ overflowX: "auto" }}>
-            <table style={{ width: "100%", borderCollapse: "collapse" }}>
+          <div className="pc-scroll-x">
+            <table style={{ width: "100%", minWidth: "560px", borderCollapse: "collapse" }}>
               <thead>
                 <tr style={{ borderBottom: "1px solid rgba(255,255,255,0.05)" }}>
                   {[ru ? "План" : "Plan", ru ? "Сплит прибыли" : "Profit Split", ru ? "Частота" : "Frequency", ru ? "Минимум" : "Minimum"].map(h => (

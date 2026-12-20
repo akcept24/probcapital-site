@@ -49,7 +49,7 @@ export default function LiveChat() {
   }, []);
 
   return (
-    <div className="fixed bottom-6 right-6 z-50 flex flex-col items-end gap-2">
+    <div className="pc-chat-root fixed bottom-6 right-6 z-50 flex flex-col items-end gap-2">
       {/* Support panel */}
       {open && (
         <div
@@ -132,7 +132,7 @@ export default function LiveChat() {
         onClick={toggle}
         onMouseEnter={() => setHovered(true)}
         onMouseLeave={() => setHovered(false)}
-        className="w-14 h-14 rounded-full flex items-center justify-center transition-all duration-200 gold-gradient"
+        className="pc-chat-bubble w-14 h-14 rounded-full flex items-center justify-center transition-all duration-200 gold-gradient"
         style={{ boxShadow: "0 4px 24px rgba(0,212,170,0.4)", transform: hovered || open ? "scale(1.08)" : "scale(1)" }}
         aria-label={open ? l.close : l.open}
         aria-expanded={open}

@@ -1,5 +1,5 @@
-import { Suspense, lazy } from "react";
-import { Route, Switch, Redirect } from "wouter";
+import { Suspense, lazy, useEffect } from "react";
+import { Route, Switch, Redirect, useLocation } from "wouter";
 import LiveChat from "./components/LiveChat";
 import { Provider } from "./components/provider";
 import { LangProvider } from "./i18n/LangContext";
@@ -53,10 +53,77 @@ function LoadingScreen() {
   );
 }
 
+// Scroll to the element named by the URL hash once it actually exists.
+// Footer / cross-page links are plain anchors ("/#faq", "/privacy#ccpa"):
+// the browser's native anchor jump fires before the lazy route chunk has
+// rendered, so without this the visitor lands at the top of the page and
+// the link looks dead. Poll briefly — chunks render within a few frames.
+function HashScroller() {
+  const [location] = useLocation();
+  useEffect(() => {
+    const id = window.location.hash.replace(/^#/, "");
+    if (!id) return;
+    let tries = 0;
+    const timer = window.setInterval(() => {
+      const el = document.getElementById(id);
+      if (el) {
+        el.scrollIntoView();
+        window.clearInterval(timer);
+      } else if (++tries >= 30) {
+        window.clearInterval(timer);
+      }
+    }, 100);
+    return () => window.clearInterval(timer);
+  }, [location]);
+  return null;
+}
+
+// Warm every route chunk during idle time after the first page renders.
+// Without this, each first visit to a route shows the Suspense splash
+// ("ProbCapital" pulse) for as long as its chunk takes to download.
+function PrefetchRoutes() {
+  useEffect(() => {
+    const loaders = [
+      () => import("./pages/index"),
+      () => import("./pages/pricing"),
+      () => import("./pages/futures"),
+      () => import("./pages/scaling"),
+      () => import("./pages/payouts"),
+      () => import("./pages/rules"),
+      () => import("./pages/about"),
+      () => import("./pages/help"),
+      () => import("./pages/contact"),
+      () => import("./pages/blog"),
+      () => import("./pages/blog-article"),
+      () => import("./pages/terms"),
+      () => import("./pages/privacy"),
+      () => import("./pages/risk"),
+      () => import("./pages/aml"),
+      () => import("./pages/refund"),
+    ];
+    let i = 0;
+    let cancelled = false;
+    let timer = 0;
+    const step = () => {
+      if (cancelled || i >= loaders.length) return;
+      loaders[i++]().catch(() => {});
+      timer = window.setTimeout(step, 350);
+    };
+    timer = window.setTimeout(step, 1500);
+    return () => {
+      cancelled = true;
+      window.clearTimeout(timer);
+    };
+  }, []);
+  return null;
+}
+
 function App() {
   return (
     <Provider>
       <LangProvider>
+        <HashScroller />
+        <PrefetchRoutes />
         <Suspense fallback={<LoadingScreen />}>
           <Switch>
             <Route path="/" component={Index} />

@@ -10,14 +10,29 @@ const navItems = [
   { key: "nav_faq" as const, id: "faq" },
 ];
 
+// The target sections live on the lazily-loaded home page: after navigating
+// from another route the element may not exist for a second or more. Poll
+// for it (same approach as HashScroller in app.tsx) instead of a fixed
+// timeout — a fixed delay silently lost the race and left the user at the
+// top of the page (QA finding 2026-12-13, repeated 2026-12-20).
+let scrollPoll: number | undefined;
 function scrollToSection(id: string) {
-  setTimeout(() => {
+  if (scrollPoll !== undefined) window.clearInterval(scrollPoll);
+  let tries = 0;
+  const attempt = (): boolean => {
     const el = document.getElementById(id);
-    if (el) {
-      const top = el.getBoundingClientRect().top + window.scrollY - 72;
-      window.scrollTo({ top, behavior: "smooth" });
+    if (!el) return false;
+    const top = el.getBoundingClientRect().top + window.scrollY - 72;
+    window.scrollTo({ top, behavior: "smooth" });
+    return true;
+  };
+  if (attempt()) return;
+  scrollPoll = window.setInterval(() => {
+    if (attempt() || ++tries >= 30) {
+      if (scrollPoll !== undefined) window.clearInterval(scrollPoll);
+      scrollPoll = undefined;
     }
-  }, 50);
+  }, 100);
 }
 
 export default function Navbar({ sticky = false }: { sticky?: boolean }) {
@@ -43,10 +58,8 @@ export default function Navbar({ sticky = false }: { sticky?: boolean }) {
     setMenuOpen(false);
     if (location !== "/") {
       navigate("/");
-      setTimeout(() => scrollToSection(id), 200);
-    } else {
-      scrollToSection(id);
     }
+    scrollToSection(id);
   }
 
   function handleLogoClick(e: React.MouseEvent) {

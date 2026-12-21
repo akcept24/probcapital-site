@@ -180,7 +180,12 @@ export default function Footer() {
           <div style={{ fontSize: "12px", color: "#9098B8" }}>
             {ru ? `© ${new Date().getFullYear()} Probcapital LLC. Все права защищены.` : `© ${new Date().getFullYear()} Probcapital LLC. All rights reserved.`}
           </div>
-          <div style={{ display: "flex", flexWrap: "wrap", gap: "16px", fontSize: "12px" }}>
+          {/* Right padding keeps these links clear of the fixed LiveChat
+              bubble (bottom-6/right-6, 56px wide → 80px zone) at max scroll
+              on desktop; on mobile the styles.css .pc-footer rule adds
+              bottom room instead. Without it the bubble covers the end of
+              "Do Not Sell My Info" (QA finding, 2026-12-21). */}
+          <div style={{ display: "flex", flexWrap: "wrap", gap: "16px", fontSize: "12px", paddingRight: "88px" }}>
             {[
               { label: ru ? "Условия" : "Terms", href: "/terms" },
               { label: ru ? "Конфиденциальность" : "Privacy", href: "/privacy" },

@@ -18,17 +18,7 @@ const labels = {
     contact: "Contact page",
     open: "Open support panel",
   },
-  ru: {
-    tooltip: "Онлайн поддержка",
-    close: "Закрыть",
-    title: "Чем мы можем помочь?",
-    email: "Написать на email",
-    emailAddr: "support@probcapital.com",
-    telegram: "Telegram",
-    telegramHandle: "@probcapital_support_bot",
-    contact: "Страница контактов",
-    open: "Открыть панель поддержки",
-  },
+  
 };
 
 export default function LiveChat() {

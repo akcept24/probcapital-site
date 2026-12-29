@@ -1,13 +1,13 @@
 import { useLang } from "../i18n/LangContext";
 
 const principles = [
-  { icon: "⚡", en: { t: "Reward Requests Anytime", d: "Every plan — request a performance reward whenever you want it, once on a Simulated Funded account (min $50, KYC verified)" }, ru: { t: "Запрос выплаты в любое время", d: "Любой план — запрашивайте выплату, когда удобно, после получения Funded-счёта (мин. $50, верификация KYC)" } },
-  { icon: "💰", en: { t: "Up to 90% Split", d: "Performance split up to 90% on Aggressive, 80% on Standard" }, ru: { t: "Сплит до 90%", d: "До 90% прибыли на Aggressive, 80% — на Standard" } },
-  { icon: "↩️", en: { t: "Fee Rebate", d: "Evaluation fee returned with your first approved reward" }, ru: { t: "Возврат комиссии", d: "Комиссия за оценку возвращается с первой одобренной выплатой" } },
-  { icon: "🏦", en: { t: "Paid by Probcapital LLC", d: "Rewards are paid by the company from its own operating funds" }, ru: { t: "Платит Probcapital LLC", d: "Выплаты производит компания из собственных операционных средств" } },
-  { icon: "🪪", en: { t: "KYC-Verified", d: "Identity verification before the first reward — stated in the Terms" }, ru: { t: "Верификация KYC", d: "Подтверждение личности перед первой выплатой — прописано в условиях" } },
-  { icon: "📜", en: { t: "Rules in Writing", d: "Drawdown and daily loss limits are published before you pay" }, ru: { t: "Правила — письменно", d: "Лимиты просадки и дневного убытка опубликованы до оплаты" } },
-  { icon: "🔍", en: { t: "No Hidden Deductions", d: "The split in the plan is the split applied to your reward" }, ru: { t: "Без скрытых вычетов", d: "Сплит из вашего плана — это сплит вашей выплаты" } },
+  { icon: "⚡", en: { t: "Reward Requests Anytime", d: "Every plan — request a performance reward whenever you want it, once on a Simulated Funded account (min $50, KYC verified)" },  },
+  { icon: "💰", en: { t: "Up to 90% Split", d: "Performance split up to 90% on Aggressive, 80% on Standard" },  },
+  { icon: "↩️", en: { t: "Fee Rebate", d: "Evaluation fee returned with your first approved reward" },  },
+  { icon: "🏦", en: { t: "Paid by Probcapital LLC", d: "Rewards are paid by the company from its own operating funds" },  },
+  { icon: "🪪", en: { t: "KYC-Verified", d: "Identity verification before the first reward — stated in the Terms" },  },
+  { icon: "📜", en: { t: "Rules in Writing", d: "Drawdown and daily loss limits are published before you pay" },  },
+  { icon: "🔍", en: { t: "No Hidden Deductions", d: "The split in the plan is the split applied to your reward" },  },
 ];
 
 const labels = {
@@ -21,16 +21,7 @@ const labels = {
     stat3: "24–48h", label3: "Reward After Approval",
     stat4: "15%", label4: "Max Affiliate Commission",
   },
-  ru: {
-    badge: "Выплаты",
-    h2_1: "Условия выплат.",
-    h2_2: "Письменно.",
-    sub: "Никаких скриншотов трейдеров и выдуманных итогов. Только условия выплат программы — опубликованы здесь и в условиях до того, как вы заплатите хоть цент.",
-    stat1: "90%", label1: "Максимальный сплит прибыли",
-    stat2: "$400K", label2: "Макс. симулированный капитал",
-    stat3: "24–48ч", label3: "Выплата после одобрения",
-    stat4: "15%", label4: "Макс. партнёрская комиссия",
-  },
+  
 };
 
 export default function LivePayouts() {

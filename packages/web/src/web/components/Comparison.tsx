@@ -27,31 +27,7 @@ const labels = {
     note: "Based on publicly available information from selected prop trading evaluation firms as of 2026. Features and policies vary; verify directly with each firm.",
     cta: "Start Evaluation →",
   },
-  ru: {
-    badge: "Почему ProbCapital",
-    h2_1: "Как мы сравниваемся с",
-    h2_2: "другими фирмами",
-    sub: "На основе публично доступной информации. Условия могут отличаться у разных компаний.",
-    us: "ProbCapital",
-    them: "Другие фирмы",
-    rows: [
-      { feature: "Рассмотрение счёта в течение 24 часов после прохождения", us: true, them: false },
-      { feature: "Рибейт взноса при первой одобренной выплате", us: true, them: false },
-      { feature: "Выплаты по результатам оценки", us: true, them: false },
-      { feature: "Без минимума дней (Агрессивный)", us: true, them: false },
-      { feature: "Собственный веб-терминал ProbTrader", us: true, them: false },
-      { feature: "Торговля на новостях", us: true, them: false },
-      { feature: "EA / алгоритмическая торговля", us: true, them: false },
-      { feature: "Поддержка 24/7", us: true, them: false },
-      { feature: "Масштабирование до $2 000 000", us: true, them: false },
-      { feature: "Выплаты USDT и Wise", us: true, them: false },
-      { feature: "1 бесплатный рестарт при провале (планы Aggressive)", us: true, them: false },
-      { feature: "Скрытые правила", us: false, them: true },
-      { feature: "Ограничения масштабирования", us: false, them: true },
-    ],
-    note: "На основе публично доступной информации от отдельных компаний по оценке проп-трейдинга по состоянию на 2026 год. Условия и политики могут различаться; проверяйте непосредственно у каждой компании.",
-    cta: "Начать оценку →",
-  },
+  
 };
 
 export default function Comparison() {

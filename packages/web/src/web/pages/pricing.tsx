@@ -81,13 +81,12 @@ const InfoNote = ({ children }: { children: React.ReactNode }) => (
 export default function PricingPage() {
   const { lang, tr } = useLang();
   usePageHead({
-    title: lang === "ru" ? "Тарифы ProbCapital — челленджи Standard и Aggressive, фьючерсная подписка" : "ProbCapital Pricing — Challenge Fees & Futures Subscription Plans",
-    description: lang === "ru" ? "Цены ProbCapital: челленджи Standard и Aggressive (счета $5,000–$400,000, разовый взнос) и фьючерсные планы по подписке (счета $25,000–$150,000, помесячно)." : "ProbCapital pricing: Standard and Aggressive challenges ($5K–$400K accounts, one-time fee) and Futures subscription plans ($25K–$150K accounts, monthly).",
+    title: "ProbCapital Pricing — Challenge Fees & Futures Subscription Plans",
+    description: "ProbCapital pricing: Standard and Aggressive challenges ($5K–$400K accounts, one-time fee) and Futures subscription plans ($25K–$150K accounts, monthly).",
     path: "/pricing",
     lang,
   });
-  const ru = lang === "ru";
-
+  
   return (
     <div style={{ background: "#04080F", minHeight: "100vh", color: "#F0F4FF" }}>
       <Navbar />
@@ -96,19 +95,17 @@ export default function PricingPage() {
 
         {/* ── Header ── */}
         <div style={{ marginBottom: "56px", textAlign: "center" }}>
-          <Badge>{ru ? "Тарифные планы" : "Pricing"}</Badge>
+          <Badge>{"Pricing"}</Badge>
           <h1 className="font-display" style={{ fontSize: "clamp(40px, 5.5vw, 72px)", fontWeight: 800, letterSpacing: "-0.03em", marginBottom: "16px", lineHeight: 1.05 }}>
-            {ru ? "Прозрачные цены. Без скрытых сборов." : "Transparent pricing. No hidden charges."}
+            {"Transparent pricing. No hidden charges."}
           </h1>
           <p style={{ color: "#606880", fontSize: "15px", lineHeight: 1.8, maxWidth: "560px", margin: "0 auto" }}>
-            {ru
-              ? "Разовый оценочный взнос на FX-челленджах или помесячный план для фьючерсов — каждый взнос засчитывается в счёт первой выплаты."
-              : "One-time evaluation fees on FX challenges, monthly plans for Futures — every fee is credited back with your first approved performance reward."}
+            {"One-time evaluation fees on FX challenges, monthly plans for Futures — every fee is credited back with your first approved performance reward."}
           </p>
           <div style={{ marginTop: "16px" }}>
-            <Chip label={ru ? "Симулированный счёт" : "Simulated Account"} />
+            <Chip label={"Simulated Account"} />
             {" "}
-            <Chip label={ru ? "Взнос возвращается" : "Fee Rebate on First Reward"} accent />
+            <Chip label={"Fee Rebate on First Reward"} accent />
           </div>
         </div>
 
@@ -120,9 +117,7 @@ export default function PricingPage() {
         }}>
           <span style={{ fontSize: "18px", flexShrink: 0, marginTop: "2px" }}>⚠️</span>
           <p style={{ color: "#A09060", fontSize: "13px", lineHeight: 1.85, margin: 0 }}>
-            {ru
-              ? "Все счета ProbCapital являются симулированными торговыми счётами, работающими в условиях рыночных данных реального времени. Никакой реальный капитал не размещается и не подвергается риску ни клиентами, ни Компанией. Оценочный взнос является платой за участие в программе оценки навыков трейдера и не представляет собой инвестиции в финансовые инструменты."
-              : "All ProbCapital accounts are simulated trading accounts operating under live market data conditions. No real capital is deployed or put at risk by clients or the Company. The evaluation fee is a program participation fee and does not constitute an investment in financial instruments."}
+            {"All ProbCapital accounts are simulated trading accounts operating under live market data conditions. No real capital is deployed or put at risk by clients or the Company. The evaluation fee is a program participation fee and does not constitute an investment in financial instruments."}
           </p>
         </div>
 
@@ -148,18 +143,18 @@ export default function PricingPage() {
           borderBottom: "1px solid rgba(255,255,255,0.06)",
         }}>
           <div style={{ color: "#4A5268", fontSize: "11px", fontWeight: 700, textTransform: "uppercase" as const, letterSpacing: "0.1em", paddingLeft: "24px" }}>
-            {ru ? "Размер счёта" : "Account Size"}
+            {"Account Size"}
           </div>
           <div style={{ color: "#8A92A8", fontSize: "11px", fontWeight: 700, textTransform: "uppercase" as const, letterSpacing: "0.1em", textAlign: "center" as const }}>
             Standard
             <div style={{ fontSize: "10px", color: "#4A5268", fontWeight: 500, marginTop: "2px", letterSpacing: "0.04em" }}>
-              {ru ? "10% + 5% цели / 10% просадка" : "10% + 5% targets / 10% drawdown"}
+              {"10% + 5% targets / 10% drawdown"}
             </div>
           </div>
           <div style={{ color: "#00D4AA", fontSize: "11px", fontWeight: 700, textTransform: "uppercase" as const, letterSpacing: "0.1em", textAlign: "center" as const }}>
             Aggressive
             <div style={{ fontSize: "10px", color: "#4A8268", fontWeight: 500, marginTop: "2px", letterSpacing: "0.04em" }}>
-              {ru ? "10% + 5% цели / 12% просадка" : "10% + 5% targets / 12% drawdown"}
+              {"10% + 5% targets / 12% drawdown"}
             </div>
           </div>
         </div>
@@ -190,7 +185,7 @@ export default function PricingPage() {
                   {row.standard}
                 </span>
                 <div style={{ fontSize: "11px", color: "#4A5268", marginTop: "2px" }}>
-                  {ru ? "разовый взнос" : "one-time fee"}
+                  {"one-time fee"}
                 </div>
               </div>
 
@@ -200,7 +195,7 @@ export default function PricingPage() {
                   {row.aggressive}
                 </span>
                 <div style={{ fontSize: "11px", color: "#3A6858", marginTop: "2px" }}>
-                  {row.aggressive === "—" ? (ru ? "только Standard" : "Standard only") : (ru ? "разовый взнос" : "one-time fee")}
+                  {row.aggressive === "—" ? ("Standard only") : ("one-time fee")}
                 </div>
               </div>
             </div>
@@ -218,26 +213,22 @@ export default function PricingPage() {
           padding: "24px 28px",
         }}>
           <div style={{ fontSize: "10px", color: "#00D4AA", fontWeight: 800, letterSpacing: "0.12em", textTransform: "uppercase" as const, marginBottom: "10px" }}>
-            💰&nbsp;&nbsp;{ru ? "Условие возврата взноса" : "Fee Rebate Condition"}
+            💰&nbsp;&nbsp;{"Fee Rebate Condition"}
           </div>
           <p style={{ color: "#C0C8E0", fontSize: "14px", lineHeight: 1.85, margin: 0 }}>
-            {ru
-              ? "Полная сумма оценочного взноса засчитывается в счёт выплаты при первом успешном получении прибыли. Это означает, что при первой выплате вы получите сумму своей торговой прибыли плюс сумму, эквивалентную уплаченному взносу. Условием является соблюдение всех правил программы и прохождение верификации KYC."
-              : "The full evaluation fee is credited back as part of your first approved performance reward. This means your first reward includes your earned profit split plus an amount equal to the fee you paid. Conditions: all program rules must be met and KYC verification must be completed."}
+            {"The full evaluation fee is credited back as part of your first approved performance reward. This means your first reward includes your earned profit split plus an amount equal to the fee you paid. Conditions: all program rules must be met and KYC verification must be completed."}
           </p>
         </div>
 
         {/* ── Spreads ── */}
         <div style={{ marginTop: "72px" }}>
           <div style={{ marginBottom: "32px", textAlign: "center" }}>
-            <Badge>{ru ? "Торговые условия" : "Trading Conditions"}</Badge>
+            <Badge>{"Trading Conditions"}</Badge>
             <h2 className="font-display" style={{ fontSize: "clamp(28px, 4vw, 44px)", fontWeight: 800, letterSpacing: "-0.03em", marginBottom: "12px", lineHeight: 1.15 }}>
-              {ru ? "Типичные спреды" : "Typical Spreads"}
+              {"Typical Spreads"}
             </h2>
             <p style={{ color: "#606880", fontSize: "17px", lineHeight: 1.65, maxWidth: "640px", margin: "0 auto" }}>
-              {ru
-                ? "Спред уже включён в котировку: покупка исполняется по ask, продажа — по bid. Отдельной комиссии за сделку нет."
-                : "The spread is built into the quote: buys execute at the ask, sells at the bid. There is no separate per-trade commission."}
+              {"The spread is built into the quote: buys execute at the ask, sells at the bid. There is no separate per-trade commission."}
             </p>
           </div>
 
@@ -247,20 +238,20 @@ export default function PricingPage() {
             borderBottom: "1px solid rgba(255,255,255,0.06)",
           }}>
             <div style={{ color: "#4A5268", fontSize: "11px", fontWeight: 700, textTransform: "uppercase" as const, letterSpacing: "0.1em", paddingLeft: "24px" }}>
-              {ru ? "Инструмент" : "Instrument"}
+              {"Instrument"}
             </div>
             <div style={{ color: "#4A5268", fontSize: "11px", fontWeight: 700, textTransform: "uppercase" as const, letterSpacing: "0.1em", textAlign: "center" as const }}>
-              {ru ? "Типичный спред" : "Typical Spread"}
+              {"Typical Spread"}
             </div>
           </div>
           <div style={{ display: "flex", flexDirection: "column", gap: "0" }}>
             {[
-              { symbol: "EUR/USD", spread: ru ? "1.0 пипса" : "1.0 pip" },
-              { symbol: "GBP/USD", spread: ru ? "1.2 пипса" : "1.2 pips" },
-              { symbol: "USD/JPY", spread: ru ? "1.0 пипса" : "1.0 pip" },
-              { symbol: "EUR/GBP", spread: ru ? "1.2 пипса" : "1.2 pips" },
-              { symbol: "AUD/USD", spread: ru ? "1.2 пипса" : "1.2 pips" },
-              { symbol: "USD/CAD", spread: ru ? "1.5 пипса" : "1.5 pips" },
+              { symbol: "EUR/USD", spread: "1.0 pip" },
+              { symbol: "GBP/USD", spread: "1.2 pips" },
+              { symbol: "USD/JPY", spread: "1.0 pip" },
+              { symbol: "EUR/GBP", spread: "1.2 pips" },
+              { symbol: "AUD/USD", spread: "1.2 pips" },
+              { symbol: "USD/CAD", spread: "1.5 pips" },
               { symbol: "XAU/USD (Gold)", spread: "$0.30" },
               { symbol: "BTC/USD", spread: "$30" },
             ].map((row, i) => (
@@ -290,9 +281,7 @@ export default function PricingPage() {
 
           <div style={{ marginTop: "20px" }}>
             <InfoNote>
-              {ru
-                ? "Типичные спреды в симулированной среде. Значения ориентировочные: фактический спред зависит от рыночной ликвидности и может расширяться на новостях и в часы низкой ликвидности. Исполнение всегда идёт по живой котировке на момент сделки."
-                : "Typical spreads in the simulated environment. Values are indicative: the actual spread depends on market liquidity and may widen around news releases and low-liquidity hours. Execution always uses the live quote at the time of the trade."}
+              {"Typical spreads in the simulated environment. Values are indicative: the actual spread depends on market liquidity and may widen around news releases and low-liquidity hours. Execution always uses the live quote at the time of the trade."}
             </InfoNote>
           </div>
         </div>
@@ -442,17 +431,10 @@ export default function PricingPage() {
         {/* ── What's included ── */}
         <div style={{ marginTop: "48px" }}>
           <h2 style={{ fontSize: "20px", fontWeight: 800, color: "#E0E8FF", marginBottom: "24px", letterSpacing: "-0.01em" }}>
-            {ru ? "Что включено" : "What's included"}
+            {"What's included"}
           </h2>
           <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(220px, 1fr))", gap: "16px" }}>
-            {(ru ? [
-              ["📊", "Симулированный счёт", "Реальные рыночные данные в реальном времени"],
-              ["💸", "Выплата до 90%", "При достижении целевых показателей"],
-              ["🔄", "1 бесплатный рестарт", "На планах Aggressive, при первой неудачной попытке"],
-              ["📞", "Поддержка 24/7", "Живой чат: ответ в течение пары минут"],
-              ["🛡️", "Без скрытых комиссий", "Разовый взнос на FX-челленджах"],
-              ["📋", "Все инструменты", "Forex, индексы, металлы, крипто"],
-            ] : [
+            {([
               ["📊", "Simulated Account", "Live market data in real-time"],
               ["💸", "Up to 90% Performance Reward", "Share of simulated results, paid on approval"],
               ["🔄", "1 Free Re-take", "On Aggressive plans, on first failed attempt"],
@@ -476,43 +458,35 @@ export default function PricingPage() {
         <div style={{ marginTop: "48px", display: "flex", flexDirection: "column", gap: "12px" }}>
           <InfoNote>
             <strong style={{ color: "#9A9E98", fontWeight: 700 }}>
-              {ru ? "Симулированный счёт: " : "Simulated Account: "}
+              {"Simulated Account: "}
             </strong>
-            {ru
-              ? "Все счета ProbCapital являются симулированными. Никакая реальная торговля, инвестиции или хранение активов не осуществляются. Результаты оценки не гарантируют и не отражают будущие результаты реальной торговли."
-              : "All ProbCapital accounts are simulated. No real trading, investment, or custody of assets occurs. Evaluation results do not guarantee or reflect future real-market performance."}
+            {"All ProbCapital accounts are simulated. No real trading, investment, or custody of assets occurs. Evaluation results do not guarantee or reflect future real-market performance."}
           </InfoNote>
           <InfoNote>
             <strong style={{ color: "#9A9E98", fontWeight: 700 }}>
-              {ru ? "Налоги и НДС: " : "Tax & VAT: "}
+              {"Tax & VAT: "}
             </strong>
-            {ru
-              ? "Оценочные взносы могут облагаться НДС или иными местными налогами в зависимости от юрисдикции клиента. Отображаемые цены указаны без учёта применимых налогов. Клиент несёт ответственность за исполнение налоговых обязательств в своей юрисдикции."
-              : "Evaluation fees may be subject to VAT or other local taxes depending on your jurisdiction. Prices shown exclude any applicable taxes. Clients are responsible for their own tax obligations in their jurisdiction."}
+            {"Evaluation fees may be subject to VAT or other local taxes depending on your jurisdiction. Prices shown exclude any applicable taxes. Clients are responsible for their own tax obligations in their jurisdiction."}
           </InfoNote>
           <InfoNote>
             <strong style={{ color: "#9A9E98", fontWeight: 700 }}>
-              {ru ? "Платёж и возврат: " : "Payment & Refund: "}
+              {"Payment & Refund: "}
             </strong>
-            {ru
-              ? "Платежи обрабатываются через наших платёжных провайдеров; оплата криптовалютой доступна уже сейчас. Полные условия возврата изложены в "
-              : "Card payments are accepted via our payment providers. Full refund terms are set out in the "}
+            {"Card payments are accepted via our payment providers. Full refund terms are set out in the "}
             <a href="/refund" style={{ color: "#00D4AA", textDecoration: "none", fontWeight: 600 }}>
-              {ru ? "Политике возврата" : "Refund Policy"}
+              {"Refund Policy"}
             </a>
-            {ru ? "." : "."}
+            {"."}
           </InfoNote>
           <InfoNote>
             <strong style={{ color: "#9A9E98", fontWeight: 700 }}>
-              {ru ? "Юрисдикционные ограничения: " : "Jurisdictional Restrictions: "}
+              {"Jurisdictional Restrictions: "}
             </strong>
-            {ru
-              ? "Услуги недоступны в юрисдикциях, находящихся под санкциями США/ЕС/ООН. Клиент несёт ответственность за проверку соответствия местному законодательству. Подробнее — в разделе "
-              : "Services are unavailable in jurisdictions subject to US/EU/UN sanctions. Clients are responsible for verifying local law compliance. See the "}
+            {"Services are unavailable in jurisdictions subject to US/EU/UN sanctions. Clients are responsible for verifying local law compliance. See the "}
             <a href="/risk" style={{ color: "#00D4AA", textDecoration: "none", fontWeight: 600 }}>
-              {ru ? "Раскрытии рисков" : "Risk Disclosure"}
+              {"Risk Disclosure"}
             </a>
-            {ru ? "." : "."}
+            {"."}
           </InfoNote>
         </div>
 
@@ -524,12 +498,10 @@ export default function PricingPage() {
           border: "1px solid rgba(0,212,170,0.15)", borderRadius: "20px",
         }}>
           <h2 style={{ fontSize: "26px", fontWeight: 900, letterSpacing: "-0.02em", marginBottom: "12px" }}>
-            {ru ? "Готовы начать?" : "Ready to start?"}
+            {"Ready to start?"}
           </h2>
           <p style={{ color: "#606880", fontSize: "14px", marginBottom: "28px" }}>
-            {ru
-              ? "Выберите размер счёта и пройдите оценку. Взнос засчитывается при первой выплате."
-              : "Pick your account size and pass the evaluation. Your fee is credited with your first approved performance reward."}
+            {"Pick your account size and pass the evaluation. Your fee is credited with your first approved performance reward."}
           </p>
           <a
             href="/#challenges"
@@ -541,14 +513,14 @@ export default function PricingPage() {
               boxShadow: "0 4px 20px rgba(0,212,170,0.3)",
             }}
           >
-            {ru ? "Начать оценку" : "Start Evaluation"}
+            {"Start Evaluation"}
           </a>
           <div style={{ marginTop: "16px" }}>
             <a
               href={FREE_TRIAL_URL}
               style={{ color: "#00D4AA", textDecoration: "none", fontWeight: 600, fontSize: "14px" }}
             >
-              {ru ? "или попробуйте бесплатный триал на 14 дней →" : "or try a free 14-day trial →"}
+              {"or try a free 14-day trial →"}
             </a>
             <div style={{ color: "#555A72", fontSize: "12.5px", marginTop: "10px", lineHeight: 1.6 }}>
               {tr.ts_trial}

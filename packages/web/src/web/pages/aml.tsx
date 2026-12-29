@@ -54,13 +54,12 @@ const SanctionBadge = ({ name }: { name: string }) => (
 export default function AmlPage() {
   const { lang } = useLang();
   usePageHead({
-    title: lang === "ru" ? "AML-политика — ProbCapital" : "AML Policy — ProbCapital",
-    description: lang === "ru" ? "Политика противодействия отмыванию денег ProbCapital." : "ProbCapital Anti-Money Laundering policy.",
+    title: "AML Policy — ProbCapital",
+    description: "ProbCapital Anti-Money Laundering policy.",
     path: "/aml",
     lang,
   });
-  const ru = lang === "ru";
-
+  
   return (
     <div style={{ background: "#04080F", minHeight: "100vh", color: "#F0F4FF" }}>
       <Navbar />
@@ -75,15 +74,13 @@ export default function AmlPage() {
             color: "#00D4AA", fontSize: "11px", fontWeight: 700,
             textTransform: "uppercase", letterSpacing: "0.12em", marginBottom: "20px",
           }}>
-            {ru ? "Правовой документ" : "Legal Document"}
+            {"Legal Document"}
           </span>
           <h1 className="font-display" style={{ fontSize: "clamp(40px, 5.5vw, 72px)", fontWeight: 800, letterSpacing: "-0.03em", marginBottom: "14px", lineHeight: 1.05 }}>
-            {ru ? "Политика ПОД/ФТ и KYC" : "AML / KYC Policy"}
+            {"AML / KYC Policy"}
           </h1>
           <p style={{ color: "#606880", fontSize: "13px", lineHeight: 1.7 }}>
-            {ru
-              ? "Последнее обновление: апрель 2026 · Probcapital LLC · Делавэр, США · Рег. №10541343"
-              : "Last updated: April 2026 · Probcapital LLC · Delaware, USA · File #10541343"}
+            {"Last updated: April 2026 · Probcapital LLC · Delaware, USA · File #10541343"}
           </p>
         </div>
 
@@ -93,14 +90,14 @@ export default function AmlPage() {
           borderRadius: "16px", padding: "22px 28px", marginBottom: "28px",
         }}>
           <div style={{ fontSize: "10px", color: "#5A6278", fontWeight: 700, letterSpacing: "0.1em", textTransform: "uppercase", marginBottom: "12px" }}>
-            {ru ? "Составитель политики" : "Policy Issuing Entity"}
+            {"Policy Issuing Entity"}
           </div>
           <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(160px, 1fr))", gap: "16px" }}>
             {[
-              { l: ru ? "Компания" : "Legal Name", v: "Probcapital LLC" },
-              { l: ru ? "Штат" : "State of Formation", v: "Delaware, USA" },
-              { l: ru ? "Рег. номер" : "File Number", v: "#10541343" },
-              { l: ru ? "Адрес" : "Registered Address", v: "8 The Green, Suite B, Dover, DE 19901" },
+              { l: "Legal Name", v: "Probcapital LLC" },
+              { l: "State of Formation", v: "Delaware, USA" },
+              { l: "File Number", v: "#10541343" },
+              { l: "Registered Address", v: "8 The Green, Suite B, Dover, DE 19901" },
             ].map(item => (
               <div key={item.l}>
                 <div style={{ fontSize: "10px", color: "#4A5268", fontWeight: 700, letterSpacing: "0.08em", textTransform: "uppercase", marginBottom: "4px" }}>{item.l}</div>
@@ -112,43 +109,25 @@ export default function AmlPage() {
 
         {/* ── Key highlights ── */}
         <div style={{ marginBottom: "40px" }}>
-          <InfoBox icon="🛡️" label={ru ? "KYC обязателен до выплат" : "KYC Required Before Any Payout"}>
-            {ru
-              ? "Probcapital LLC требует полного прохождения верификации личности (KYC) от всех клиентов перед обработкой любых выплат. Верификация не может быть пропущена или отсрочена независимо от суммы или статуса в программе оценки."
-              : "Probcapital LLC requires complete Know Your Customer (KYC) identity verification from all clients before processing any payout of any amount. Verification cannot be bypassed or deferred regardless of payout amount or evaluation program status."}
+          <InfoBox icon="🛡️" label={"KYC Required Before Any Payout"}>
+            {"Probcapital LLC requires complete Know Your Customer (KYC) identity verification from all clients before processing any payout of any amount. Verification cannot be bypassed or deferred regardless of payout amount or evaluation program status."}
           </InfoBox>
-          <InfoBox icon="🔍" label={ru ? "Проверка санкционных списков" : "Sanctions List Screening"}>
-            {ru
-              ? "Все пользователи проверяются по санкционным спискам OFAC, ЕС, ООН и HM Treasury при регистрации и на постоянной основе. Любое совпадение влечёт немедленную блокировку аккаунта."
-              : "All users are screened against OFAC, EU, UN, and HM Treasury sanctions lists at registration and on an ongoing basis. Any match results in immediate account suspension pending Compliance Officer review."}
+          <InfoBox icon="🔍" label={"Sanctions List Screening"}>
+            {"All users are screened against OFAC, EU, UN, and HM Treasury sanctions lists at registration and on an ongoing basis. Any match results in immediate account suspension pending Compliance Officer review."}
           </InfoBox>
         </div>
 
         {/* ── Sections ── */}
         <div style={{ display: "flex", flexDirection: "column", gap: "32px" }}>
 
-          <S title={ru ? "1. Цели и область применения" : "1. Purpose and Scope"}>
-            {ru ? (
-              <p><strong style={{ color: "#E0E8FF" }}>Probcapital LLC</strong> (далее — «Компания»), зарегистрированная в штате Делавэр, США (регистрационный номер: 10541343, юридический адрес: 8 The Green, Suite B, Dover, DE 19901), придерживается высочайших стандартов в области противодействия отмыванию денег (ПОД), финансированию терроризма (ФТ) и соблюдения санкционного законодательства. Настоящая Политика ПОД/ФТ и KYC («Политика») разработана в соответствии с федеральным законодательством США, включая Закон о банковской тайне (Bank Secrecy Act, BSA), применимыми правилами FinCEN, санкционными программами OFAC и законодательством штата Делавэр. Настоящая Политика распространяется на всех клиентов, сотрудников, подрядчиков и поставщиков услуг Компании.</p>
-            ) : (
+          <S title={"1. Purpose and Scope"}>
+            {(
               <p><strong style={{ color: "#E0E8FF" }}>Probcapital LLC</strong> (the "Company"), a Limited Liability Company registered in the State of Delaware, USA (File Number: 10541343; Registered Address: 8 The Green, Suite B, Dover, DE 19901), is committed to the highest standards of Anti-Money Laundering (AML), Counter-Terrorism Financing (CTF), and sanctions compliance. This AML/KYC Policy (the "Policy") is developed in accordance with applicable US federal law, including the Bank Secrecy Act (BSA), FinCEN regulations, OFAC sanctions programs, and the laws of the State of Delaware. This Policy applies to all clients, employees, contractors, and third-party service providers of the Company.</p>
             )}
           </S>
 
-          <S title={ru ? "2. Нормативно-правовая база" : "2. Regulatory Framework"}>
-            {ru ? (
-              <>
-                <p style={{ marginBottom: "12px" }}>Настоящая Политика разработана в соответствии со следующими регуляторными стандартами:</p>
-                <Ul items={[
-                  "Закон о банковской тайне США (Bank Secrecy Act, 31 U.S.C. §§ 5311–5336);",
-                  "Правила Сети по борьбе с финансовыми преступлениями (FinCEN) Министерства финансов США;",
-                  "Санкционные программы Управления по контролю за иностранными активами (OFAC) Министерства финансов США;",
-                  "Рекомендации Группы разработки финансовых мер борьбы с отмыванием денег (FATF);",
-                  "Законодательство штата Делавэр о борьбе с финансовыми преступлениями;",
-                  "Резолюции Совета Безопасности ООН по санкциям и финансированию терроризма.",
-                ]} />
-              </>
-            ) : (
+          <S title={"2. Regulatory Framework"}>
+            {(
               <>
                 <p style={{ marginBottom: "12px" }}>This Policy is developed in compliance with the following regulatory frameworks:</p>
                 <Ul items={[
@@ -163,27 +142,8 @@ export default function AmlPage() {
             )}
           </S>
 
-          <S title={ru ? "3. Идентификация и верификация клиентов (KYC)" : "3. Know Your Customer (KYC) Requirements"}>
-            {ru ? (
-              <>
-                <p style={{ marginBottom: "10px" }}>
-                  <strong style={{ color: "#E0E8FF" }}>Probcapital LLC требует успешного прохождения верификации KYC от всех клиентов до обработки любых выплат.</strong> Это требование является обязательным, безусловным и не допускает исключений. Верификация включает следующие этапы:
-                </p>
-                <p style={{ margin: "14px 0 8px", fontWeight: 700, color: "#D0D8F0" }}>Стандартная проверка (Standard CDD):</p>
-                <Ul items={[
-                  "Действующий документ, удостоверяющий личность с фотографией, выданный государственным органом: паспорт, национальное удостоверение личности или водительское удостоверение;",
-                  "Подтверждение адреса проживания, выданное не позднее 90 дней назад: квитанция об оплате коммунальных услуг, банковская выписка или официальное письмо государственного органа;",
-                  "Подтверждение того, что платёжное средство, использованное для оплаты оценочного взноса, зарегистрировано на имя клиента.",
-                ]} />
-                <p style={{ margin: "14px 0 8px", fontWeight: 700, color: "#D0D8F0" }}>Расширенная проверка (Enhanced Due Diligence / EDD):</p>
-                <Ul items={[
-                  "Клиенты, являющиеся политически значимыми лицами (PEP) или их аффилированными лицами;",
-                  "Клиенты из юрисдикций с повышенным риском согласно классификации FATF;",
-                  "Транзакции или профили активности, вызывающие подозрение;",
-                  "Запросы на выплаты, существенно превышающие типичный профиль клиента.",
-                ]} />
-              </>
-            ) : (
+          <S title={"3. Know Your Customer (KYC) Requirements"}>
+            {(
               <>
                 <p style={{ marginBottom: "10px" }}>
                   <strong style={{ color: "#E0E8FF" }}>Probcapital LLC requires successful completion of KYC verification from all clients before processing any payout of any kind.</strong> This requirement is mandatory, unconditional, and admits no exceptions. Verification comprises the following components:
@@ -205,28 +165,8 @@ export default function AmlPage() {
             )}
           </S>
 
-          <S title={ru ? "4. Проверка санкционных списков" : "4. Sanctions Screening"}>
-            {ru ? (
-              <>
-                <p style={{ marginBottom: "12px" }}>
-                  Компания осуществляет проверку всех регистрируемых пользователей, платёжных реквизитов и бенефициаров по следующим санкционным спискам — при регистрации, при подаче заявки на верификацию KYC и на постоянной основе:
-                </p>
-                <div style={{ marginBottom: "16px" }}>
-                  <SanctionBadge name="OFAC (США)" />
-                  <SanctionBadge name="UN Security Council" />
-                  <SanctionBadge name="EU Consolidated List" />
-                  <SanctionBadge name="HM Treasury (UK)" />
-                  <SanctionBadge name="FATF High-Risk Jurisdictions" />
-                  <SanctionBadge name="FinCEN" />
-                </div>
-                <Ul items={[
-                  "Любое совпадение с санкционным списком влечёт немедленную приостановку аккаунта и передачу дела Сотруднику по соблюдению требований.",
-                  "Аккаунт остаётся заблокированным до завершения проверки и принятия решения Сотрудником по соблюдению требований.",
-                  "При подтверждении совпадения Компания выполняет обязательства по отчётности перед соответствующими органами.",
-                  "Все расходы, понесённые в связи с блокировкой аккаунта по причине санкционного совпадения, не компенсируются.",
-                ]} />
-              </>
-            ) : (
+          <S title={"4. Sanctions Screening"}>
+            {(
               <>
                 <p style={{ marginBottom: "12px" }}>
                   The Company screens all registering users, payment details, and beneficiaries against the following sanctions lists — at registration, at KYC submission, and on an ongoing basis:
@@ -249,27 +189,14 @@ export default function AmlPage() {
             )}
           </S>
 
-          <S title={ru ? "5. Запрещённые юрисдикции" : "5. Prohibited Jurisdictions"}>
-            {ru ? (
-              <p>Компания не оказывает услуги лицам, являющимся резидентами, гражданами или находящимся в юрисдикциях, находящихся под действием комплексных санкций США, ЕС или ООН, либо включённых в список FATF юрисдикций с высоким уровнем риска и юрисдикций, находящихся под усиленным мониторингом. Регистрация из запрещённых юрисдикций автоматически отклоняется. Аккаунты, выявленные как использующиеся из таких юрисдикций после регистрации, блокируются без предварительного уведомления и без возврата взносов. Компания оставляет за собой право обновлять перечень запрещённых юрисдикций в соответствии с изменениями санкционного законодательства.</p>
-            ) : (
+          <S title={"5. Prohibited Jurisdictions"}>
+            {(
               <p>The Company does not provide services to individuals who are residents, nationals, or located in jurisdictions subject to comprehensive US, EU, or UN sanctions, or designated by FATF as high-risk or subject to enhanced monitoring. Registrations from prohibited jurisdictions are automatically declined. Accounts identified as operating from prohibited jurisdictions following registration are suspended without prior notice and without refund of fees paid. The Company reserves the right to update its list of prohibited jurisdictions in line with changes to applicable sanctions law.</p>
             )}
           </S>
 
-          <S title={ru ? "6. Источник средств и платёжный контроль" : "6. Source of Funds and Payment Controls"}>
-            {ru ? (
-              <>
-                <p style={{ marginBottom: "10px" }}>К платёжным операциям применяются следующие требования:</p>
-                <Ul items={[
-                  "Оценочные взносы должны оплачиваться исключительно зарегистрированным клиентом с платёжных средств, оформленных на его имя.",
-                  "Компания не принимает платежи от третьих лиц в пользу клиента ни при каких обстоятельствах.",
-                  "Если источник средств не может быть верифицирован, Компания вправе отказать в проведении транзакции и вернуть средства на счёт отправителя.",
-                  "Все выплаты производятся исключительно на верифицированный счёт клиента, совпадающий с его идентификационными данными KYC.",
-                  "Выплаты наличными, криптовалютой или иными анонимными методами не осуществляются.",
-                ]} />
-              </>
-            ) : (
+          <S title={"6. Source of Funds and Payment Controls"}>
+            {(
               <>
                 <p style={{ marginBottom: "10px" }}>The following controls apply to all payment operations:</p>
                 <Ul items={[
@@ -283,20 +210,8 @@ export default function AmlPage() {
             )}
           </S>
 
-          <S title={ru ? "7. Мониторинг транзакций" : "7. Transaction Monitoring"}>
-            {ru ? (
-              <>
-                <p style={{ marginBottom: "10px" }}>Компания применяет автоматизированные и ручные процедуры мониторинга для выявления необычной или подозрительной активности. Индикаторы повышенного риска включают:</p>
-                <Ul items={[
-                  "Платёжные паттерны, несоответствующие профилю клиента или заявленному источнику дохода;",
-                  "Многократные неудачные попытки оплаты с различных источников;",
-                  "Запросы на разбивку платежей с целью обхода пороговых значений отчётности;",
-                  "Несоответствия между персональными данными, платёжными реквизитами и данными KYC;",
-                  "Запросы на вывод средств на счета третьих лиц или не совпадающие с данными KYC;",
-                  "Транзакции с лицами или организациями, связанными с юрисдикциями высокого риска.",
-                ]} />
-              </>
-            ) : (
+          <S title={"7. Transaction Monitoring"}>
+            {(
               <>
                 <p style={{ marginBottom: "10px" }}>The Company employs automated and manual monitoring procedures to identify unusual or suspicious activity. Elevated risk indicators include:</p>
                 <Ul items={[
@@ -311,51 +226,26 @@ export default function AmlPage() {
             )}
           </S>
 
-          <S title={ru ? "8. Обязательства по отчётности (SAR)" : "8. Suspicious Activity Reporting (SAR)"}>
-            {ru ? (
-              <p>Компания поддерживает внутренние процедуры эскалации и, где это требуется применимым законодательством, подачи Отчётов о подозрительной деятельности (SAR) или эквивалентных документов в FinCEN или соответствующие органы. Отчёты подаются без уведомления субъекта отчёта (tipping-off prohibition). Все сотрудники и подрядчики, имеющие доступ к операциям клиентов, обязаны незамедлительно сообщать о подозрительной активности Сотруднику по соблюдению требований. Неисполнение данного требования является дисциплинарным нарушением.</p>
-            ) : (
+          <S title={"8. Suspicious Activity Reporting (SAR)"}>
+            {(
               <p>The Company maintains internal escalation procedures and, where required under applicable law, files Suspicious Activity Reports (SARs) or equivalent disclosures with FinCEN or the relevant competent authority. Reports are filed without notifying the subject of the report (tipping-off prohibition). All personnel and contractors with access to client operations are required to escalate suspected suspicious activity to the Compliance Officer immediately. Failure to do so constitutes a disciplinary violation.</p>
             )}
           </S>
 
-          <S title={ru ? "9. Хранение документации" : "9. Record Retention"}>
-            {ru ? (
-              <p>Компания хранит всю документацию KYC, записи о транзакциях, результаты проверки санкционных списков и сопутствующую переписку в течение <strong style={{ color: "#E0E8FF" }}>не менее 5 лет</strong> с даты последней транзакции или закрытия аккаунта, в соответствии с требованиями BSA и применимых норм FinCEN. Записи хранятся в защищённом виде с шифрованием AES-256 и предоставляются компетентным органам по законному запросу без задержки.</p>
-            ) : (
+          <S title={"9. Record Retention"}>
+            {(
               <p>The Company retains all KYC documentation, transaction records, sanctions screening results, and related correspondence for a minimum period of <strong style={{ color: "#E0E8FF" }}>five (5) years</strong> from the date of the last transaction or account closure, in accordance with BSA and applicable FinCEN record-keeping requirements. Records are maintained in secure, AES-256 encrypted storage and are made available to competent authorities upon lawful request without delay.</p>
             )}
           </S>
 
-          <S title={ru ? "10. Обучение персонала" : "10. Staff Training and Awareness"}>
-            {ru ? (
-              <p>Все сотрудники и подрядчики, имеющие доступ к данным клиентов, платёжным операциям или системам KYC/комплаенс, проходят обязательное обучение по ПОД/ФТ при трудоустройстве и не реже одного раза в год в дальнейшем. Программа обучения охватывает: распознавание признаков отмывания денег и финансирования терроризма; применимые правовые обязательства согласно BSA, OFAC и FinCEN; внутренние процедуры отчётности; использование систем проверки санкционных списков; последствия несоблюдения требований, включая уголовную ответственность.</p>
-            ) : (
+          <S title={"10. Staff Training and Awareness"}>
+            {(
               <p>All employees and contractors with access to client data, payment operations, or KYC/compliance systems receive mandatory AML/KYC training upon onboarding and at least annually thereafter. The training program covers: recognition of money laundering and terrorist financing indicators; applicable legal obligations under the BSA, OFAC, and FinCEN; internal reporting procedures; use of sanctions screening systems; and consequences of non-compliance including potential criminal liability.</p>
             )}
           </S>
 
-          <S title={ru ? "11. Сотрудник по соблюдению требований" : "11. Compliance Officer"}>
-            {ru ? (
-              <>
-                <p style={{ marginBottom: "12px" }}>Компания назначила ответственного Сотрудника по соблюдению требований (Compliance Officer), в обязанности которого входит:</p>
-                <Ul items={[
-                  "Надзор за реализацией и соблюдением настоящей Политики;",
-                  "Мониторинг изменений нормативно-правового регулирования в области ПОД/ФТ;",
-                  "Проведение периодических внутренних проверок и аудитов;",
-                  "Управление обязательствами по отчётности перед FinCEN и OFAC;",
-                  "Рассмотрение случаев приостановки аккаунтов по санкционным основаниям.",
-                ]} />
-                <div style={{
-                  marginTop: "16px", background: "rgba(255,255,255,0.03)",
-                  border: "1px solid rgba(255,255,255,0.07)", borderRadius: "12px", padding: "16px 20px",
-                }}>
-                  <div style={{ fontSize: "12px", color: "#5A6278", marginBottom: "6px", textTransform: "uppercase", letterSpacing: "0.08em", fontWeight: 700 }}>Контакт</div>
-                  <a href="mailto:compliance@probcapital.com" style={{ color: "#00D4AA", fontWeight: 600, textDecoration: "none", fontSize: "14px" }}>compliance@probcapital.com</a>
-                  <div style={{ fontSize: "12px", color: "#4A5268", marginTop: "4px" }}>Probcapital LLC · 8 The Green, Suite B · Dover, DE 19901 · USA</div>
-                </div>
-              </>
-            ) : (
+          <S title={"11. Compliance Officer"}>
+            {(
               <>
                 <p style={{ marginBottom: "12px" }}>The Company has appointed a designated Compliance Officer with the following responsibilities:</p>
                 <Ul items={[
@@ -377,10 +267,8 @@ export default function AmlPage() {
             )}
           </S>
 
-          <S title={ru ? "12. Пересмотр политики" : "12. Policy Review and Updates"}>
-            {ru ? (
-              <p>Настоящая Политика пересматривается не реже одного раза в год или при существенных изменениях применимого законодательства либо операционных условий. Обновления утверждаются старшим руководством и незамедлительно доводятся до сведения всех соответствующих сотрудников и подрядчиков. Компания оставляет за собой право вносить изменения в настоящую Политику в любое время без предварительного уведомления клиентов, если это требуется для соответствия действующему законодательству.</p>
-            ) : (
+          <S title={"12. Policy Review and Updates"}>
+            {(
               <p>This Policy is reviewed at minimum annually and following any material change in applicable law or operational circumstances. Updates are approved by senior management and promptly communicated to all relevant employees and contractors. The Company reserves the right to amend this Policy at any time without advance client notice where required to maintain compliance with applicable law.</p>
             )}
           </S>
@@ -393,12 +281,12 @@ export default function AmlPage() {
           background: "rgba(255,255,255,0.02)", border: "1px solid rgba(255,255,255,0.06)",
           display: "flex", flexWrap: "wrap", gap: "6px", fontSize: "13px", color: "#4A5268", lineHeight: 1.7,
         }}>
-          <span>{ru ? "Связанные документы:" : "Related documents:"}</span>
+          <span>{"Related documents:"}</span>
           {[
-            { href: "/terms", label: ru ? "Условия использования" : "Terms of Service" },
-            { href: "/privacy", label: ru ? "Конфиденциальность" : "Privacy Policy" },
-            { href: "/risk", label: ru ? "Раскрытие рисков" : "Risk Disclosure" },
-            { href: "/refund", label: ru ? "Политика возврата" : "Refund Policy" },
+            { href: "/terms", label: "Terms of Service" },
+            { href: "/privacy", label: "Privacy Policy" },
+            { href: "/risk", label: "Risk Disclosure" },
+            { href: "/refund", label: "Refund Policy" },
           ].map((l, i, arr) => (
             <span key={l.href}>
               <a href={l.href} style={{ color: "#00D4AA", textDecoration: "none", fontWeight: 500 }}>{l.label}</a>

@@ -24,12 +24,8 @@ import { usePageHead } from "../hooks/usePageHead";
 export default function Index() {
   const { lang } = useLang();
   usePageHead({
-    title: lang === "ru"
-      ? "ProbCapital — Оценка торговых навыков | Капитал до $400,000 | Сплит 90%"
-      : "ProbCapital — Trading Skill Evaluation | Up to $400k Simulated Capital | 90% Performance Split",
-    description: lang === "ru"
-      ? "Пройдите программу оценки ProbCapital и получите до $400,000 симулированного капитала. Сохраняйте до 90% одобренных выплат. Разовый оценочный взнос."
-      : "Complete ProbCapital's trading evaluation program and access up to $400,000 in simulated capital. Receive up to 90% in approved performance-based rewards. One-time evaluation fee.",
+    title: "ProbCapital — Trading Skill Evaluation | Up to $400k Simulated Capital | 90% Performance Split",
+    description: "Complete ProbCapital's trading evaluation program and access up to $400,000 in simulated capital. Receive up to 90% in approved performance-based rewards. One-time evaluation fee.",
     path: "/",
     lang,
   });

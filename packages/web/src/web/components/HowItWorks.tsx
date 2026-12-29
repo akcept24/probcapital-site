@@ -9,47 +9,13 @@ const icons = [ClipboardCheck, ShieldCheck, ChartNoAxesCombined, Layers3];
 
 export default function HowItWorks() {
   const { lang } = useLang();
-  const ru = lang === "ru";
+  
+  const badge = "Scaling Program";
+  const h2_1 = "Your Path to";
+  const h2_2 = "a Scaled Simulated Account";
+  const sub = "Four structured stages from initial evaluation to a scaled simulated funded-stage account.";
 
-  const badge = ru ? "Программа масштабирования" : "Scaling Program";
-  const h2_1 = ru ? "Ваш путь к" : "Your Path to";
-  const h2_2 = ru ? "масштабируемому симулированному счёту" : "a Scaled Simulated Account";
-  const sub = ru
-    ? "Четыре этапа от первичной оценки до масштабируемого симулированного финансируемого счёта."
-    : "Four structured stages from initial evaluation to a scaled simulated funded-stage account.";
-
-  const steps = ru
-    ? [
-        {
-          num: "01",
-          tag: "Этап 1",
-          title: "Оценка навыков",
-          desc: "Торгуйте в симулированной среде, отражающей реальные рыночные условия. Докажите свою стратегию при соблюдении дисциплины риска: дневная просадка −5%, максимальная −10%, цель прибыли +10%.",
-          highlight: "Без ограничений по времени",
-        },
-        {
-          num: "02",
-          tag: "Этап 2",
-          title: "Верификация результатов",
-          desc: "Подтвердите последовательность на второй фазе с целью +5%. Наш аналитический модуль проверяет соответствие риск-параметров перед допуском к финансированию.",
-          highlight: "Анализ в реальном времени",
-        },
-        {
-          num: "03",
-          tag: "Этап 3",
-          title: "Масштабирование капитала",
-          desc: "Прошли верификацию — получайте финансируемый симулированный счёт. Масштабирование — только после ручной проверки: +10% чистой прибыли может дать +25% к размеру счёта, не чаще раза в 30 дней, вплоть до $2 000 000.",
-          highlight: "+25% за одобренный цикл +10%",
-        },
-        {
-          num: "04",
-          tag: "Потолок",
-          title: "Потолок масштабирования",
-          desc: "Финансируемые счета могут вырасти до $2 000 000 по программе масштабирования. Каждое увеличение — только вручную, после проверок KYC, правил торговли и злоупотреблений; автоматически размер счёта не растёт.",
-          highlight: "До $2 000 000",
-        },
-      ]
-    : [
+  const steps = [
         {
           num: "01",
           tag: "Phase 1",
@@ -140,7 +106,7 @@ export default function HowItWorks() {
             onMouseEnter={e => (e.currentTarget as HTMLElement).style.opacity = "0.88"}
             onMouseLeave={e => (e.currentTarget as HTMLElement).style.opacity = "1"}
           >
-            {ru ? "Начать оценку →" : "Start Evaluation →"}
+            {"Start Evaluation →"}
           </a>
         </div>
       </div>

@@ -15,11 +15,9 @@ export default function AnnouncementBar() {
       style={{ background: "linear-gradient(90deg, #0ea97a, #10b981, #34d399, #10b981, #0ea97a)" }}
     >
       <span>
-        🎉 {lang === "ru" ? "Бесплатный триал" : "Free Trial"}: $25K{" "}
+        🎉 {"Free Trial"}: $25K{" "}
         —{" "}
-        {lang === "ru"
-          ? "14 дней по реальным правилам челленджа, без карты"
-          : "14 days under real challenge rules, no card required"}.{" "}
+        {"14 days under real challenge rules, no card required"}.{" "}
         <a 
           href={FREE_TRIAL_URL} 
           target="_blank" 
@@ -27,13 +25,13 @@ export default function AnnouncementBar() {
           className="font-bold underline"
           style={{ color: "#0F1117" }}
         >
-          {lang === "ru" ? "Начать" : "Start now"} →
+          {"Start now"} →
         </a>
       </span>
       <button
         onClick={() => setVisible(false)}
         className="absolute right-4 top-1/2 -translate-y-1/2 text-[#0F1117] opacity-60 hover:opacity-100 transition-opacity text-lg font-bold"
-        aria-label={lang === "ru" ? "Закрыть объявление" : "Close announcement"}
+        aria-label={"Close announcement"}
       >
         ×
       </button>

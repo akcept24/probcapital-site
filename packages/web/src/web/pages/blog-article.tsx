@@ -37,14 +37,11 @@ function stripLeadingH1(body: string): string {
 }
 
 /**
- * Returns the parsed markdown body for a slug.
- * Uses `${slug}-ru.md` when lang is ru and the file exists,
- * otherwise falls back to the English `${slug}.md`.
+ * Returns the parsed markdown body for a slug from the English
+ * `${slug}.md` file in content/blog/.
  */
-function getArticleMarkdown(slug: string, lang: 'en' | 'ru'): string | null {
-  const ruKey = `/content/blog/${slug}-ru.md`;
-  const enKey = `/content/blog/${slug}.md`;
-  const raw = lang === 'ru' && blogModules[ruKey] ? blogModules[ruKey] : blogModules[enKey];
+function getArticleMarkdown(slug: string): string | null {
+  const raw = blogModules[`/content/blog/${slug}.md`];
   if (!raw) return null;
   return stripLeadingH1(stripFrontmatter(raw));
 }
@@ -110,54 +107,6 @@ const blogPostsEn: Record<string, BlogPost> = {
   },
 };
 
-// Russian blog posts
-const blogPostsRu: Record<string, BlogPost> = {
-  'best-prop-trading-firms-2026': {
-    slug: 'best-prop-trading-firms-2026',
-    title: 'Почему ProbCapital — лучший выбор для финансируемых трейдеров в 2026',
-    description: 'Узнайте, почему ProbCapital предлагает выплаты до 90%, 2-этапные челленджи и дружелюбные правила',
-    category: 'Обучение трейдингу',
-    author: 'Команда ProbCapital',
-    date: '2026-08-12',
-    readTime: '12 мин чтения',
-    contentPreview: 'Полная статья скоро появится. Узнайте, почему ProbCapital выделяется: сплит прибыли до 90%, двухэтапные челленджи и опубликованные правила без скрытых ловушек.',
-    image: '/blog/best-prop-firms-2026.jpg',
-  },
-  'how-to-pass-prop-firm-challenge': {
-    slug: 'how-to-pass-prop-firm-challenge',
-    title: 'Как пройти челлендж проп-компании: 10 практических советов (2026)',
-    description: 'Узнайте, как пройти челлендж проп-компании с помощью лучшего риск-менеджмента, контроля просадки, расчёта позиций и дисциплинированного торгового плана',
-    category: 'Обучение трейдингу',
-    author: 'Команда ProbCapital',
-    date: '2026-08-12',
-    readTime: '15 мин чтения',
-    contentPreview: 'Прохождение челленджа проп-компании — это не о больших рисках или поиске "идеальной" стратегии. Это о том, чтобы доказать, что вы можете торговать стабильно, соблюдая строгие лимиты риска и просадки. Это подробное руководство охватывает 10 практических советов, распространённые ошибки, стратегии риск-менеджмента и раздел FAQ.',
-    image: '/blog/pass-prop-challenge.jpg',
-  },
-  'prop-trading-vs-traditional-trading': {
-    slug: 'prop-trading-vs-traditional-trading',
-    title: 'Проп-трейдинг с ProbCapital: почему это приносит больше денег в 2026',
-    description: 'Полный анализ того, почему проп-трейдинг с ProbCapital предлагает более высокий доход и меньший риск',
-    category: 'Обучение трейдингу',
-    author: 'Команда ProbCapital',
-    date: '2026-08-12',
-    readTime: '10 мин чтения',
-    contentPreview: 'Полная статья скоро появится. Узнайте, как ProbCapital позволяет торговать до $400,000 всего за небольшую плату за оценку.',
-    image: '/blog/prop-vs-traditional.jpg',
-  },
-  'trading-psychology-mental-mistakes': {
-    slug: 'trading-psychology-mental-mistakes',
-    title: 'Психология трейдинга: 9 ментальных ошибок, которые стоят вам денег',
-    description: 'Откройте для себя психологические ловушки, из-за которых 80% трейдеров терпят неудачу',
-    category: 'Психология',
-    author: 'Команда ProbCapital',
-    date: '2026-08-12',
-    readTime: '13 мин чтения',
-    contentPreview: 'Полная статья скоро появится. Научитесь управлять страхом, жадностью и дисциплиной для стабильной прибыли с ProbCapital.',
-    image: '/blog/trading-psychology.jpg',
-  },
-};
-
 export default function BlogArticlePage() {
   const { slug } = useParams<{ slug: string }>();
   const [, navigate] = useLocation();
@@ -165,11 +114,11 @@ export default function BlogArticlePage() {
   const [copied, setCopied] = useState(false);
 
   // Select posts based on current language
-  const blogPosts = lang === 'ru' ? blogPostsRu : blogPostsEn;
+  const blogPosts = blogPostsEn;
   const post = slug ? blogPosts[slug] : null;
 
   // Real article body from content/blog/*.md (ru variant when available)
-  const markdown = slug ? getArticleMarkdown(slug, lang) : null;
+  const markdown = slug ? getArticleMarkdown(slug) : null;
 
   usePageHead({
     title: post ? `${post.title} | ProbCapital` : 'ProbCapital Blog',
@@ -184,8 +133,8 @@ export default function BlogArticlePage() {
         <Navbar />
         <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', minHeight: '60vh' }}>
           <div style={{ textAlign: 'center', padding: '40px' }}>
-            <h2 style={{ fontSize: '32px', marginBottom: '16px' }}>{lang === 'ru' ? 'Статья не найдена' : 'Article not found'}</h2>
-            <p style={{ color: '#9CA3AF', marginBottom: '24px' }}>{lang === 'ru' ? 'Запрашиваемая статья не существует.' : "The article you're looking for doesn't exist."}</p>
+            <h2 style={{ fontSize: '32px', marginBottom: '16px' }}>{'Article not found'}</h2>
+            <p style={{ color: '#9CA3AF', marginBottom: '24px' }}>{"The article you're looking for doesn't exist."}</p>
             <button
               onClick={() => navigate('/blog')}
               style={{ padding: '12px 24px', borderRadius: '8px', background: 'linear-gradient(90deg, #10b981, #34d399)', color: '#0F1117', fontWeight: 'bold', border: 'none', cursor: 'pointer' }}
@@ -247,7 +196,7 @@ export default function BlogArticlePage() {
           </div>
           <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
             <Calendar size={16} />
-            {new Date(post.date + 'T00:00:00').toLocaleDateString(lang === 'ru' ? 'ru-RU' : 'en-US', { year: 'numeric', month: 'long', day: 'numeric' })}
+            {new Date(post.date + 'T00:00:00').toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' })}
           </div>
           <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
             <Clock size={16} />

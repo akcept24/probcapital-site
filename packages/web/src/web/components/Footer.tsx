@@ -9,40 +9,39 @@ const SOCIAL_LINKS = [
 
 export default function Footer() {
   const { tr, lang } = useLang();
-  const ru = lang === "ru";
-
+  
   const groups = [
     {
-      title: ru ? "Компания" : "Company",
+      title: "Company",
       items: [
-        { label: ru ? "О нас" : "About Us", href: "/about" },
-        { label: ru ? "Центр помощи" : "Help Center", href: "/help" },
-        { label: ru ? "Связаться с нами" : "Contact Us", href: "/contact" },
-        { label: ru ? "Правила торговли" : "Trading Rules", href: "/rules" },
+        { label: "About Us", href: "/about" },
+        { label: "Help Center", href: "/help" },
+        { label: "Contact Us", href: "/contact" },
+        { label: "Trading Rules", href: "/rules" },
       ],
     },
     {
-      title: ru ? "Программа" : "Program",
+      title: "Program",
       items: [
-        { label: ru ? "Челленджи" : "Challenges", href: "/#challenges" },
-        { label: ru ? "Тарифы" : "Pricing", href: "/pricing" },
-        { label: ru ? "Фьючерсы" : "Futures", href: "/futures" },
-        { label: ru ? "Скейлинг" : "Scaling", href: "/scaling" },
-        { label: ru ? "Возможности" : "Features", href: "/#features" },
-        { label: ru ? "Выплаты" : "Rewards", href: "/payouts" },
+        { label: "Challenges", href: "/#challenges" },
+        { label: "Pricing", href: "/pricing" },
+        { label: "Futures", href: "/futures" },
+        { label: "Scaling", href: "/scaling" },
+        { label: "Features", href: "/#features" },
+        { label: "Rewards", href: "/payouts" },
         { label: "FAQ", href: "/#faq" },
-        { label: ru ? "Бесплатный триал" : "Free Trial", href: FREE_TRIAL_URL },
+        { label: "Free Trial", href: FREE_TRIAL_URL },
       ],
     },
     {
-      title: ru ? "Правовые документы" : "Legal",
+      title: "Legal",
       items: [
-        { label: ru ? "Условия использования" : "Terms of Service", href: "/terms" },
-        { label: ru ? "Политика конфиденциальности" : "Privacy Policy", href: "/privacy" },
-        { label: ru ? "Политика возврата" : "Refund Policy", href: "/refund" },
-        { label: ru ? "Раскрытие рисков" : "Risk Disclosure", href: "/risk" },
-        { label: ru ? "AML-политика" : "AML Policy", href: "/aml" },
-        { label: ru ? "Не продавать мои данные" : "Do Not Sell or Share My Personal Information", href: "/privacy#ccpa" },
+        { label: "Terms of Service", href: "/terms" },
+        { label: "Privacy Policy", href: "/privacy" },
+        { label: "Refund Policy", href: "/refund" },
+        { label: "Risk Disclosure", href: "/risk" },
+        { label: "AML Policy", href: "/aml" },
+        { label: "Do Not Sell or Share My Personal Information", href: "/privacy#ccpa" },
       ],
     },
   ];
@@ -64,9 +63,7 @@ export default function Footer() {
               </span>
             </div>
             <p style={{ fontSize: "13px", color: "#9098B8", lineHeight: 1.7, maxWidth: "200px", margin: "0 0 20px" }}>
-              {ru
-                ? "Программное обеспечение для оценки трейдинговых навыков институционального уровня."
-                : "Institutional-grade skill assessment software for professional traders."}
+              {"Institutional-grade skill assessment software for professional traders."}
             </p>
 
             {/* Social links */}
@@ -125,11 +122,9 @@ export default function Footer() {
           fontSize: "12px", color: "#9098B8", lineHeight: 1.75,
         }}>
           <strong style={{ color: "#B0B4C8", display: "block", marginBottom: "6px" }}>
-            {ru ? "Регуляторное раскрытие" : "Important Disclosure"}
+            {"Important Disclosure"}
           </strong>
-          {ru
-            ? "Probcapital LLC предоставляет программное обеспечение для оценки торговых навыков и образовательные симуляции. Probcapital LLC НЕ является финансовым брокером, инвестиционным советником или финансовым посредником и НЕ принимает клиентские средства для инвестирования. Все оценочные среды являются проприетарными программными симуляциями, использующими данные рынка в реальном времени — реальный капитал на финансовых рынках не используется. Вознаграждение за результаты оценки выплачивается Probcapital LLC из собственных операционных средств исключительно на основании метрик процесса оценки. Прошлые результаты симуляций не свидетельствуют о будущих. Взносы за участие не возвращаются после начала использования услуги. Перед участием ознакомьтесь с Условиями использования, Политикой возврата и Раскрытием рисков."
-            : "Probcapital LLC provides Skill Evaluation Software and Educational Trading Simulation services. Probcapital LLC is NOT a financial broker, NOT a registered investment adviser, NOT an investment firm, and does NOT accept client deposits for investment or trading purposes. All evaluation environments are proprietary software simulations using real-time market data feeds — no real capital is deployed in financial markets on behalf of users. Performance-based compensation is paid by Probcapital LLC from its own operating funds based solely on Evaluation Process metrics. Past simulation performance does not indicate future results. Participation fees are non-refundable once the service is rendered. Please read our Terms of Service, Refund Policy, and Risk Disclosure in full before participating."}
+          {"Probcapital LLC provides Skill Evaluation Software and Educational Trading Simulation services. Probcapital LLC is NOT a financial broker, NOT a registered investment adviser, NOT an investment firm, and does NOT accept client deposits for investment or trading purposes. All evaluation environments are proprietary software simulations using real-time market data feeds — no real capital is deployed in financial markets on behalf of users. Performance-based compensation is paid by Probcapital LLC from its own operating funds based solely on Evaluation Process metrics. Past simulation performance does not indicate future results. Participation fees are non-refundable once the service is rendered. Please read our Terms of Service, Refund Policy, and Risk Disclosure in full before participating."}
         </div>
 
         {/* Simulated / hypothetical performance disclosure (CFTC Rule 4.41 style) */}
@@ -139,11 +134,9 @@ export default function Footer() {
           fontSize: "12px", color: "#9098B8", lineHeight: 1.75,
         }}>
           <strong style={{ color: "#B0B4C8", display: "block", marginBottom: "6px" }}>
-            {ru ? "Раскрытие о симулированной (гипотетической) доходности" : "Simulated (Hypothetical) Performance Disclosure"}
+            {"Simulated (Hypothetical) Performance Disclosure"}
           </strong>
-          {ru
-            ? "Вся торговля на ProbCapital проходит в симулированной среде. Гипотетические и симулированные результаты доходности имеют присущие им ограничения. В отличие от записей реальной торговли, симулированные результаты не отражают реальную торговлю. Поскольку сделки фактически не исполнялись, результаты могут недооценивать или переоценивать влияние, если таковое имеется, отдельных рыночных факторов, таких как недостаток ликвидности. Программы симулированной торговли в целом разрабатываются с учётом знания последующей динамики рынка. Не даётся никаких заверений, что какой-либо счёт достигнет или может достичь прибылей или убытков, аналогичных показанным. Торговля симулирована; выплаты при одобрении по правилам выплат являются контрактными платежами Probcapital LLC на основе симулированных результатов, а не прибылью от торговли на живом рынке."
-            : "All trading on ProbCapital takes place in a simulated environment. Hypothetical and simulated performance results have certain inherent limitations. Unlike the results shown in an actual performance record, simulated results do not represent actual trading. Because the trades have not actually been executed, the results may have under- or over-compensated for the impact, if any, of certain market factors, such as lack of liquidity. Simulated trading programs in general are also subject to the fact that they are designed with the benefit of hindsight. No representation is being made that any account will or is likely to achieve profits or losses similar to those shown. The trading is simulated; performance rewards, when approved under the reward rules, are discretionary payments by Probcapital LLC based on simulated results — they are not profits from live-market trading."}
+          {"All trading on ProbCapital takes place in a simulated environment. Hypothetical and simulated performance results have certain inherent limitations. Unlike the results shown in an actual performance record, simulated results do not represent actual trading. Because the trades have not actually been executed, the results may have under- or over-compensated for the impact, if any, of certain market factors, such as lack of liquidity. Simulated trading programs in general are also subject to the fact that they are designed with the benefit of hindsight. No representation is being made that any account will or is likely to achieve profits or losses similar to those shown. The trading is simulated; performance rewards, when approved under the reward rules, are discretionary payments by Probcapital LLC based on simulated results — they are not profits from live-market trading."}
         </div>
 
         {/* Testimonial disclaimer */}
@@ -153,11 +146,9 @@ export default function Footer() {
           fontSize: "12px", color: "#9098B8", lineHeight: 1.75,
         }}>
           <strong style={{ color: "#B0B4C8", display: "block", marginBottom: "6px" }}>
-            {ru ? "Отзывы" : "Testimonials"}
+            {"Testimonials"}
           </strong>
-          {ru
-            ? "Отзывы, размещённые на этом сайте, могут не отражать опыт других клиентов и не являются гарантией будущих результатов или успеха. Результаты не типичны: большинство оценок не завершается прохождением, а пройти оценку сложно."
-            : "Testimonials appearing on this website may not be representative of the experience of other clients or customers and are not a guarantee of future performance or success. Results are not typical: most evaluations are not completed, and passing an evaluation is difficult."}
+          {"Testimonials appearing on this website may not be representative of the experience of other clients or customers and are not a guarantee of future performance or success. Results are not typical: most evaluations are not completed, and passing an evaluation is difficult."}
         </div>
 
         {/* Delaware entity block */}
@@ -167,9 +158,7 @@ export default function Footer() {
           fontSize: "11px", color: "#5A6880", lineHeight: 1.7,
         }}>
           <strong style={{ color: "#7A8499" }}>Probcapital LLC</strong>
-          {ru
-            ? " · Зарегистрирована в штате Делавэр, США · Регистрационный номер: 10541343 · Зарегистрированный офис: 8 The Green, Suite B, Dover, DE 19901"
-            : " · Registered in the State of Delaware, USA · File #10541343 · Registered Office: 8 The Green, Suite B, Dover, DE 19901"}
+          {" · Registered in the State of Delaware, USA · File #10541343 · Registered Office: 8 The Green, Suite B, Dover, DE 19901"}
         </div>
 
         {/* Bottom bar */}
@@ -178,7 +167,7 @@ export default function Footer() {
           display: "flex", flexWrap: "wrap", alignItems: "center", justifyContent: "space-between", gap: "12px",
         }}>
           <div style={{ fontSize: "12px", color: "#9098B8" }}>
-            {ru ? `© ${new Date().getFullYear()} Probcapital LLC. Все права защищены.` : `© ${new Date().getFullYear()} Probcapital LLC. All rights reserved.`}
+            {`© ${new Date().getFullYear()} Probcapital LLC. All rights reserved.`}
           </div>
           {/* Right padding keeps these links clear of the fixed LiveChat
               bubble (bottom-6/right-6, 56px wide → 80px zone) at max scroll
@@ -187,11 +176,11 @@ export default function Footer() {
               "Do Not Sell My Info" (QA finding, 2026-12-21). */}
           <div style={{ display: "flex", flexWrap: "wrap", gap: "16px", fontSize: "12px", paddingRight: "88px" }}>
             {[
-              { label: ru ? "Условия" : "Terms", href: "/terms" },
-              { label: ru ? "Конфиденциальность" : "Privacy", href: "/privacy" },
-              { label: ru ? "Возврат" : "Refund", href: "/refund" },
-              { label: ru ? "Риски" : "Risk", href: "/risk" },
-              { label: ru ? "Не продавать мои данные" : "Do Not Sell My Info", href: "/privacy#ccpa" },
+              { label: "Terms", href: "/terms" },
+              { label: "Privacy", href: "/privacy" },
+              { label: "Refund", href: "/refund" },
+              { label: "Risk", href: "/risk" },
+              { label: "Do Not Sell My Info", href: "/privacy#ccpa" },
             ].map(l => (
               <a key={l.href} href={l.href}
                 style={{ color: "#9098B8", textDecoration: "none", transition: "color 0.15s" }}

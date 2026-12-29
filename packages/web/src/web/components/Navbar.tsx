@@ -111,14 +111,14 @@ export default function Navbar({ sticky = false }: { sticky?: boolean }) {
             onClick={(e) => { e.preventDefault(); setMenuOpen(false); navigate("/about"); }}
             className="text-[13px] text-[#8A8FA8] hover:text-[#F0F2FF] transition-colors duration-200 font-medium whitespace-nowrap"
           >
-            {lang === "ru" ? "О нас" : "About"}
+            {"About"}
           </a>
           <a
             href="/pricing"
             onClick={(e) => { e.preventDefault(); setMenuOpen(false); navigate("/pricing"); }}
             className="text-[13px] text-[#8A8FA8] hover:text-[#F0F2FF] transition-colors duration-200 font-medium whitespace-nowrap"
           >
-            {lang === "ru" ? "Тарифы" : "Pricing"}
+            {"Pricing"}
           </a>
           <a
             href="/futures"
@@ -139,32 +139,12 @@ export default function Navbar({ sticky = false }: { sticky?: boolean }) {
             onClick={(e) => { e.preventDefault(); setMenuOpen(false); navigate("/blog"); }}
             className="text-[13px] text-[#8A8FA8] hover:text-[#F0F2FF] transition-colors duration-200 font-medium whitespace-nowrap"
           >
-            {lang === "ru" ? "Блог" : "Blog"}
+            {"Blog"}
           </a>
         </div>
 
         {/* Right side — only at xl (1280px+) */}
         <div className="hidden xl:flex items-center gap-2 shrink-0">
-          {/* Lang switcher */}
-          <div
-            className="flex items-center rounded-lg overflow-hidden"
-            style={{ border: "1px solid rgba(255,255,255,0.1)", background: "rgba(255,255,255,0.04)" }}
-          >
-            {(["ru", "en"] as const).map((l) => (
-              <button
-                key={l}
-                onClick={() => setLang(l)}
-                className="px-2.5 py-1.5 text-[12px] font-semibold uppercase transition-all duration-200"
-                style={
-                  lang === l
-                    ? { background: "linear-gradient(135deg,#00D4AA,#00FFCC)", color: "#0F1117" }
-                    : { color: "#8A8FA8" }
-                }
-              >
-                {l}
-              </button>
-            ))}
-          </div>
           <a
             href={APP_LOGIN_URL} target="_blank" rel="noopener noreferrer"
             className="text-[13px] text-[#8A8FA8] hover:text-[#F0F2FF] transition-colors font-medium px-3 py-2 whitespace-nowrap"
@@ -183,7 +163,7 @@ export default function Navbar({ sticky = false }: { sticky?: boolean }) {
         <button
           className="xl:hidden flex flex-col gap-1.5 p-2"
           onClick={() => setMenuOpen(!menuOpen)}
-          aria-label={lang === "ru" ? "Меню" : "Menu"}
+          aria-label={"Menu"}
           aria-expanded={menuOpen}
           aria-controls={menuOpen ? "pc-navbar-mobile" : undefined}
         >
@@ -201,24 +181,6 @@ export default function Navbar({ sticky = false }: { sticky?: boolean }) {
         <div id="pc-navbar-mobile" className="xl:hidden border-t border-white/5 bg-[#0F1117]">
           <div className="max-w-[1200px] mx-auto px-6 py-5 flex flex-col gap-4">
 
-            {/* Lang switcher */}
-            <div className="flex gap-2">
-              {(["ru", "en"] as const).map((l) => (
-                <button
-                  key={l}
-                  onClick={() => setLang(l)}
-                  className="px-4 py-1.5 rounded-lg text-[13px] font-bold uppercase transition-all duration-200"
-                  style={
-                    lang === l
-                      ? { background: "linear-gradient(135deg,#00D4AA,#00FFCC)", color: "#0F1117" }
-                      : { background: "rgba(255,255,255,0.05)", border: "1px solid rgba(255,255,255,0.1)", color: "#8A8FA8" }
-                  }
-                >
-                  {l}
-                </button>
-              ))}
-            </div>
-
             {/* Nav links */}
             {navItems.map((item) => (
               <button
@@ -235,7 +197,7 @@ export default function Navbar({ sticky = false }: { sticky?: boolean }) {
               onClick={(e) => { e.preventDefault(); setMenuOpen(false); navigate("/about"); }}
               className="text-[15px] text-[#8A8FA8] hover:text-[#F0F2FF] transition-colors font-medium py-1"
             >
-              {lang === "ru" ? "О нас" : "About"}
+              {"About"}
             </a>
 
             <a
@@ -243,7 +205,7 @@ export default function Navbar({ sticky = false }: { sticky?: boolean }) {
               onClick={(e) => { e.preventDefault(); setMenuOpen(false); navigate("/pricing"); }}
               className="text-[15px] text-[#8A8FA8] hover:text-[#F0F2FF] transition-colors font-medium py-1"
             >
-              {lang === "ru" ? "Тарифы" : "Pricing"}
+              {"Pricing"}
             </a>
 
             <a
@@ -251,7 +213,7 @@ export default function Navbar({ sticky = false }: { sticky?: boolean }) {
               onClick={(e) => { e.preventDefault(); setMenuOpen(false); navigate("/blog"); }}
               className="text-[15px] text-[#8A8FA8] hover:text-[#F0F2FF] transition-colors font-medium py-1"
             >
-              {lang === "ru" ? "Блог" : "Blog"}
+              {"Blog"}
             </a>
 
             <a

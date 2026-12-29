@@ -32,7 +32,7 @@ export default function Challenges() {
         { label: tr.ch_dailydd, value: "5%",     good: false },
         { label: tr.ch_mindays, value: tr.ch_nomin, good: true },
         { label: tr.ch_split,   value: "90%",    good: true },
-        { label: tr.ch_leverage,value: lang === "ru" ? "1:20 (1:100 с аддоном High Leverage)" : "1:20 (1:100 with the High Leverage add-on)", good: true },
+        { label: tr.ch_leverage,value: "1:20 (1:100 with the High Leverage add-on)", good: true },
         { label: tr.ch_payouts, value: tr.ch_ondemand, good: true },
       ],
       features: [
@@ -56,7 +56,7 @@ export default function Challenges() {
         { label: tr.ch_dailydd, value: "5%",     good: false },
         { label: tr.ch_mindays, value: "5 " + tr.ch_days, good: false },
         { label: tr.ch_split,   value: "80%",    good: true },
-        { label: tr.ch_leverage,value: lang === "ru" ? "1:20 (1:100 с аддоном High Leverage)" : "1:20 (1:100 with the High Leverage add-on)", good: true },
+        { label: tr.ch_leverage,value: "1:20 (1:100 with the High Leverage add-on)", good: true },
         { label: tr.ch_payouts, value: tr.ch_ondemand, good: true },
       ],
       features: [
@@ -193,9 +193,7 @@ export default function Challenges() {
         {/* Compliance disclosure */}
         <div className="mt-6 max-w-[900px] mx-auto px-4 py-3 rounded-xl text-[11px] text-[#454A5E] text-center leading-relaxed"
           style={{ background: "rgba(255,255,255,0.015)", border: "1px solid rgba(255,255,255,0.04)" }}>
-          {lang === "ru"
-            ? "Все счета являются симулированными торговыми средами; реальный капитал не используется. Оценочный взнос за FX-челленджи оплачивается единовременно — подписки отсутствуют. Рибейт взноса выплачивается вместе с первой одобренной выплатой по результатам оценки при соблюдении всех условий программы. Выплаты производятся Probcapital LLC из собственных операционных средств и требуют прохождения KYC-верификации. Прошлые результаты не гарантируют будущих. Цены указаны в USD и могут не включать применимые налоги."
-            : "All accounts are simulated trading environments; no real capital is deployed. Evaluation fees for FX challenges are one-time payments — no subscription. The fee rebate is applied with the first approved performance reward upon meeting all program conditions. Performance rewards are discretionary, are paid by Probcapital LLC from its own operating funds, and require completed KYC verification. Past performance does not guarantee future results. Prices are in USD and may exclude applicable taxes."}
+          {"All accounts are simulated trading environments; no real capital is deployed. Evaluation fees for FX challenges are one-time payments — no subscription. The fee rebate is applied with the first approved performance reward upon meeting all program conditions. Performance rewards are discretionary, are paid by Probcapital LLC from its own operating funds, and require completed KYC verification. Past performance does not guarantee future results. Prices are in USD and may exclude applicable taxes."}
         </div>
       </div>
     </section>

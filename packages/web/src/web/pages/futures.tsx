@@ -7,12 +7,9 @@ import { TRIAL_SIGNUP_URL } from "../lib/links";
 
 export default function FuturesPage() {
   const { lang, tr } = useLang();
-  const ru = lang === "ru";
-  usePageHead({
-    title: ru ? "Фьючерсы ProbCapital — фьючерсная оценка по подписке" : "ProbCapital Futures — Futures Evaluation by Subscription",
-    description: ru
-      ? "Фьючерсная оценка ProbCapital по подписке: покупательная способность $25,000–$150,000 от $67/мес, цели 6% + 3%, уплаченный месячный взнос один раз засчитывается в счёт первой одобренной выплаты."
-      : "ProbCapital Futures evaluation by subscription: $25K–$150K buying power from $67/mo, 6% + 3% targets, the monthly fee paid rebated once with your first approved performance reward.",
+    usePageHead({
+    title: "ProbCapital Futures — Futures Evaluation by Subscription",
+    description: "ProbCapital Futures evaluation by subscription: $25K–$150K buying power from $67/mo, 6% + 3% targets, the monthly fee paid rebated once with your first approved performance reward.",
     path: "/futures",
     lang,
   });
@@ -131,11 +128,11 @@ export default function FuturesPage() {
               <thead>
                 <tr style={{ borderBottom: "1px solid rgba(255,255,255,0.05)" }}>
                   {[
-                    ru ? "Покупательная способность" : "Buying power",
-                    ru ? "Этап 1 · Evaluation — цель" : "Step 1 · Evaluation target",
-                    ru ? "Этап 2 · Verification — цель" : "Step 2 · Verification target",
+                    "Buying power",
+                    "Step 1 · Evaluation target",
+                    "Step 2 · Verification target",
                     `${tr.fut_dll} (3%)`,
-                    ru ? "Трейлинг-лимит просадки (конец дня)" : "Trailing drawdown limit (EOD)",
+                    "Trailing drawdown limit (EOD)",
                   ].map(h => (
                     <th key={h} style={{ padding: "12px 20px", textAlign: "left", fontSize: "11px", color: "#555A72", textTransform: "uppercase", letterSpacing: "0.06em", fontWeight: 600 }}>{h}</th>
                   ))}
@@ -166,22 +163,18 @@ export default function FuturesPage() {
         <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(280px,1fr))", gap: "16px", marginBottom: "24px" }}>
           <div style={{ background: "#1A1D27", border: "1px solid rgba(0,212,170,0.25)", borderRadius: "20px", padding: "24px" }}>
             <div style={{ fontWeight: 800, fontSize: "15px", marginBottom: "12px", color: "#00D4AA" }}>
-              {ru ? "✅ Пример — выплата (план 50K)" : "✅ Example — a performance reward (50K plan)"}
+              {"✅ Example — a performance reward (50K plan)"}
             </div>
             <p style={{ color: "#B0B8D1", fontSize: "14px", lineHeight: 1.75, margin: 0 }}>
-              {ru
-                ? "На этапе Simulated Funded симулированный баланс растёт с $50,000 до $53,000 (симулированная прибыль $3,000) → вы запрашиваете выплату → вы проходите верификацию личности (KYC), если ещё не проходили → запрос проходит ручную проверку по правилам выплат → при одобрении вам выплачивается 90% прибыли = $2,700. С этой первой выплатой также один раз засчитывается уплаченный вами месячный взнос за план 50K — $149. Итого к получению: $2,700 + $149 = $2,849."
-                : "On the Simulated Funded stage, the simulated balance grows from $50,000 to $53,000 (simulated profit $3,000) → you request a performance reward → you complete identity verification (KYC) if you have not already → the request passes a manual review under the reward rules → if approved, a reward of 90% of the simulated profit = $2,700 is paid. With this first reward, the $149 monthly fee you paid for the 50K plan is also rebated once. Total received: $2,700 + $149 = $2,849."}
+              {"On the Simulated Funded stage, the simulated balance grows from $50,000 to $53,000 (simulated profit $3,000) → you request a performance reward → you complete identity verification (KYC) if you have not already → the request passes a manual review under the reward rules → if approved, a reward of 90% of the simulated profit = $2,700 is paid. With this first reward, the $149 monthly fee you paid for the 50K plan is also rebated once. Total received: $2,700 + $149 = $2,849."}
             </p>
           </div>
           <div style={{ background: "#1A1D27", border: "1px solid rgba(255,120,120,0.22)", borderRadius: "20px", padding: "24px" }}>
             <div style={{ fontWeight: 800, fontSize: "15px", marginBottom: "12px", color: "#FF8A8A" }}>
-              {ru ? "❌ Пример — без выплаты (план 50K)" : "❌ Example — no reward (50K plan)"}
+              {"❌ Example — no reward (50K plan)"}
             </div>
             <p style={{ color: "#B0B8D1", fontSize: "14px", lineHeight: 1.75, margin: 0 }}>
-              {ru
-                ? "Симулированный баланс падает до трейлинг-лимита на конец дня (просадка $2,500 на плане 50K) → счёт закрывается, выплата не производится."
-                : "The simulated balance falls to the trailed end-of-day limit (a $2,500 drawdown on the 50K plan) → the account is closed and no reward is paid."}
+              {"The simulated balance falls to the trailed end-of-day limit (a $2,500 drawdown on the 50K plan) → the account is closed and no reward is paid."}
             </p>
           </div>
         </div>
@@ -191,15 +184,15 @@ export default function FuturesPage() {
 
         {/* ── Renewal, reset credit and Restart ── */}
         <h2 style={{ fontSize: "26px", fontWeight: 900, letterSpacing: "-0.02em", marginBottom: "24px", textAlign: "center" }}>
-          {ru ? "Продление, сброс и Restart" : "Renewal, Reset Credit and Restart"}
+          {"Renewal, Reset Credit and Restart"}
         </h2>
         <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(240px,1fr))", gap: "16px", marginBottom: "72px" }}>
           <div style={{ background: "#1A1D27", border: "1px solid rgba(255,255,255,0.07)", borderRadius: "20px", padding: "24px" }}>
-            <div style={{ fontWeight: 700, fontSize: "16px", marginBottom: "8px" }}>{ru ? "Продление по счёту" : "Invoice renewal"}</div>
+            <div style={{ fontWeight: 700, fontSize: "16px", marginBottom: "8px" }}>{"Invoice renewal"}</div>
             <div style={{ color: "#8A8FA8", fontSize: "14px", lineHeight: 1.65 }}>{tr.ts_invoice}</div>
           </div>
           <div style={{ background: "#1A1D27", border: "1px solid rgba(255,255,255,0.07)", borderRadius: "20px", padding: "24px" }}>
-            <div style={{ fontWeight: 700, fontSize: "16px", marginBottom: "8px" }}>{ru ? "Кредит сброса при продлении" : "Renewal reset credit"}</div>
+            <div style={{ fontWeight: 700, fontSize: "16px", marginBottom: "8px" }}>{"Renewal reset credit"}</div>
             <div style={{ color: "#8A8FA8", fontSize: "14px", lineHeight: 1.65 }}>{tr.ts_reset_credit}</div>
           </div>
           <div style={{ background: "#1A1D27", border: "1px solid rgba(255,255,255,0.07)", borderRadius: "20px", padding: "24px" }}>

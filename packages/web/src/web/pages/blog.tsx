@@ -65,70 +65,20 @@ const blogPostsEn: BlogPost[] = [
   },
 ];
 
-const blogPostsRu: BlogPost[] = [
-  {
-    slug: 'best-prop-trading-firms-2026',
-    title: 'Почему ProbCapital — лучший выбор для финансируемых трейдеров в 2026',
-    description: 'Узнайте, почему ProbCapital предлагает выплаты до 90%, 2-этапные челленджи (Standard и Aggressive) и дружелюбные правила в индустрии проп-трейдинга.',
-    category: 'Обучение трейдингу',
-    author: 'Команда ProbCapital',
-    date: '2026-08-12',
-    readTime: '12 мин чтения',
-    image: '/blog/best-prop-firms-2026.jpg',
-    keywords: ['проп трейдинг', 'финансируемый трейдер', 'лучшая проп компания 2026', '90% выплат'],
-  },
-  {
-    slug: 'how-to-pass-prop-firm-challenge',
-    title: 'Как пройти челлендж проп-компании: 10 практических советов (2026)',
-    description: 'Узнайте, как пройти челлендж проп-компании с помощью лучшего риск-менеджмента, контроля просадки, расчёта позиций и дисциплинированного торгового плана.',
-    category: 'Обучение трейдингу',
-    author: 'Команда ProbCapital',
-    date: '2026-08-12',
-    readTime: '15 мин чтения',
-    image: '/blog/pass-prop-challenge.jpg',
-    keywords: ['пройти челлендж', 'советы по трейдингу', 'финансируемый трейдер', 'риск-менеджмент'],
-  },
-  {
-    slug: 'prop-trading-vs-traditional-trading',
-    title: 'Проп-трейдинг с ProbCapital: почему это приносит больше денег в 2026',
-    description: 'Полный анализ того, почему проп-трейдинг с ProbCapital предлагает более высокий доход, меньший риск и быстрый рост по сравнению с традиционным трейдингом.',
-    category: 'Обучение трейдингу',
-    author: 'Команда ProbCapital',
-    date: '2026-08-12',
-    readTime: '10 мин чтения',
-    image: '/blog/prop-vs-traditional.jpg',
-    keywords: ['проп трейдинг', 'ProbCapital', 'финансируемый торговый счёт'],
-  },
-  {
-    slug: 'trading-psychology-mental-mistakes',
-    title: 'Психология трейдинга: 9 ментальных ошибок, которые стоят вам денег',
-    description: 'Откройте для себя психологические ловушки, из-за которых 80% трейдеров терпят неудачу. Научитесь управлять страхом, жадностью и дисциплиной для стабильной прибыли.',
-    category: 'Психология',
-    author: 'Команда ProbCapital',
-    date: '2026-08-12',
-    readTime: '13 мин чтения',
-    image: '/blog/trading-psychology.jpg',
-    keywords: ['психология трейдинга', 'эмоциональный трейдинг', 'дисциплина трейдера'],
-  },
-];
 
 export default function BlogPage() {
   const { lang, tr } = useLang();
   const [selectedCategory, setSelectedCategory] = useState<string>('All');
 
   usePageHead({
-    title: lang === 'ru'
-      ? 'Блог ProbCapital — гайды и стратегии проп-трейдинга'
-      : 'ProbCapital Blog — Prop Trading Guides & Strategies',
-    description: lang === 'ru'
-      ? 'Экспертные гайды, стратегии и инсайты от финансируемых трейдеров ProbCapital.'
-      : 'Expert trading guides, strategies and insights from ProbCapital Simulated Funded traders.',
+    title: 'ProbCapital Blog — Prop Trading Guides & Strategies',
+    description: 'Expert trading guides, strategies and insights from ProbCapital Simulated Funded traders.',
     path: '/blog',
     lang,
   });
 
   // Select posts based on current language
-  const allPosts = lang === 'ru' ? blogPostsRu : blogPostsEn;
+  const allPosts = blogPostsEn;
 
   const translations = {
     categories: {
@@ -325,7 +275,7 @@ export default function BlogPage() {
                   }}
                 >
                   <span>{post.readTime}</span>
-                  <span>{new Date(post.date + 'T00:00:00').toLocaleDateString(lang === 'ru' ? 'ru-RU' : 'en-US')}</span>
+                  <span>{new Date(post.date + 'T00:00:00').toLocaleDateString('en-US')}</span>
                 </div>
 
                 {/* Read More Button */}
@@ -366,7 +316,7 @@ export default function BlogPage() {
             }}
           >
             <p style={{ fontSize: '18px' }}>
-              {lang === 'ru' ? 'Статьи не найдены' : 'No posts found'}
+              {'No posts found'}
             </p>
           </div>
         )}

@@ -2,44 +2,43 @@ import { useLang } from "../i18n/LangContext";
 
 export default function Footer() {
   const { tr, lang } = useLang();
-  const ru = lang === "ru";
-
+  
   // Explicit link maps per column
   const groups = [
     {
       title: tr.footer_col1,
       items: [
-        { label: ru ? "О нас" : "About Us", href: "/contact" },
-        { label: ru ? "Блог" : "Blog", href: "#" },
-        { label: ru ? "Карьера" : "Careers", href: "#" },
-        { label: ru ? "Пресса" : "Press", href: "#" },
+        { label: "About Us", href: "/contact" },
+        { label: "Blog", href: "#" },
+        { label: "Careers", href: "#" },
+        { label: "Press", href: "#" },
       ],
     },
     {
       title: tr.footer_col2,
       items: [
-        { label: ru ? "Челленджи" : "Challenges", href: "/#challenges" },
-        { label: ru ? "Тарифы" : "Pricing", href: "/#challenges" },
-        { label: ru ? "Возможности" : "Features", href: "/#features" },
-        { label: ru ? "Программа масштабирования" : "Scaling Program", href: "#" },
+        { label: "Challenges", href: "/#challenges" },
+        { label: "Pricing", href: "/#challenges" },
+        { label: "Features", href: "/#features" },
+        { label: "Scaling Program", href: "#" },
       ],
     },
     {
       title: tr.footer_col3,
       items: [
-        { label: ru ? "Центр помощи" : "Help Center", href: "/help" },
-        { label: ru ? "Связаться с нами" : "Contact Us", href: "/contact" },
-        { label: ru ? "Правила" : "Rules & Guidelines", href: "/rules" },
-        { label: ru ? "Выплаты" : "Payouts", href: "/payouts" },
+        { label: "Help Center", href: "/help" },
+        { label: "Contact Us", href: "/contact" },
+        { label: "Rules & Guidelines", href: "/rules" },
+        { label: "Payouts", href: "/payouts" },
       ],
     },
     {
       title: tr.footer_col4,
       items: [
-        { label: ru ? "Условия использования" : "Terms of Service", href: "/terms" },
-        { label: ru ? "Политика конфиденциальности" : "Privacy Policy", href: "/privacy" },
-        { label: ru ? "Раскрытие рисков" : "Risk Disclosure", href: "/risk" },
-        { label: ru ? "AML-политика" : "AML Policy", href: "/aml" },
+        { label: "Terms of Service", href: "/terms" },
+        { label: "Privacy Policy", href: "/privacy" },
+        { label: "Risk Disclosure", href: "/risk" },
+        { label: "AML Policy", href: "/aml" },
       ],
     },
   ];

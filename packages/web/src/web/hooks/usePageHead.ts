@@ -10,7 +10,7 @@ export interface PageHead {
   title: string;
   description: string;
   path: string; // e.g. "/pricing" — used for og:url and canonical
-  lang: "en" | "ru";
+  lang: "en";
 }
 
 const SITE = "https://www.probcapital.com";
@@ -47,7 +47,7 @@ export function usePageHead({ title, description, path, lang }: PageHead) {
     upsertMeta("property", "og:title", title);
     upsertMeta("property", "og:description", description);
     upsertMeta("property", "og:url", url);
-    upsertMeta("property", "og:locale", lang === "ru" ? "ru_RU" : "en_US");
+    upsertMeta("property", "og:locale", "en_US");
     upsertMeta("property", "twitter:title", title);
     upsertMeta("property", "twitter:description", description);
     upsertMeta("property", "twitter:url", url);

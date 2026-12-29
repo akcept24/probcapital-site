@@ -55,13 +55,12 @@ const Ul = ({ items }: { items: string[] }) => (
 export default function RefundPage() {
   const { lang } = useLang();
   usePageHead({
-    title: lang === "ru" ? "Политика возврата — ProbCapital" : "Refund Policy — ProbCapital",
-    description: lang === "ru" ? "Политика возврата оценочных взносов ProbCapital." : "ProbCapital evaluation fee refund policy.",
+    title: "Refund Policy — ProbCapital",
+    description: "ProbCapital evaluation fee refund policy.",
     path: "/refund",
     lang,
   });
-  const ru = lang === "ru";
-
+  
   return (
     <div style={{ background: "#04080F", minHeight: "100vh", color: "#F0F4FF" }}>
       <Navbar />
@@ -76,18 +75,16 @@ export default function RefundPage() {
             color: "#00D4AA", fontSize: "11px", fontWeight: 700,
             textTransform: "uppercase", letterSpacing: "0.12em", marginBottom: "20px",
           }}>
-            {ru ? "Правовой документ" : "Legal Document"}
+            {"Legal Document"}
           </span>
           <h1 className="font-display" style={{
             fontSize: "clamp(40px, 5.5vw, 72px)", fontWeight: 800,
             letterSpacing: "-0.03em", marginBottom: "14px", lineHeight: 1.05,
           }}>
-            {ru ? "Политика возврата средств" : "Refund Policy"}
+            {"Refund Policy"}
           </h1>
           <p style={{ color: "#606880", fontSize: "13px", lineHeight: 1.7 }}>
-            {ru
-              ? "Последнее обновление: сентябрь 2026 · Probcapital LLC · Делавэр, США · Рег. №10541343"
-              : "Last updated: December 28, 2026 · Probcapital LLC · Delaware, USA · File #10541343"}
+            {"Last updated: December 28, 2026 · Probcapital LLC · Delaware, USA · File #10541343"}
           </p>
         </div>
 
@@ -98,14 +95,14 @@ export default function RefundPage() {
           padding: "24px 28px", marginBottom: "36px",
         }}>
           <div style={{ fontSize: "11px", color: "#00D4AA", fontWeight: 700, letterSpacing: "0.1em", textTransform: "uppercase", marginBottom: "12px" }}>
-            {ru ? "Юридическое лицо, предоставляющее услугу" : "Service Provider — Legal Entity"}
+            {"Service Provider — Legal Entity"}
           </div>
           <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(160px, 1fr))", gap: "16px" }}>
             {[
-              { l: ru ? "Компания" : "Company", v: "Probcapital LLC" },
-              { l: ru ? "Штат регистрации" : "State", v: "Delaware, USA" },
-              { l: ru ? "Регистрационный №" : "File Number", v: "#10541343" },
-              { l: ru ? "Юридический адрес" : "Address", v: "8 The Green, Suite B, Dover, DE 19901" },
+              { l: "Company", v: "Probcapital LLC" },
+              { l: "State", v: "Delaware, USA" },
+              { l: "File Number", v: "#10541343" },
+              { l: "Address", v: "8 The Green, Suite B, Dover, DE 19901" },
             ].map(item => (
               <div key={item.l}>
                 <div style={{ fontSize: "10px", color: "#5A6278", fontWeight: 700, letterSpacing: "0.08em", textTransform: "uppercase", marginBottom: "4px" }}>{item.l}</div>
@@ -119,154 +116,27 @@ export default function RefundPage() {
         <div style={{ display: "flex", flexDirection: "column", gap: "12px", marginBottom: "48px" }}>
           <InfoBox icon="⚡">
             <strong style={{ color: "#E0E6F8" }}>
-              {ru ? "Услуга считается полностью оказанной " : "The service is fully delivered "}
+              {"The service is fully delivered "}
             </strong>
-            {ru
-              ? "с момента первого размещения ордера или первого использования учётных данных доступа к платформе. После этого оценочный взнос не подлежит возврату."
-              : "at the earliest of: your account being activated and access credentials issued, your first login, or your first simulated trade. Once the Service has been activated or used, the fee is non-refundable in full."}
+            {"at the earliest of: your account being activated and access credentials issued, your first login, or your first simulated trade. Once the Service has been activated or used, the fee is non-refundable in full."}
           </InfoBox>
           <InfoBox icon="🕐">
             <strong style={{ color: "#E0E6F8" }}>
-              {ru ? "14-дневный период охлаждения: " : "Never activated or used: "}
+              {"Never activated or used: "}
             </strong>
-            {ru
-              ? "если вы не разместили ни одного ордера и не использовали учётные данные, вы вправе запросить полный возврат в течение 14 календарных дней с даты покупки."
-              : "if none of the delivery events has occurred, you may request a refund within 14 calendar days of purchase. Approved refunds are issued minus a $50 administration fee."}
+            {"if none of the delivery events has occurred, you may request a refund within 14 calendar days of purchase. Approved refunds are issued minus a $50 administration fee."}
           </InfoBox>
           <InfoBox icon="💳">
             <strong style={{ color: "#E0E6F8" }}>
-              {ru ? "Метод возврата: " : "Refund method: "}
+              {"Refund method: "}
             </strong>
-            {ru
-              ? "все одобренные возвраты производятся исключительно на исходное платёжное средство, использованное при оформлении заказа."
-              : "all approved refunds are issued exclusively to the original payment method used at the time of purchase. No alternative disbursement methods are available."}
+            {"all approved refunds are issued exclusively to the original payment method used at the time of purchase. No alternative disbursement methods are available."}
           </InfoBox>
         </div>
 
         {/* Main sections */}
         <div style={{ display: "flex", flexDirection: "column", gap: "32px" }}>
-          {ru ? (
-            <>
-          <SectionBlock title="1. Область применения и определение услуги">
-            <p>
-              Настоящая Политика возврата средств регулирует все платежи, осуществлённые в пользу <strong style={{ color: "#E0E6F8" }}>Probcapital LLC</strong> (далее — «Компания»), зарегистрированной в штате Делавэр, США (регистрационный номер: 10541343), юридический адрес: 8 The Green, Suite B, Dover, DE 19901.
-              <br /><br />
-              Приобретая доступ на платформе ProbCapital, вы приобретаете <strong style={{ color: "#E0E6F8" }}>программное обеспечение и услугу по оценке торговых навыков</strong> («Услуга по оценке навыков»). Данная услуга включает доступ к проприетарной программной среде симуляции, аналитическим инструментам, данным о производительности и панели управления для оценки. Мы не являемся брокером, инвестиционным советником или финансовым посредником.
-            </p>
-          </SectionBlock>
-
-          <SectionBlock title="2. Момент полного оказания услуги">
-            <>
-              <p style={{ marginBottom: "14px" }}>
-                В соответствии с законодательством о защите прав потребителей и соглашениями с платёжными процессорами Компания подтверждает, что <strong style={{ color: "#E0E6F8" }}>Услуга по оценке навыков считается полностью оказанной</strong> при наступлении первого из следующих событий:
-              </p>
-              <Ul items={[
-                "первое размещение симулированного ордера в программной среде оценки; или",
-                "первое использование или применение учётных данных доступа к платформе.",
-              ]} />
-              <p style={{ marginTop: "14px" }}>
-                После наступления любого из указанных событий услуга считается полностью оказанной, а оценочный взнос становится <strong style={{ color: "#E0E6F8" }}>не подлежащим возврату</strong>. Данное положение соответствует стандартной практике в отношении цифровых услуг и программного обеспечения, где оказание услуги начинается немедленно после начала использования.
-              </p>
-            </>
-          </SectionBlock>
-
-          <SectionBlock title="3. 14-дневный период охлаждения (не начата оценка)">
-            <>
-              <p style={{ marginBottom: "14px" }}>
-                В соответствии с международным законодательством о защите прав потребителей (включая Директиву ЕС о правах потребителей 2011/83/EU и соответствующие национальные нормы) Компания предоставляет <strong style={{ color: "#E0E6F8" }}>14-дневный период охлаждения</strong> при соблюдении следующих условий:
-              </p>
-              <Ul items={[
-                "с даты покупки прошло не более 14 календарных дней;",
-                "вы не разместили ни одного ордера в среде оценки;",
-                "учётные данные доступа к платформе не были использованы;",
-                "ваш аккаунт не нарушал Условия использования или Торговые правила.",
-              ]} />
-              <p style={{ marginTop: "14px" }}>
-                При соблюдении всех вышеуказанных условий вы вправе запросить полный возврат уплаченного оценочного взноса, направив запрос на адрес <a href="mailto:support@probcapital.com" style={{ color: "#00D4AA", textDecoration: "none" }}>support@probcapital.com</a> с указанием зарегистрированного email и идентификатора транзакции.
-              </p>
-            </>
-          </SectionBlock>
-
-          <SectionBlock title="4. Иные основания для возврата средств">
-            <>
-              <p style={{ marginBottom: "14px" }}>Помимо 14-дневного периода охлаждения, полный возврат может быть произведён в следующих случаях:</p>
-              <Ul items={[
-                "Технический сбой: подтверждённый сбой платформы Компании лишил вас возможности получить доступ к среде оценки в течение 48 часов с момента покупки, и проблема не была устранена в разумные сроки.",
-                "Задвоенный платёж: двойное списание произошло вследствие ошибки платёжной системы.",
-                "Иные обязательные права потребителей: применимое законодательство вашей юрисдикции предоставляет права, которые не могут быть ограничены настоящей Политикой.",
-              ]} />
-              <p style={{ marginTop: "14px" }}>
-                Для подачи заявки на возврат по данным основаниям свяжитесь с нами по адресу <a href="mailto:support@probcapital.com" style={{ color: "#00D4AA", textDecoration: "none" }}>support@probcapital.com</a> в течение 7 дней с момента наступления соответствующего события, предоставив подтверждающие документы.
-              </p>
-            </>
-          </SectionBlock>
-
-          <SectionBlock title="5. Возврат взноса при первой выплате">
-            <p>
-              В соответствии с условиями программы оценки ProbCapital полный оценочный взнос зачисляется обратно специалисту совместно с его первой одобренной выплатой по результатам оценки при условии: (а) успешного прохождения всех обязательных этапов оценки; (б) соответствия запроса на выплату применимому минимальному порогу; (в) отсутствия нарушений правил по аккаунту.
-              <br /><br />
-              <strong style={{ color: "#E0E6F8" }}>Данный зачёт не является возвратом в юридическом смысле</strong> — это договорная скидка, основанная на результатах работы в соответствии с программой оценки навыков.
-            </p>
-          </SectionBlock>
-
-          <SectionBlock title="6. Случаи, когда возврат не производится">
-            <Ul items={[
-              "недостижение целевого показателя прибыли или нарушение правил управления рисками в ходе оценки;",
-              "добровольный отказ от прохождения оценки после использования учётных данных или размещения первого ордера;",
-              "закрытие аккаунта вследствие нарушения Условий использования, Торговых правил или Политики ПОД/ФТ (см. страницу «AML-политика»);",
-              "изменение решения после начала использования Услуги по оценке навыков;",
-              "бездействие в рамках любых применимых временных ограничений;",
-              "рыночные условия, ошибки, связанные с MT4/MT5 или иными сторонними провайдерами, или проблемы с интернет-соединением на стороне клиента.",
-            ]} />
-          </SectionBlock>
-
-          <SectionBlock title="7. Метод и сроки возврата">
-            <>
-              <p style={{ marginBottom: "14px" }}>
-                Все одобренные возвраты производятся <strong style={{ color: "#E0E6F8" }}>исключительно на исходное платёжное средство</strong>, использованное при оформлении заказа (банковская карта, цифровой кошелёк или иной метод оплаты). Альтернативные способы выплаты возврата недоступны.
-              </p>
-              <Ul items={[
-                "Срок обработки: 5–10 рабочих дней с момента одобрения заявки.",
-                "Административные сборы за одобренные возвраты не взимаются.",
-                "Если срок зачисления превышает 10 рабочих дней, обратитесь к своему банку или платёжному оператору — средства могут находиться в обработке на их стороне.",
-              ]} />
-            </>
-          </SectionBlock>
-
-          <SectionBlock title="8. Политика в отношении чарджбэков">
-            <>
-              <p style={{ marginBottom: "14px" }}>
-                Если у вас возник вопрос по биллингу или платежу, мы настоятельно рекомендуем сначала обратиться в нашу службу поддержки по адресу <a href="mailto:support@probcapital.com" style={{ color: "#00D4AA", textDecoration: "none" }}>support@probcapital.com</a>. Мы стремимся разрешить все обоснованные вопросы в кратчайшие сроки — как правило, в течение 2 рабочих дней.
-              </p>
-              <p style={{ marginBottom: "14px" }}>
-                Если вы считаете, что платёж был осуществлён ошибочно или без вашего разрешения, вы вправе обратиться к своему банку или платёжному оператору. Мы уважаем ваши права как потребителя и не ограничиваем какие-либо законные права на оспаривание транзакций.
-              </p>
-              <WarnBox>
-                Инициирование чарджбэка без предварительного письменного обращения в ProbCapital является нарушением настоящих Условий. При необоснованном чарджбэке Компания оставляет за собой право приостановить действие аккаунта до завершения разбирательства и предоставить платёжному оператору документацию о факте оказания услуги.
-              </WarnBox>
-            </>
-          </SectionBlock>
-
-          <SectionBlock title="9. Права потребителей">
-            {"Ничто в настоящей Политике не ограничивает и не исключает ваших неотчуждаемых прав потребителя по применимому законодательству. Если вы являетесь потребителем в юрисдикции, предоставляющей специальные права на отмену или возврат средств за цифровые услуги или программное обеспечение, эти права действуют в той мере, в которой они не могут быть ограничены договором."}
-          </SectionBlock>
-
-          <SectionBlock title="10. Обращения по вопросам возврата">
-            <>
-              <p style={{ marginBottom: "14px" }}>Все запросы о возврате средств и биллинговые обращения направляйте на:</p>
-              <div style={{
-                background: "rgba(255,255,255,0.03)", border: "1px solid rgba(255,255,255,0.07)",
-                borderRadius: "12px", padding: "20px 24px", marginBottom: "14px",
-              }}>
-                <div style={{ marginBottom: "6px" }}>📧 <a href="mailto:support@probcapital.com" style={{ color: "#00D4AA", fontWeight: 600, textDecoration: "none" }}>support@probcapital.com</a></div>
-                <div style={{ fontSize: "13px", color: "#6A7090" }}>Probcapital LLC · 8 The Green, Suite B · Dover, DE 19901 · USA</div>
-              </div>
-              <p>В запросе укажите: зарегистрированный email, идентификатор транзакции/заказа, описание ситуации. Мы стремимся отвечать на все обращения в течение <strong style={{ color: "#E0E6F8" }}>2 рабочих дней</strong>.</p>
-            </>
-          </SectionBlock>
-
-            </>
-          ) : (
+          {(
             <>
           <SectionBlock title="1. What You Are Buying">
             <p>Every ProbCapital purchase is a purchase of <strong style={{ color: "#E0E6F8" }}>access to a simulated trading platform and trading-skill evaluation services</strong> — digital software services delivered electronically. You are not depositing funds, opening a brokerage account, or buying any financial product. This Policy explains the limited circumstances in which the price of the Service can be returned.</p>
@@ -352,11 +222,11 @@ export default function RefundPage() {
           background: "rgba(255,255,255,0.02)", border: "1px solid rgba(255,255,255,0.06)",
           display: "flex", flexWrap: "wrap", gap: "6px", fontSize: "13px", color: "#5A6278",
         }}>
-          <span>{ru ? "Связанные документы:" : "Related documents:"}</span>
+          <span>{"Related documents:"}</span>
           {[
-            { href: "/terms", label: ru ? "Условия использования" : "Terms of Service" },
-            { href: "/privacy", label: ru ? "Конфиденциальность" : "Privacy Policy" },
-            { href: "/risk", label: ru ? "Раскрытие рисков" : "Risk Disclosure" },
+            { href: "/terms", label: "Terms of Service" },
+            { href: "/privacy", label: "Privacy Policy" },
+            { href: "/risk", label: "Risk Disclosure" },
           ].map((l, i, arr) => (
             <span key={l.href}>
               <a href={l.href} style={{ color: "#00D4AA", textDecoration: "none", fontWeight: 500 }}>{l.label}</a>

@@ -7,40 +7,8 @@ const icons = [Server, Zap, ShieldCheck, ChartNoAxesCombined, ScanLine, Globe2];
 
 export default function Features() {
   const { tr, lang } = useLang();
-  const ru = lang === "ru";
-
-  const features = ru ? [
-    {
-      title: "Выделенная VPS-инфраструктура",
-      desc: "Серверы в ключевых финансовых центрах обеспечивают работу нашей симулированной среды с минимальной задержкой и максимальной стабильностью для точного анализа производительности.",
-      tag: "< 1ms",
-    },
-    {
-      title: "Исполнение с низкой задержкой",
-      desc: "Проприетарный движок маршрутизации передаёт рыночные данные в режиме реального времени напрямую в симулированную среду оценки — без задержек и без искажений.",
-      tag: "Real-Time Feed",
-    },
-    {
-      title: "Инфраструктура управления рисками",
-      desc: "Автоматизированные системы мониторинга в режиме реального времени отслеживают соблюдение параметров просадки и правил оценки с точностью до миллисекунды.",
-      tag: "Proprietary",
-    },
-    {
-      title: "Расширенные аналитические дашборды",
-      desc: "Интерактивная панель анализа производительности отображает кривую эквити, отслеживание просадки, целевые показатели и историю оценок — в режиме реального времени.",
-      tag: "Advanced Analytics",
-    },
-    {
-      title: "ИИ-аналитика производительности",
-      desc: "Проприетарные ML-модели анализируют торговые паттерны, обнаруживают аномалии и проверяют соответствие правилам — полностью автоматизированный процесс без субъективности.",
-      tag: "ML-Powered",
-    },
-    {
-      title: "Глобальная доступность платформы",
-      desc: "Платформа оценки торговых навыков доступна через адаптивный веб-интерфейс ProbTrader — созданная для профессионалов по всему миру.",
-      tag: "Web Access",
-    },
-  ] : [
+  
+  const features = [
     {
       title: "Dedicated VPS Infrastructure",
       desc: "Servers co-located in Tier-1 financial data centers power our simulation environment with minimal latency and maximum uptime for precise Performance Analysis.",
@@ -100,19 +68,16 @@ export default function Features() {
             textTransform: "uppercase", letterSpacing: "0.12em", marginBottom: "20px",
           }}>
             <span style={{ width: "5px", height: "5px", borderRadius: "50%", background: "#00D4AA", boxShadow: "0 0 6px #00D4AA" }} />
-            {ru ? "Инфраструктура и возможности" : "Infrastructure & Opportunities"}
+            {"Infrastructure & Opportunities"}
           </span>
           <h2 className="font-display" style={{
             fontSize: "clamp(34px, 4.6vw, 64px)", fontWeight: 800,
             letterSpacing: "-0.03em", lineHeight: 1.05, marginBottom: "16px", color: "#F0F4FF",
           }}>
-            {ru ? <>Институциональная инфраструктура.<br /><span style={{ color: "#00D4AA" }}>Ваши навыки.</span></>
-              : <>Institutional-Grade Infrastructure.<br /><span style={{ color: "#00D4AA" }}>Your Skill.</span></>}
+            {<>Institutional-Grade Infrastructure.<br /><span style={{ color: "#00D4AA" }}>Your Skill.</span></>}
           </h2>
           <p style={{ color: "#9098B8", maxWidth: "640px", margin: "0 auto", fontSize: "17px", lineHeight: 1.65 }}>
-            {ru
-              ? "Мы обеспечиваем высокотехнологичную среду оценки. Трейдеры приносят дисциплину. Наше программное обеспечение предоставляет объективный анализ."
-              : "We provide the high-technology evaluation environment. Traders bring the discipline. Our software delivers the objective Performance Analysis."}
+            {"We provide the high-technology evaluation environment. Traders bring the discipline. Our software delivers the objective Performance Analysis."}
           </p>
         </div>
 
@@ -166,12 +131,7 @@ export default function Features() {
           background: "rgba(255,255,255,0.02)", border: "1px solid rgba(255,255,255,0.06)",
           display: "flex", flexWrap: "wrap", alignItems: "center", gap: "32px", justifyContent: "center",
         }}>
-          {(ru ? [
-            { v: "< 1ms", l: "Задержка VPS" },
-            { v: "AES-256", l: "Шифрование данных" },
-            { v: "99.9%", l: "Целевой аптайм платформы" },
-            { v: "Web", l: "Доступ из браузера" },
-          ] : [
+          {([
             { v: "< 1ms", l: "VPS Latency" },
             { v: "AES-256", l: "Data Encryption" },
             { v: "99.9%", l: "Platform Uptime Target" },

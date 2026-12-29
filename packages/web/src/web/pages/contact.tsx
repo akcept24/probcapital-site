@@ -8,21 +8,20 @@ import { useState } from "react";
 export default function ContactPage() {
   const { lang } = useLang();
   usePageHead({
-    title: lang === "ru" ? "Связаться с нами — ProbCapital" : "Contact Us — ProbCapital",
-    description: lang === "ru" ? "Свяжитесь с ProbCapital: живой чат, email support@probcapital.com, Telegram @probcapital_support_bot." : "Contact ProbCapital: email support@probcapital.com, Telegram @probcapital_support_bot.",
+    title: "Contact Us — ProbCapital",
+    description: "Contact ProbCapital: email support@probcapital.com, Telegram @probcapital_support_bot.",
     path: "/contact",
     lang,
   });
-  const ru = lang === "ru";
-  const [sending, setSending] = useState(false);
+    const [sending, setSending] = useState(false);
   const [sent, setSent] = useState(false);
 
   const openChat = () => window.dispatchEvent(new CustomEvent(OPEN_CHAT_EVENT));
 
   const channels = [
-    { icon: "💬", title: ru ? "Живой чат" : "Live Chat", desc: ru ? "Отвечаем в течение нескольких минут" : "For anything urgent, email or Telegram is faster — replies within 1–2 business days", action: ru ? "Открыть чат" : "Open Chat", onClick: openChat },
-    { icon: "📧", title: "Email", desc: "support@probcapital.com", action: ru ? "Написать" : "Send Email", href: "mailto:support@probcapital.com" },
-    { icon: "📱", title: "Telegram", desc: "@probcapital_support_bot", action: ru ? "Написать в Telegram" : "Message on Telegram", href: "https://t.me/probcapital_support_bot" },
+    { icon: "💬", title: "Live Chat", desc: "For anything urgent, email or Telegram is faster — replies within 1–2 business days", action: "Open Chat", onClick: openChat },
+    { icon: "📧", title: "Email", desc: "support@probcapital.com", action: "Send Email", href: "mailto:support@probcapital.com" },
+    { icon: "📱", title: "Telegram", desc: "@probcapital_support_bot", action: "Message on Telegram", href: "https://t.me/probcapital_support_bot" },
   ];
 
   return (
@@ -31,13 +30,13 @@ export default function ContactPage() {
       <div style={{ maxWidth: "860px", margin: "0 auto", padding: "120px 24px 80px" }}>
         <div style={{ marginBottom: "48px" }}>
           <div style={{ display: "inline-block", padding: "6px 16px", borderRadius: "100px", background: "rgba(0,212,170,0.1)", border: "1px solid rgba(0,212,170,0.25)", color: "#00D4AA", fontSize: "12px", fontWeight: 600, textTransform: "uppercase", letterSpacing: "0.08em", marginBottom: "16px" }}>
-            {ru ? "Поддержка" : "Support"}
+            {"Support"}
           </div>
           <h1 className="font-display" style={{ fontSize: "clamp(40px, 5.5vw, 72px)", fontWeight: 800, letterSpacing: "-0.03em", lineHeight: 1.05, marginBottom: "16px" }}>
-            {ru ? "Связаться с нами" : "Contact Us"}
+            {"Contact Us"}
           </h1>
           <p style={{ color: "#8A8FA8", fontSize: "17px" }}>
-            {ru ? "Живой чат: 24/7 · Email: ответ в течение 2 рабочих дней" : "Email & Telegram support · Email: reply within 2 business days"}
+            {"Email & Telegram support · Email: reply within 2 business days"}
           </p>
         </div>
 
@@ -62,7 +61,7 @@ export default function ContactPage() {
 
         <div style={{ background: "#1A1D27", border: "1px solid rgba(255,255,255,0.07)", borderRadius: "20px", padding: "32px" }}>
           <h2 style={{ fontSize: "20px", fontWeight: 700, marginBottom: "24px" }}>
-            {ru ? "Отправить сообщение" : "Send a Message"}
+            {"Send a Message"}
           </h2>
           <form onSubmit={async (e) => {
             e.preventDefault();
@@ -94,8 +93,8 @@ export default function ContactPage() {
           }} style={{ display: "flex", flexDirection: "column", gap: "16px" }}>
             <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: "16px" }}>
               <div>
-                <label style={{ display: "block", fontSize: "13px", color: "#8A8FA8", marginBottom: "8px" }}>{ru ? "Имя" : "Name"}</label>
-                <input name="name" required style={{ width: "100%", padding: "12px 16px", borderRadius: "12px", background: "rgba(255,255,255,0.05)", border: "1px solid rgba(255,255,255,0.1)", color: "#F0F2FF", fontSize: "15px", outline: "none", boxSizing: "border-box" }} placeholder={ru ? "Ваше имя" : "Your name"} />
+                <label style={{ display: "block", fontSize: "13px", color: "#8A8FA8", marginBottom: "8px" }}>{"Name"}</label>
+                <input name="name" required style={{ width: "100%", padding: "12px 16px", borderRadius: "12px", background: "rgba(255,255,255,0.05)", border: "1px solid rgba(255,255,255,0.1)", color: "#F0F2FF", fontSize: "15px", outline: "none", boxSizing: "border-box" }} placeholder={"Your name"} />
               </div>
               <div>
                 <label style={{ display: "block", fontSize: "13px", color: "#8A8FA8", marginBottom: "8px" }}>Email</label>
@@ -103,20 +102,20 @@ export default function ContactPage() {
               </div>
             </div>
             <div>
-              <label style={{ display: "block", fontSize: "13px", color: "#8A8FA8", marginBottom: "8px" }}>{ru ? "Тема" : "Subject"}</label>
-              <input name="subject" required style={{ width: "100%", padding: "12px 16px", borderRadius: "12px", background: "rgba(255,255,255,0.05)", border: "1px solid rgba(255,255,255,0.1)", color: "#F0F2FF", fontSize: "15px", outline: "none", boxSizing: "border-box" }} placeholder={ru ? "Тема сообщения" : "Subject"} />
+              <label style={{ display: "block", fontSize: "13px", color: "#8A8FA8", marginBottom: "8px" }}>{"Subject"}</label>
+              <input name="subject" required style={{ width: "100%", padding: "12px 16px", borderRadius: "12px", background: "rgba(255,255,255,0.05)", border: "1px solid rgba(255,255,255,0.1)", color: "#F0F2FF", fontSize: "15px", outline: "none", boxSizing: "border-box" }} placeholder={"Subject"} />
             </div>
             <div>
-              <label style={{ display: "block", fontSize: "13px", color: "#8A8FA8", marginBottom: "8px" }}>{ru ? "Сообщение" : "Message"}</label>
-              <textarea name="message" required rows={5} style={{ width: "100%", padding: "12px 16px", borderRadius: "12px", background: "rgba(255,255,255,0.05)", border: "1px solid rgba(255,255,255,0.1)", color: "#F0F2FF", fontSize: "15px", outline: "none", resize: "vertical", boxSizing: "border-box" }} placeholder={ru ? "Ваше сообщение..." : "Your message..."} />
+              <label style={{ display: "block", fontSize: "13px", color: "#8A8FA8", marginBottom: "8px" }}>{"Message"}</label>
+              <textarea name="message" required rows={5} style={{ width: "100%", padding: "12px 16px", borderRadius: "12px", background: "rgba(255,255,255,0.05)", border: "1px solid rgba(255,255,255,0.1)", color: "#F0F2FF", fontSize: "15px", outline: "none", resize: "vertical", boxSizing: "border-box" }} placeholder={"Your message..."} />
             </div>
             {sent && (
               <div style={{ padding: "12px 16px", borderRadius: "12px", background: "rgba(0,212,170,0.08)", border: "1px solid rgba(0,212,170,0.3)", color: "#00D4AA", fontWeight: 600, fontSize: "14px" }}>
-                {ru ? "Сообщение отправлено — ответим в течение одного рабочего дня" : "Message sent — we reply within one business day"}
+                {"Message sent — we reply within one business day"}
               </div>
             )}
             <button type="submit" disabled={sending} style={{ padding: "14px 32px", borderRadius: "50px", background: "linear-gradient(135deg, #00D4AA, #00FFCC)", color: "#0a0e17", fontWeight: 700, fontSize: "15px", border: "none", cursor: sending ? "default" : "pointer", opacity: sending ? 0.65 : 1, alignSelf: "flex-start" }}>
-              {sending ? (ru ? "Отправка…" : "Sending…") : (ru ? "Отправить" : "Send Message")}
+              {sending ? ("Sending…") : ("Send Message")}
             </button>
           </form>
         </div>
@@ -126,14 +125,14 @@ export default function ContactPage() {
           border: "1px solid rgba(255,255,255,0.07)", borderRadius: "20px", padding: "28px 32px",
         }}>
           <h2 style={{ fontSize: "18px", fontWeight: 700, marginBottom: "20px" }}>
-            {ru ? "Специализированные контакты" : "Specialised Contacts"}
+            {"Specialised Contacts"}
           </h2>
           <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(220px, 1fr))", gap: "16px", marginBottom: "28px" }}>
             {[
-              { label: ru ? "Общая поддержка" : "General Support", email: "support@probcapital.com" },
-              { label: ru ? "Биллинг и платежи" : "Billing & Payments", email: "billing@probcapital.com" },
-              { label: ru ? "Юридические вопросы" : "Legal Inquiries", email: "legal@probcapital.com" },
-              { label: ru ? "Конфиденциальность / CCPA" : "Privacy / CCPA", email: "privacy@probcapital.com" },
+              { label: "General Support", email: "support@probcapital.com" },
+              { label: "Billing & Payments", email: "billing@probcapital.com" },
+              { label: "Legal Inquiries", email: "legal@probcapital.com" },
+              { label: "Privacy / CCPA", email: "privacy@probcapital.com" },
             ].map((c) => (
               <div key={c.email} style={{ background: "rgba(0,212,170,0.04)", border: "1px solid rgba(0,212,170,0.12)", borderRadius: "12px", padding: "16px 20px" }}>
                 <div style={{ fontSize: "11px", color: "#5A6278", fontWeight: 700, letterSpacing: "0.08em", textTransform: "uppercase", marginBottom: "6px" }}>{c.label}</div>
@@ -143,15 +142,13 @@ export default function ContactPage() {
           </div>
           <div style={{ borderTop: "1px solid rgba(255,255,255,0.06)", paddingTop: "20px" }}>
             <div style={{ fontSize: "11px", color: "#5A6278", fontWeight: 700, letterSpacing: "0.1em", textTransform: "uppercase", marginBottom: "8px" }}>
-              {ru ? "Юридический адрес" : "Registered Office"}
+              {"Registered Office"}
             </div>
             <div style={{ color: "#B0B8D1", fontSize: "14px", lineHeight: 1.7 }}>
               Probcapital LLC · 8 The Green, Suite B · Dover, DE 19901 · USA
             </div>
             <div style={{ color: "#5A6278", fontSize: "12px", marginTop: "6px" }}>
-              {ru
-                ? "Живой чат: 24/7 · Email: ответ в течение 2 рабочих дней"
-                : "Email & Telegram support · Email: reply within 2 business days"}
+              {"Email & Telegram support · Email: reply within 2 business days"}
             </div>
           </div>
         </div>

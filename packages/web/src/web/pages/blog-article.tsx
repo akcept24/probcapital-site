@@ -66,7 +66,7 @@ interface BlogPost {
 const blogPostsEn: Record<string, BlogPost> = {
   'best-prop-trading-firms-2026': {
     slug: 'best-prop-trading-firms-2026',
-    title: 'Why ProbCapital is the Best Choice for Funded Traders in 2026',
+    title: 'Why ProbCapital is the Best Choice for Simulated Funded Traders in 2026',
     description: 'Discover why ProbCapital offers profit splits up to 90%, 2-step challenges, and trader-friendly rules',
     category: 'Trading Education',
     author: 'ProbCapital Team',

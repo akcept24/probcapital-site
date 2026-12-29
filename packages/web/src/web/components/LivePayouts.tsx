@@ -1,24 +1,24 @@
 import { useLang } from "../i18n/LangContext";
 
 const principles = [
-  { icon: "⚡", en: { t: "Payout Requests Anytime", d: "Every plan — request a payout whenever you want it, once funded (min $50, KYC verified)" }, ru: { t: "Запрос выплаты в любое время", d: "Любой план — запрашивайте выплату, когда удобно, после получения Funded-счёта (мин. $50, верификация KYC)" } },
+  { icon: "⚡", en: { t: "Reward Requests Anytime", d: "Every plan — request a performance reward whenever you want it, once on a Simulated Funded account (min $50, KYC verified)" }, ru: { t: "Запрос выплаты в любое время", d: "Любой план — запрашивайте выплату, когда удобно, после получения Funded-счёта (мин. $50, верификация KYC)" } },
   { icon: "💰", en: { t: "Up to 90% Split", d: "Performance split up to 90% on Aggressive, 80% on Standard" }, ru: { t: "Сплит до 90%", d: "До 90% прибыли на Aggressive, 80% — на Standard" } },
-  { icon: "↩️", en: { t: "Fee Rebate", d: "Evaluation fee returned with your first approved payout" }, ru: { t: "Возврат комиссии", d: "Комиссия за оценку возвращается с первой одобренной выплатой" } },
-  { icon: "🏦", en: { t: "Paid by Probcapital LLC", d: "Payouts are made by the company from its own operating funds" }, ru: { t: "Платит Probcapital LLC", d: "Выплаты производит компания из собственных операционных средств" } },
-  { icon: "🪪", en: { t: "KYC-Verified", d: "Identity verification before the first payout — stated in the Terms" }, ru: { t: "Верификация KYC", d: "Подтверждение личности перед первой выплатой — прописано в условиях" } },
+  { icon: "↩️", en: { t: "Fee Rebate", d: "Evaluation fee returned with your first approved reward" }, ru: { t: "Возврат комиссии", d: "Комиссия за оценку возвращается с первой одобренной выплатой" } },
+  { icon: "🏦", en: { t: "Paid by Probcapital LLC", d: "Rewards are paid by the company from its own operating funds" }, ru: { t: "Платит Probcapital LLC", d: "Выплаты производит компания из собственных операционных средств" } },
+  { icon: "🪪", en: { t: "KYC-Verified", d: "Identity verification before the first reward — stated in the Terms" }, ru: { t: "Верификация KYC", d: "Подтверждение личности перед первой выплатой — прописано в условиях" } },
   { icon: "📜", en: { t: "Rules in Writing", d: "Drawdown and daily loss limits are published before you pay" }, ru: { t: "Правила — письменно", d: "Лимиты просадки и дневного убытка опубликованы до оплаты" } },
-  { icon: "🔍", en: { t: "No Hidden Deductions", d: "The split in the plan is the split applied to your payout" }, ru: { t: "Без скрытых вычетов", d: "Сплит из вашего плана — это сплит вашей выплаты" } },
+  { icon: "🔍", en: { t: "No Hidden Deductions", d: "The split in the plan is the split applied to your reward" }, ru: { t: "Без скрытых вычетов", d: "Сплит из вашего плана — это сплит вашей выплаты" } },
 ];
 
 const labels = {
   en: {
-    badge: "Payouts",
-    h2_1: "Payout Terms.",
+    badge: "Performance Rewards",
+    h2_1: "Reward Terms.",
     h2_2: "In Writing.",
-    sub: "No trader screenshots and no invented totals. Just the payout terms of the program — published here and in the Terms before you pay a cent.",
+    sub: "No trader screenshots and no invented totals. Just the reward terms of the program — published here and in the Terms before you pay a cent.",
     stat1: "90%", label1: "Max Performance Split",
     stat2: "$400K", label2: "Max Simulated Capital",
-    stat3: "24–48h", label3: "Payout After Approval",
+    stat3: "24–48h", label3: "Reward After Approval",
     stat4: "15%", label4: "Max Affiliate Commission",
   },
   ru: {

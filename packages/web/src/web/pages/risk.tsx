@@ -5,48 +5,28 @@ import { usePageHead } from "../hooks/usePageHead";
 
 const sectionsEn = [
   {
-    title: "1. Important Notice",
-    text: `This Risk Disclosure Statement is provided by Probcapital LLC ("Company"), a technology provider registered in Delaware, USA (File #10541343), to ensure that all Users understand the nature and extent of risks associated with simulated financial trading within our Skill Evaluation Software. Please read this document carefully before participating in any Evaluation Process or Educational Trading Simulation.`,
+    title: "1. The Service Is a Simulation",
+    text: `ProbCapital provides access to a simulated trading platform and trading-skill evaluation services. All accounts, balances, and trades on the platform are simulated. No real money is traded, no orders are executed in any live market, and no account on the platform represents real capital, a deposit, or an investment. Simulated account sizes are nominal measurement balances only. Because no live trading takes place through the Service, you cannot lose real trading capital by using the platform. The financial commitment you make is limited to the fees you pay for the Service, which are generally non-refundable once the Service is activated (see the Refund Policy). Trading real markets with your own money outside the Service involves a substantial risk of loss and is a separate activity that ProbCapital does not provide, facilitate, or advise on.`,
   },
   {
-    title: "2. Nature of Trading Activities",
-    text: `All trading accounts provided by ProbCapital are simulated environments using real-time market data. No actual financial instruments are purchased or sold on live markets on behalf of Traders. Past performance of simulated trading is not indicative of results that would have been achieved in live market conditions due to differences in execution, slippage, liquidity, and psychological factors.`,
+    title: "2. CFTC Rule 4.41 — Hypothetical / Simulated Performance",
+    text: `CFTC RULE 4.41 — HYPOTHETICAL OR SIMULATED PERFORMANCE RESULTS HAVE CERTAIN LIMITATIONS. UNLIKE AN ACTUAL PERFORMANCE RECORD, SIMULATED RESULTS DO NOT REPRESENT ACTUAL TRADING. ALSO, SINCE THE TRADES HAVE NOT BEEN EXECUTED, THE RESULTS MAY HAVE UNDER-OR-OVER COMPENSATED FOR THE IMPACT, IF ANY, OF CERTAIN MARKET FACTORS, SUCH AS LACK OF LIQUIDITY. SIMULATED TRADING PROGRAMS IN GENERAL ARE ALSO SUBJECT TO THE FACT THAT THEY ARE DESIGNED WITH THE BENEFIT OF HINDSIGHT. NO REPRESENTATION IS BEING MADE THAT ANY ACCOUNT WILL OR IS LIKELY TO ACHIEVE PROFIT OR LOSSES SIMILAR TO THOSE SHOWN. This disclosure applies to all performance figures shown anywhere in the Service, including evaluation statistics, leaderboards, examples, testimonials, and any payout examples: all of them derive from simulated activity and hypothetical results.`,
   },
   {
-    title: "3. Market Risk",
-    text: `Financial markets are subject to continuous price fluctuations driven by economic data releases, central bank decisions, geopolitical events, corporate announcements, and changes in market sentiment. These movements can be rapid, substantial, and unpredictable. A position that appears profitable at one moment may become a significant loss within seconds. Traders must understand that no trading strategy carries a guaranteed outcome.`,
+    title: "3. No Guarantee of Any Outcome",
+    text: `Passing an evaluation is difficult. Most users do not complete the evaluation, do not qualify for a Simulated Funded account, and never receive a performance reward. Past simulated performance — yours or anyone else's — does not predict future simulated or real-market results. Performance rewards are discretionary payments under the Terms & Conditions. Nothing on this website, in the client area, or in any Company communication guarantees that you will pass an evaluation, qualify for a reward, or receive any particular amount.`,
   },
   {
-    title: "4. Leverage Risk",
-    text: `The use of leverage amplifies both the potential for profit and the potential for loss. A relatively small adverse market movement can result in losses that exceed the initial investment. The higher the leverage applied (both plans: 1:20 by default, 1:100 with the High Leverage add-on), the greater the risk exposure per unit of capital. Traders should only employ leverage levels they fully understand and have experience managing.`,
+    title: "4. General Trading Risk (Educational)",
+    text: `Trading foreign exchange, futures, and other leveraged instruments in real markets carries a high level of risk, including the possible loss of all invested capital, and may not be suitable for all investors. Prices can move rapidly, leverage magnifies both gains and losses, and past performance of any strategy or trader is not a reliable indicator of future results. The educational and simulation materials provided through the Service are learning aids only; they are not investment advice and must not be relied upon as a basis for real-money trading decisions. Seek advice from an independent, licensed financial adviser if you have any doubts about real-market trading.`,
   },
   {
-    title: "5. Volatility and Liquidity Risk",
-    text: `Certain instruments within the simulation environment, particularly exotic currency pairs and small-cap indices, may experience periods of extreme volatility or reduced liquidity in the underlying real-time data feeds. During such periods, spreads may widen significantly, simulated order execution may be delayed, and stop-loss orders may be executed at materially worse prices than intended (slippage).`,
+    title: "5. Technology and Data Risk",
+    text: `Simulated environments depend on software, price feeds, and third-party platforms that may experience errors, delays, or outages. Feed prices in the simulation may differ from prices on live venues. The Company reviews verified platform errors under the Terms & Conditions, but does not warrant uninterrupted or error-free operation.`,
   },
   {
-    title: "6. Technology and Connectivity Risk",
-    text: `Trading via electronic platforms is subject to risks including but not limited to: internet connectivity failures, hardware malfunctions, software errors, data feed interruptions, and server outages. In the event of a technical failure during an open position, the Trader bears the risk of any resulting profit or loss. ProbCapital shall not be liable for any losses attributable to technology failures outside of its direct control.`,
-  },
-  {
-    title: "7. Psychological Risk",
-    text: `Trading involves significant psychological demands. Emotional decision-making, overconfidence following a winning streak, and impulsive actions following losses are among the most common causes of poor trading outcomes. Traders are advised to develop and rigorously adhere to a pre-defined trading plan and risk management framework.`,
-  },
-  {
-    title: "8. Regulatory and Legal Risk",
-    text: `The regulatory environment governing financial trading differs across jurisdictions and is subject to change. Changes in tax laws, financial regulations, or the legal status of certain instruments could materially affect a Trader's activities or the Company's ability to operate in certain regions. None of the Services are subject to laws regulating the financial sector in the United States; the Company is not regulated by the Commodity Futures Trading Commission, the National Futures Association, or a similar authority, and you will not receive regulatory protection associated with the financial sector with respect to the Services.`,
-  },
-  {
-    title: "9. No Investment Advice",
-    text: `Nothing on probcapital.com or in any communication from ProbCapital constitutes investment advice, financial advice, trading advice, or any other form of advice. The Company does not recommend any particular trading strategy. Any trading decisions made by the User are made solely at the User's own risk and discretion.`,
-  },
-  {
-    title: "10. Acknowledgement",
-    text: `By registering with Probcapital LLC and participating in any Evaluation Process or Educational Trading Simulation, you acknowledge that you have read, understood, and accept the risks described in this disclosure. You confirm that you are participating voluntarily in a software simulation service and that your participation is appropriate given your knowledge and experience.`,
-  },
-  {
-    title: "11. Restricted Jurisdictions",
-    text: `The Service is not available to individuals located in jurisdictions subject to comprehensive US, EU, or UN sanctions, or designated as high-risk by FATF. It is your sole responsibility to verify that accessing and using this Service is lawful in your country of residence. The Company makes no representation that the Service is appropriate or available in all locations. Access from restricted jurisdictions is prohibited and may result in immediate account termination. The Service is also not available to residents of the US states of Arkansas, Delaware, Louisiana, Montana, and South Carolina.`,
+    title: "6. Acknowledgement",
+    text: `By using the Service you acknowledge that you have read and understood this Risk Disclosure, that you understand the simulated nature of the platform, and that you accept the limitations of hypothetical and simulated performance described above. Probcapital LLC · 8 The Green, Suite B, Dover, DE 19901, USA · support@probcapital.com`,
   },
 ];
 
@@ -119,7 +99,7 @@ export default function RiskPage() {
           <h1 className="font-display" style={{ fontSize: "clamp(40px, 5.5vw, 72px)", fontWeight: 800, letterSpacing: "-0.03em", lineHeight: 1.05, marginBottom: "12px" }}>
             {ru ? "Раскрытие рисков" : "Risk Disclosure"}
           </h1>
-          <p style={{ color: "#555A72", fontSize: "14px" }}>{ru ? "Последнее обновление: сентябрь 2026" : "Last updated: September 2026"}</p>
+          <p style={{ color: "#555A72", fontSize: "14px" }}>{ru ? "Последнее обновление: сентябрь 2026" : "Last updated: December 28, 2026"}</p>
         </div>
 
         <div style={{ background: "rgba(239,68,68,0.07)", border: "1px solid rgba(239,68,68,0.2)", borderRadius: "14px", padding: "20px 24px", marginBottom: "36px", display: "flex", gap: "14px" }}>
@@ -127,7 +107,7 @@ export default function RiskPage() {
           <p style={{ color: "#FCA5A5", fontSize: "14px", lineHeight: 1.7, margin: 0 }}>
             {ru
               ? "Торговля финансовыми инструментами сопряжена с высоким уровнем риска. Убедитесь, что вы полностью понимаете все риски, прежде чем приступить к торговле."
-              : "Trading financial instruments involves a high level of risk. Please ensure you fully understand all risks before engaging in any trading activity."}
+              : "All accounts, balances, and trades on this platform are simulated. No real money is traded, and no orders are executed in any live market."}
           </p>
         </div>
 

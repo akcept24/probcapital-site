@@ -29,7 +29,7 @@ export default function Footer() {
         { label: ru ? "Фьючерсы" : "Futures", href: "/futures" },
         { label: ru ? "Скейлинг" : "Scaling", href: "/scaling" },
         { label: ru ? "Возможности" : "Features", href: "/#features" },
-        { label: ru ? "Выплаты" : "Payouts", href: "/payouts" },
+        { label: ru ? "Выплаты" : "Rewards", href: "/payouts" },
         { label: "FAQ", href: "/#faq" },
         { label: ru ? "Бесплатный триал" : "Free Trial", href: FREE_TRIAL_URL },
       ],
@@ -143,7 +143,7 @@ export default function Footer() {
           </strong>
           {ru
             ? "Вся торговля на ProbCapital проходит в симулированной среде. Гипотетические и симулированные результаты доходности имеют присущие им ограничения. В отличие от записей реальной торговли, симулированные результаты не отражают реальную торговлю. Поскольку сделки фактически не исполнялись, результаты могут недооценивать или переоценивать влияние, если таковое имеется, отдельных рыночных факторов, таких как недостаток ликвидности. Программы симулированной торговли в целом разрабатываются с учётом знания последующей динамики рынка. Не даётся никаких заверений, что какой-либо счёт достигнет или может достичь прибылей или убытков, аналогичных показанным. Торговля симулирована; выплаты при одобрении по правилам выплат являются контрактными платежами Probcapital LLC на основе симулированных результатов, а не прибылью от торговли на живом рынке."
-            : "All trading on ProbCapital takes place in a simulated environment. Hypothetical and simulated performance results have certain inherent limitations. Unlike the results shown in an actual performance record, simulated results do not represent actual trading. Because the trades have not actually been executed, the results may have under- or over-compensated for the impact, if any, of certain market factors, such as lack of liquidity. Simulated trading programs in general are also subject to the fact that they are designed with the benefit of hindsight. No representation is being made that any account will or is likely to achieve profits or losses similar to those shown. The trading is simulated; payouts, when approved under the payout rules, are contractual payments by Probcapital LLC based on simulated results — they are not profits from live-market trading."}
+            : "All trading on ProbCapital takes place in a simulated environment. Hypothetical and simulated performance results have certain inherent limitations. Unlike the results shown in an actual performance record, simulated results do not represent actual trading. Because the trades have not actually been executed, the results may have under- or over-compensated for the impact, if any, of certain market factors, such as lack of liquidity. Simulated trading programs in general are also subject to the fact that they are designed with the benefit of hindsight. No representation is being made that any account will or is likely to achieve profits or losses similar to those shown. The trading is simulated; performance rewards, when approved under the reward rules, are discretionary payments by Probcapital LLC based on simulated results — they are not profits from live-market trading."}
         </div>
 
         {/* Testimonial disclaimer */}

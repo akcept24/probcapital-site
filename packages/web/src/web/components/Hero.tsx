@@ -22,7 +22,7 @@ export default function Hero() {
           <p className="pc-home-hero__lead">
             {ru
               ? <>Пройдите оценку на симулированном счёте до <strong>$400 000</strong> и получайте до <strong>90%</strong> одобренных выплат.</>
-              : <>Take the evaluation with up to <strong>$400,000</strong> in simulated capital and keep up to <strong>90%</strong> of approved performance payouts.</>}
+              : <>Take the evaluation with up to <strong>$400,000</strong> in simulated capital and keep up to <strong>90%</strong> of approved performance rewards.</>}
           </p>
         </div>
 
@@ -73,7 +73,7 @@ export default function Hero() {
             <ShieldCheck size={19} aria-hidden="true" />
             <span>{ru
               ? "Все счета являются симулированными торговыми средами. Реальный капитал не используется. Выплаты производятся Probcapital LLC из собственных операционных средств на основании метрик оценки. Прошлые результаты не гарантируют будущих."
-              : "All accounts are simulated trading environments. No real capital is deployed. Payouts are made by Probcapital LLC from its own operating funds based on evaluation metrics. Past results do not guarantee future outcomes."}</span>
+              : "All accounts are simulated trading environments. No real capital is deployed. Performance rewards are paid by Probcapital LLC from its own operating funds based on evaluation metrics. Past results do not guarantee future outcomes."}</span>
           </p>
         </div>
       </div>

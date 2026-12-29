@@ -23,11 +23,11 @@ const faqs = [
     ],
   },
   {
-    category: "Payouts",
+    category: "Rewards",
     categoryRu: "Выплаты",
     items: [
-      { q: "How do I request a payout?", qRu: "Как запросить выплату?", a: "Log in to your dashboard, go to the Finance section, and request a payout with the amount and your payment details. Approved payouts are processed within 24–48 hours.", aRu: "Войдите в личный кабинет, перейдите в раздел «Финансы» и запросите выплату, указав сумму и реквизиты. Одобренные выплаты обрабатываются в течение 24–48 часов." },
-      { q: "What payout methods are available?", qRu: "Какие способы выплат доступны?", a: "Approved performance-based payouts are sent in USDT (TRC-20 or ERC-20) or via Wise, to a wallet or account registered in your name. All payouts require completed KYC verification.", aRu: "Одобренные выплаты отправляются в USDT (TRC-20 или ERC-20) или через Wise — на кошелёк или счёт, зарегистрированный на ваше имя. Все выплаты требуют пройденной KYC-верификации." },
+      { q: "How do I request a performance reward?", qRu: "Как запросить выплату?", a: "Log in to your dashboard, go to the Finance section, and request a performance reward with the amount and your payment details. Approved reward requests are processed within 24–48 hours.", aRu: "Войдите в личный кабинет, перейдите в раздел «Финансы» и запросите выплату, указав сумму и реквизиты. Одобренные выплаты обрабатываются в течение 24–48 часов." },
+      { q: "What reward payment methods are available?", qRu: "Какие способы выплат доступны?", a: "Approved performance-based rewards are sent in USDT (TRC-20 or ERC-20) or via Wise, to a wallet or account registered in your name. All rewards require completed KYC verification.", aRu: "Одобренные выплаты отправляются в USDT (TRC-20 или ERC-20) или через Wise — на кошелёк или счёт, зарегистрированный на ваше имя. Все выплаты требуют пройденной KYC-верификации." },
       { q: "How is performance-based compensation calculated?", qRu: "Как рассчитывается вознаграждение за результаты?", a: "Performance-based compensation is paid by Probcapital LLC from its own operating funds based on your Evaluation Process metrics. The applicable rate depends on your selected evaluation plan.", aRu: "Вознаграждение за результаты выплачивается Probcapital LLC из собственных операционных средств на основании метрик вашего процесса оценки. Применимая ставка зависит от выбранного плана оценки." },
     ],
   },
@@ -37,7 +37,7 @@ export default function HelpPage() {
   const { lang } = useLang();
   usePageHead({
     title: lang === "ru" ? "Центр помощи — ProbCapital" : "Help Center — ProbCapital",
-    description: lang === "ru" ? "Ответы на частые вопросы о челленджах, выплатах и правилах ProbCapital." : "Answers to common questions about ProbCapital challenges, payouts and rules.",
+    description: lang === "ru" ? "Ответы на частые вопросы о челленджах, выплатах и правилах ProbCapital." : "Answers to common questions about ProbCapital challenges, rewards and rules.",
     path: "/help",
     lang,
   });

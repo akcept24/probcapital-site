@@ -9,7 +9,7 @@ export default function ContactPage() {
   const { lang } = useLang();
   usePageHead({
     title: lang === "ru" ? "Связаться с нами — ProbCapital" : "Contact Us — ProbCapital",
-    description: lang === "ru" ? "Свяжитесь с ProbCapital: живой чат, email support@probcapital.com, Telegram @probcapital_support_bot." : "Contact ProbCapital: live chat, email support@probcapital.com, Telegram @probcapital_support_bot.",
+    description: lang === "ru" ? "Свяжитесь с ProbCapital: живой чат, email support@probcapital.com, Telegram @probcapital_support_bot." : "Contact ProbCapital: email support@probcapital.com, Telegram @probcapital_support_bot.",
     path: "/contact",
     lang,
   });
@@ -20,7 +20,7 @@ export default function ContactPage() {
   const openChat = () => window.dispatchEvent(new CustomEvent(OPEN_CHAT_EVENT));
 
   const channels = [
-    { icon: "💬", title: ru ? "Живой чат" : "Live Chat", desc: ru ? "Отвечаем в течение нескольких минут" : "We respond within minutes", action: ru ? "Открыть чат" : "Open Chat", onClick: openChat },
+    { icon: "💬", title: ru ? "Живой чат" : "Live Chat", desc: ru ? "Отвечаем в течение нескольких минут" : "For anything urgent, email or Telegram is faster — replies within 1–2 business days", action: ru ? "Открыть чат" : "Open Chat", onClick: openChat },
     { icon: "📧", title: "Email", desc: "support@probcapital.com", action: ru ? "Написать" : "Send Email", href: "mailto:support@probcapital.com" },
     { icon: "📱", title: "Telegram", desc: "@probcapital_support_bot", action: ru ? "Написать в Telegram" : "Message on Telegram", href: "https://t.me/probcapital_support_bot" },
   ];
@@ -37,7 +37,7 @@ export default function ContactPage() {
             {ru ? "Связаться с нами" : "Contact Us"}
           </h1>
           <p style={{ color: "#8A8FA8", fontSize: "17px" }}>
-            {ru ? "Живой чат: 24/7 · Email: ответ в течение 2 рабочих дней" : "Live chat: 24/7 · Email: reply within 2 business days"}
+            {ru ? "Живой чат: 24/7 · Email: ответ в течение 2 рабочих дней" : "Email & Telegram support · Email: reply within 2 business days"}
           </p>
         </div>
 
@@ -151,7 +151,7 @@ export default function ContactPage() {
             <div style={{ color: "#5A6278", fontSize: "12px", marginTop: "6px" }}>
               {ru
                 ? "Живой чат: 24/7 · Email: ответ в течение 2 рабочих дней"
-                : "Live chat: 24/7 · Email: reply within 2 business days"}
+                : "Email & Telegram support · Email: reply within 2 business days"}
             </div>
           </div>
         </div>

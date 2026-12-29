@@ -103,12 +103,12 @@ export default function PricingPage() {
           <p style={{ color: "#606880", fontSize: "15px", lineHeight: 1.8, maxWidth: "560px", margin: "0 auto" }}>
             {ru
               ? "Разовый оценочный взнос на FX-челленджах или помесячный план для фьючерсов — каждый взнос засчитывается в счёт первой выплаты."
-              : "One-time evaluation fees on FX challenges, monthly plans for Futures — every fee is credited back on your first payout."}
+              : "One-time evaluation fees on FX challenges, monthly plans for Futures — every fee is credited back with your first approved performance reward."}
           </p>
           <div style={{ marginTop: "16px" }}>
             <Chip label={ru ? "Симулированный счёт" : "Simulated Account"} />
             {" "}
-            <Chip label={ru ? "Взнос возвращается" : "Fee Rebate on Payout"} accent />
+            <Chip label={ru ? "Взнос возвращается" : "Fee Rebate on First Reward"} accent />
           </div>
         </div>
 
@@ -125,6 +125,20 @@ export default function PricingPage() {
               : "All ProbCapital accounts are simulated trading accounts operating under live market data conditions. No real capital is deployed or put at risk by clients or the Company. The evaluation fee is a program participation fee and does not constitute an investment in financial instruments."}
           </p>
         </div>
+
+        {/* ── US availability note (EN) ── */}
+        {!ru && (
+          <div style={{
+            background: "rgba(0,140,255,0.05)", border: "1px solid rgba(0,140,255,0.22)",
+            borderRadius: "14px", padding: "18px 24px", marginBottom: "36px",
+            display: "flex", gap: "14px", alignItems: "flex-start",
+          }}>
+            <span style={{ fontSize: "18px", flexShrink: 0, marginTop: "2px" }}>🇺🇸</span>
+            <p style={{ color: "#B8C4DE", fontSize: "14px", lineHeight: 1.85, margin: 0, fontWeight: 600 }}>
+              United States: Futures simulation subscription only, via Web Terminal. Not available in AR, DE, LA, MT, SC.
+            </p>
+          </div>
+        )}
 
         {/* ── Plan labels ── */}
         <div style={{
@@ -209,7 +223,7 @@ export default function PricingPage() {
           <p style={{ color: "#C0C8E0", fontSize: "14px", lineHeight: 1.85, margin: 0 }}>
             {ru
               ? "Полная сумма оценочного взноса засчитывается в счёт выплаты при первом успешном получении прибыли. Это означает, что при первой выплате вы получите сумму своей торговой прибыли плюс сумму, эквивалентную уплаченному взносу. Условием является соблюдение всех правил программы и прохождение верификации KYC."
-              : "The full evaluation fee is credited back as part of your first successful payout. This means your first payout includes your earned profit split plus an amount equal to the fee you paid. Conditions: all program rules must be met and KYC verification must be completed."}
+              : "The full evaluation fee is credited back as part of your first approved performance reward. This means your first reward includes your earned profit split plus an amount equal to the fee you paid. Conditions: all program rules must be met and KYC verification must be completed."}
           </p>
         </div>
 
@@ -300,6 +314,10 @@ export default function PricingPage() {
               {" "}
               <Chip label={tr.fut_chip_cancel} />
             </div>
+          </div>
+
+          <div style={{ marginBottom: "20px" }}>
+            <InfoNote>{tr.fut_note}</InfoNote>
           </div>
 
           <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(300px, 1fr))", gap: "20px" }}>
@@ -402,9 +420,6 @@ export default function PricingPage() {
           </div>
 
           <div style={{ marginTop: "20px" }}>
-            <InfoNote>{tr.fut_note}</InfoNote>
-          </div>
-          <div style={{ marginTop: "12px" }}>
             <InfoNote>{tr.fut_consistency}</InfoNote>
           </div>
           <div style={{ marginTop: "12px" }}>
@@ -439,9 +454,9 @@ export default function PricingPage() {
               ["📋", "Все инструменты", "Forex, индексы, металлы, крипто"],
             ] : [
               ["📊", "Simulated Account", "Live market data in real-time"],
-              ["💸", "Up to 90% Payout", "Upon hitting profit targets"],
+              ["💸", "Up to 90% Performance Reward", "Share of simulated results, paid on approval"],
               ["🔄", "1 Free Re-take", "On Aggressive plans, on first failed attempt"],
-              ["📞", "24/7 Support", "Live chat: replies within minutes"],
+              ["📞", "Email & Telegram Support", "support@probcapital.com · replies within 1–2 business days"],
               ["🛡️", "No Hidden Fees", "One-time fee on FX challenges"],
               ["📋", "All Instruments", "Forex, indices, metals, crypto"],
             ]).map(([icon, title, desc]) => (
@@ -481,7 +496,7 @@ export default function PricingPage() {
             </strong>
             {ru
               ? "Платежи обрабатываются через наших платёжных провайдеров; оплата криптовалютой доступна уже сейчас. Полные условия возврата изложены в "
-              : "Payments are processed via our payment providers; crypto payments are available now. Full refund terms are set out in the "}
+              : "Card payments are accepted via our payment providers. Full refund terms are set out in the "}
             <a href="/refund" style={{ color: "#00D4AA", textDecoration: "none", fontWeight: 600 }}>
               {ru ? "Политике возврата" : "Refund Policy"}
             </a>
@@ -514,7 +529,7 @@ export default function PricingPage() {
           <p style={{ color: "#606880", fontSize: "14px", marginBottom: "28px" }}>
             {ru
               ? "Выберите размер счёта и пройдите оценку. Взнос засчитывается при первой выплате."
-              : "Pick your account size and pass the evaluation. Your fee is credited on your first payout."}
+              : "Pick your account size and pass the evaluation. Your fee is credited with your first approved performance reward."}
           </p>
           <a
             href="/#challenges"

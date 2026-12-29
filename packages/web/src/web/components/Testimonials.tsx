@@ -8,11 +8,11 @@ const labels = {
     sub: "Any firm can post payout screenshots and trader stories. We would rather you tested the product itself — the trial is free.",
     cards: [
       { icon: "🎁", t: "Free $25K Trial First", d: "A full-size $25,000 evaluation account for 14 days. No card, no payment, no catch — judge the platform before spending a cent. Free 25K trial runs on FX evaluation rules; paid futures plans use different targets and rules." },
-      { icon: "📜", t: "Rules Before Money", d: "Drawdown, daily loss, targets, payout schedule — published in full on this site before checkout, not after a dispute." },
+      { icon: "📜", t: "Rules Before Money", d: "Drawdown, daily loss, targets, reward schedule — published in full on this site before checkout, not after a dispute." },
       { icon: "🖥️", t: "Our Own Terminal", d: "ProbTrader is built in-house for this program. The tool you are judged on is the tool we control." },
       { icon: "1️⃣", t: "One Fee. Once.", d: "On FX challenges: one fee, once. No subscriptions and no monthly platform fees." },
       { icon: "↩️", t: "One Free Re-Take", d: "On Aggressive plans, fail an evaluation and your first retry is on us, under the published program terms." },
-      { icon: "🔍", t: "Simulated — and We Say So", d: "Accounts are simulated trading environments, disclosed everywhere on this site. Payouts are made by Probcapital LLC from its own funds." },
+      { icon: "🔍", t: "Simulated — and We Say So", d: "Accounts are simulated trading environments, disclosed everywhere on this site. Performance rewards are paid by Probcapital LLC from its own funds." },
     ],
     note: "Individual results vary significantly. Past performance is not indicative of future results. All trading environments are simulations.",
   },

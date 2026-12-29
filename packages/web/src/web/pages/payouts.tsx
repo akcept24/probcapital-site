@@ -6,8 +6,8 @@ import { usePageHead } from "../hooks/usePageHead";
 export default function PayoutsPage() {
   const { lang, tr } = useLang();
   usePageHead({
-    title: lang === "ru" ? "Выплаты ProbCapital — как получить выплату" : "ProbCapital Payouts — How Payouts Work",
-    description: lang === "ru" ? "Как работают выплаты ProbCapital: сплиты до 90%, минимум $50, обработка в течение 24–48 часов после одобрения." : "How ProbCapital payouts work: up to 90% splits, $50 minimum, processed within 24–48 hours after approval.",
+    title: lang === "ru" ? "Выплаты ProbCapital — как получить выплату" : "ProbCapital Performance Rewards — How Rewards Work",
+    description: lang === "ru" ? "Как работают выплаты ProbCapital: сплиты до 90%, минимум $50, обработка в течение 24–48 часов после одобрения." : "How ProbCapital performance rewards work: up to 90% splits, $50 minimum, processed within 24–48 hours after approval.",
     path: "/payouts",
     lang,
   });
@@ -20,9 +20,9 @@ export default function PayoutsPage() {
     { n: "04", title: "Получите деньги", desc: "Обрабатываем в течение 24–48 часов после одобрения." },
   ] : [
     { n: "01", title: "Open Dashboard", desc: "Log in at app.probcapital.com and go to the Finance section." },
-    { n: "02", title: "Select Amount", desc: "Enter withdrawal amount. Minimum is $50. Maximum is your full accumulated profit." },
+    { n: "02", title: "Select Amount", desc: "Enter the reward amount. Minimum is $50. Maximum is your full accumulated simulated profit share." },
     { n: "03", title: "Choose Method", desc: "USDT (TRC-20 or ERC-20) or Wise, to a wallet or account registered in your name." },
-    { n: "04", title: "Get Paid", desc: "Processed within 24–48 hours after approval." },
+    { n: "04", title: "Receive Reward", desc: "Processed within 24–48 hours after approval." },
   ];
 
   const splits = [
@@ -37,10 +37,10 @@ export default function PayoutsPage() {
       <div style={{ maxWidth: "860px", margin: "0 auto", padding: "120px 24px 80px" }}>
         <div style={{ marginBottom: "48px" }}>
           <div style={{ display: "inline-block", padding: "6px 16px", borderRadius: "100px", background: "rgba(0,212,170,0.1)", border: "1px solid rgba(0,212,170,0.25)", color: "#00D4AA", fontSize: "12px", fontWeight: 600, textTransform: "uppercase", letterSpacing: "0.08em", marginBottom: "16px" }}>
-            {ru ? "Выплаты" : "Payouts"}
+            {ru ? "Выплаты" : "Performance Rewards"}
           </div>
           <h1 className="font-display" style={{ fontSize: "clamp(40px, 5.5vw, 72px)", fontWeight: 800, letterSpacing: "-0.03em", lineHeight: 1.05, marginBottom: "16px" }}>
-            {ru ? "Как получить выплату" : "How Payouts Work"}
+            {ru ? "Как получить выплату" : "How Performance Rewards Work"}
           </h1>
           <p style={{ color: "#8A8FA8", fontSize: "17px" }}>
             {ru ? "Прозрачно, быстро, без скрытых комиссий" : "Transparent, fast, no hidden fees"}
@@ -92,7 +92,7 @@ export default function PayoutsPage() {
         </div>
 
         {/* Steps */}
-        <h2 style={{ fontSize: "20px", fontWeight: 700, marginBottom: "20px" }}>{ru ? "Как вывести средства" : "How to Withdraw"}</h2>
+        <h2 style={{ fontSize: "20px", fontWeight: 700, marginBottom: "20px" }}>{ru ? "Как вывести средства" : "How to Request a Reward"}</h2>
         <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(180px,1fr))", gap: "16px", marginBottom: "32px" }}>
           {steps.map((s) => (
             <div key={s.n} style={{ background: "#1A1D27", border: "1px solid rgba(255,255,255,0.07)", borderRadius: "20px", padding: "24px" }}>
@@ -104,7 +104,7 @@ export default function PayoutsPage() {
         </div>
 
         {/* Methods */}
-        <h2 style={{ fontSize: "20px", fontWeight: 700, marginBottom: "20px" }}>{ru ? "Способы выплат" : "Payment Methods"}</h2>
+        <h2 style={{ fontSize: "20px", fontWeight: 700, marginBottom: "20px" }}>{ru ? "Способы выплат" : "Reward Payment Methods"}</h2>
         <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(200px,1fr))", gap: "12px" }}>
           {[
             { icon: "₮", name: "USDT (TRC-20)", detail: ru ? "Сеть TRON, кошелёк на ваше имя" : "TRON network, wallet in your name", time: ru ? "24–48 часов после одобрения" : "24–48 hours after approval" },
@@ -126,12 +126,12 @@ export default function PayoutsPage() {
           padding: "24px 28px",
         }}>
           <div style={{ fontSize: "10px", color: "#FFA03C", fontWeight: 800, letterSpacing: "0.12em", textTransform: "uppercase", marginBottom: "12px" }}>
-            ⚠️ &nbsp;{ru ? "Важное уведомление о выплатах" : "Important Payout Disclosure"}
+            ⚠️ &nbsp;{ru ? "Важное уведомление о выплатах" : "Important Reward Disclosure"}
           </div>
           <p style={{ color: "#C8BEA8", fontSize: "13.5px", lineHeight: 1.85, margin: 0 }}>
             {ru
               ? "Все выплаты производятся Probcapital LLC из собственных операционных средств компании. Они не являются инвестиционной прибылью, доходом от ценных бумаг или какими-либо гарантированными поступлениями. Выплата возможна только после успешного прохождения всех обязательных этапов оценки, прохождения верификации KYC, соблюдения всех правил торговли и отсутствия нарушений по аккаунту. На выплаты могут распространяться лимиты, пороговые значения, периоды проверки и условия, изложенные в Правилах торговли и договоре программы оценки. ProbCapital оставляет за собой право проводить дополнительную проверку перед обработкой любого запроса на выплату. Прошлые результаты оценки не гарантируют будущих выплат."
-              : "All payouts are made by Probcapital LLC from its own operating funds. They do not constitute investment returns, securities income, or any form of guaranteed earnings. Payouts are subject to successful completion of all required evaluation phases, KYC identity verification, compliance with all trading rules, and no outstanding account violations. Payouts may be subject to caps, minimum thresholds, review periods, and conditions set out in the Trading Rules and evaluation program agreement. ProbCapital reserves the right to conduct additional review before processing any payout request. Past evaluation performance does not guarantee future payouts."}
+              : "All performance rewards are discretionary payments made by Probcapital LLC from its own operating funds. They do not constitute investment returns, securities income, or any form of guaranteed earnings. Rewards are subject to successful completion of all required evaluation phases, KYC identity verification, compliance with all trading rules, and no outstanding account violations. Rewards may be subject to caps, minimum thresholds, review periods, and conditions set out in the Trading Rules and evaluation program agreement. ProbCapital reserves the right to conduct additional review before processing any reward request. Past evaluation performance does not guarantee future rewards."}
           </p>
         </div>
       </div>

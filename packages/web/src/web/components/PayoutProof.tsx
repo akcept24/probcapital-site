@@ -3,15 +3,15 @@ import { FREE_TRIAL_URL } from "../lib/links";
 
 const labels = {
   en: {
-    badge: "How Payouts Work",
+    badge: "How Rewards Work",
     h2_1: "From Profit",
-    h2_2: "to Payout.",
+    h2_2: "to Reward.",
     sub: "Four steps — every one of them visible in your dashboard, and every rule published before you start.",
     steps: [
       { n: "01", t: "Pass the Evaluation", d: "Reach the profit target inside the drawdown rules — 10% target, 10% max drawdown, 5% daily loss on Standard." },
       { n: "02", t: "Request in the Dashboard", d: "One request in your account: the amount and a payment method registered in your name." },
       { n: "03", t: "Compliance Check", d: "Rule compliance and KYC identity verification — the same checks described in the Terms, no surprises after the fact." },
-      { n: "04", t: "Get Paid", d: "Payout requests anytime on every plan, processed within 24–48 hours after approval. Your evaluation fee rebate lands with the first approved payout." },
+      { n: "04", t: "Receive Your Reward", d: "Reward requests anytime on every plan, processed within 24–48 hours after approval. Your evaluation fee rebate lands with your first approved reward." },
     ],
     stripBig: "Up to 90%",
     stripText: "of your performance is yours — the split depends on your plan and is fixed before you start",

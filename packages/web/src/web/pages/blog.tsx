@@ -21,14 +21,14 @@ interface BlogPost {
 const blogPostsEn: BlogPost[] = [
   {
     slug: 'best-prop-trading-firms-2026',
-    title: 'Why ProbCapital is the Best Choice for Funded Traders in 2026',
+    title: 'Why ProbCapital is the Best Choice for Simulated Funded Traders in 2026',
     description: 'Discover why ProbCapital offers profit splits up to 90%, 2-step challenges (Standard and Aggressive), and trader-friendly rules in the prop trading industry.',
     category: 'Trading Education',
     author: 'ProbCapital Team',
     date: '2026-08-12',
     readTime: '12 min read',
     image: '/blog/best-prop-firms-2026.jpg',
-    keywords: ['prop trading', 'funded trader', 'best prop firm 2026', '90% profit split'],
+    keywords: ['prop trading', 'simulated funded trader', 'best prop firm 2026', '90% profit split'],
   },
   {
     slug: 'how-to-pass-prop-firm-challenge',
@@ -39,7 +39,7 @@ const blogPostsEn: BlogPost[] = [
     date: '2026-08-12',
     readTime: '15 min read',
     image: '/blog/pass-prop-challenge.jpg',
-    keywords: ['pass prop firm challenge', 'prop trading tips', 'funded trader', 'risk management'],
+    keywords: ['pass prop firm challenge', 'prop trading tips', 'simulated funded trader', 'risk management'],
   },
   {
     slug: 'prop-trading-vs-traditional-trading',
@@ -50,7 +50,7 @@ const blogPostsEn: BlogPost[] = [
     date: '2026-08-12',
     readTime: '10 min read',
     image: '/blog/prop-vs-traditional.jpg',
-    keywords: ['prop trading', 'ProbCapital', 'funded trading account'],
+    keywords: ['prop trading', 'ProbCapital', 'simulated funded trading account'],
   },
   {
     slug: 'trading-psychology-mental-mistakes',
@@ -122,7 +122,7 @@ export default function BlogPage() {
       : 'ProbCapital Blog — Prop Trading Guides & Strategies',
     description: lang === 'ru'
       ? 'Экспертные гайды, стратегии и инсайты от финансируемых трейдеров ProbCapital.'
-      : 'Expert trading guides, strategies and insights from ProbCapital funded traders.',
+      : 'Expert trading guides, strategies and insights from ProbCapital Simulated Funded traders.',
     path: '/blog',
     lang,
   });

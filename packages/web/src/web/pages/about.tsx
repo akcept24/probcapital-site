@@ -207,7 +207,7 @@ export default function AboutPage() {
     { strong: "No Client Deposits:", text: "We do not accept, hold, or manage client funds or assets of any kind. Our platform is a SaaS product." },
     { strong: "Simulated Environment:", text: "All trading activity within the Evaluation Process takes place exclusively within a software simulation environment. No real client capital is deployed." },
     { strong: "No Securities Regulation:", text: "Our product is a technology SaaS platform. We are not subject to SEC, CFTC, FCA, or equivalent securities or financial services regulation." },
-    { strong: "Compensation:", text: "Performance-based payouts are made by Probcapital LLC from its own operating funds, based solely on Evaluation Process metrics within the software environment." },
+    { strong: "Compensation:", text: "Performance-based rewards are discretionary and are paid by Probcapital LLC from its own operating funds, based solely on Evaluation Process metrics within the software environment." },
   ];
 
   /* ── RENDER ── */

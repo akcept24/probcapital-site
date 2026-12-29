@@ -9,7 +9,7 @@ const labels = {
     badge: "Proprietary Platform",
     h2_1: "Trade on",
     h2_2: "ProbTrader",
-    sub: "Our fully in-house built platform — designed from scratch for funded traders.",
+    sub: "Our fully in-house built platform — designed from scratch for traders in simulated evaluations.",
     built: "Built in-house",
     built_sub: "No third-party platform dependencies.",
     features: [

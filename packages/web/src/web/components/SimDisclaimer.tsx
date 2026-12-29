@@ -25,7 +25,7 @@ export default function SimDisclaimer() {
             </>
           : <>
               <strong style={{ color: "#8A8FA8" }}>Important:</strong>{" "}
-              ProbCapital is a trader evaluation service. All accounts are simulated. No real capital is placed in markets. Payouts are made by the Company from its own funds based on trading performance.{" "}
+              ProbCapital is a trader evaluation service. All accounts are simulated. No real capital is placed in markets. Performance rewards are discretionary and are paid by the Company from its own funds based on simulated trading performance.{" "}
               <a href="/risk" style={{ color: "#00D4AA", textDecoration: "none" }}>Risk Disclosure</a>
               {" · "}
               <a href="/terms" style={{ color: "#00D4AA", textDecoration: "none" }}>Terms</a>

@@ -116,7 +116,7 @@ export default function RulesPage() {
             {ru ? "Правила торговли" : "Trading Rules"}
           </h1>
           <p style={{ color: "#8A8FA8", fontSize: "17px" }}>
-            {ru ? "Полные правила для прохождения оценки и торговли на финансируемом счёте" : "Complete rules for evaluation and funded account trading"}
+            {ru ? "Полные правила для прохождения оценки и торговли на финансируемом счёте" : "Complete rules for evaluation and Simulated Funded account trading"}
           </p>
         </div>
 

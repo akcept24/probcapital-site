@@ -140,7 +140,12 @@ export default function Challenges() {
                   <span className="text-[#555A72] text-[14px] mb-2">{tr.ch_onetime}</span>
                 </div>
                 <div className="text-[12px] text-[#22C55E] font-medium mt-1.5 flex items-center gap-1">
-                  <span>↩</span> {tr.ch_refunded}
+                  <span style={{ display: "inline-flex", flexShrink: 0 }}>
+                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                      <path d="M9 14 4 9l5-5" />
+                      <path d="M4 9h10.5a5.5 5.5 0 0 1 5.5 5.5v0a5.5 5.5 0 0 1-5.5 5.5H11" />
+                    </svg>
+                  </span> {tr.ch_refunded}
                 </div>
               </div>
 

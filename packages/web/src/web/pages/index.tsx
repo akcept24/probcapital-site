@@ -5,7 +5,7 @@ import SimDisclaimer from "../components/SimDisclaimer";
 import Ticker from "../components/Ticker";
 import Stats from "../components/Stats";
 import HowItWorks from "../components/HowItWorks";
-import Challenges from "../components/Challenges";
+import PlanConfigurator from "../components/PlanConfigurator";
 import FuturesPlans from "../components/FuturesPlans";
 import FreeTrial from "../components/FreeTrial";
 import Platforms from "../components/Platforms";
@@ -38,7 +38,7 @@ export default function Index() {
       <Ticker />
       <Stats />
       <HowItWorks />
-      <Challenges />
+      <PlanConfigurator home />
       <FuturesPlans />
       <FreeTrial />
       <Platforms />

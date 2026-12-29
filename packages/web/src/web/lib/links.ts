@@ -17,16 +17,22 @@ export const AFFILIATE_SIGNUP_URL = "https://app.probcapital.com/partners";
 export const TRIAL_SIGNUP_URL = "https://app.probcapital.com/plans";
 
 /**
- * Deep link into the app's plan builder with a plan pre-selected
- * (the builder reads ?plan=<catalog plan id> on mount). Buy buttons
- * on the marketing site point here so the visitor lands on the exact
- * plan they clicked, signed-in purchase flow one step away.
- */
-export const appPlanUrl = (planId: string) =>
-  `https://app.probcapital.com/plans?plan=${encodeURIComponent(planId)}`;
-
-/**
  * Free 14-day demo trial page of the app — no payment required.
  * (Shipped with the Free Trial feature; requires the app deploy to be live.)
  */
 export const FREE_TRIAL_URL = "https://app.probcapital.com/trial";
+
+/**
+ * Purchase link for a configured plan: carries the app catalog plan id,
+ * the chosen profit split and the final configured price to the app's
+ * plans page. The app re-validates plan and price against its own
+ * catalog server-side — the parameters preselect, they do not price.
+ */
+export function planPurchaseUrl(planId: string, split: number, price: number): string {
+  const params = new URLSearchParams({
+    plan: planId,
+    split: String(split),
+    price: String(price),
+  });
+  return `${TRIAL_SIGNUP_URL}?${params.toString()}`;
+}

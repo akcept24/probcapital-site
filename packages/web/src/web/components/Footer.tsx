@@ -115,6 +115,38 @@ export default function Footer() {
           ))}
         </div>
 
+        {/* Legitimacy Q&A */}
+        <div style={{
+          display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(260px, 1fr))",
+          gap: "16px", marginBottom: "16px",
+        }}>
+          {[
+            {
+              q: "Who operates ProbCapital?",
+              a: "ProbCapital is operated by Probcapital LLC, a company registered in the State of Delaware, USA — 8 The Green, Suite B, Dover, DE 19901. Questions about the service: support@probcapital.com.",
+            },
+            {
+              q: "Is ProbCapital a broker?",
+              a: "No. Probcapital LLC is a software and education company. We do not accept deposits, hold client funds, execute trades in live markets, or provide investment advice.",
+            },
+            {
+              q: "What is the simulated environment?",
+              a: "All accounts run on our own simulation software using live market data. No real capital is traded. Performance rewards are discretionary payments by Probcapital LLC from its own operating funds, based on simulated evaluation results.",
+            },
+          ].map((item) => (
+            <div key={item.q} style={{
+              padding: "18px 20px", borderRadius: "14px",
+              background: "rgba(255,255,255,0.02)", border: "1px solid rgba(255,255,255,0.06)",
+              fontSize: "12.5px", color: "#9098B8", lineHeight: 1.75,
+            }}>
+              <strong style={{ color: "#B0B4C8", display: "block", marginBottom: "6px", fontSize: "13px" }}>
+                {item.q}
+              </strong>
+              {item.a}
+            </div>
+          ))}
+        </div>
+
         {/* Mandatory legal disclaimer */}
         <div style={{
           padding: "20px 24px", borderRadius: "14px", marginBottom: "16px",

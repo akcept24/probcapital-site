@@ -1,6 +1,6 @@
 import Navbar from "../components/Navbar";
 import Footer from "../components/Footer";
-import { FREE_TRIAL_URL, TRIAL_SIGNUP_URL } from "../lib/links";
+import { FREE_TRIAL_URL, appPlanUrl } from "../lib/links";
 import { useLang } from "../i18n/LangContext";
 import { usePageHead } from "../hooks/usePageHead";
 
@@ -9,18 +9,39 @@ interface PlanRow {
   size: string;
   standard: string;
   aggressive: string;
+  /** Catalog plan ids (app src/config/plans.ts) for buy deep-links. */
+  standardId: string;
+  aggressiveId?: string;
 }
 
 const PLANS: PlanRow[] = [
   // forex-5k in the plan catalog is Standard-only — no 5K Aggressive SKU.
-  { size: "$5,000",   standard: "$39",    aggressive: "—"      },
-  { size: "$10,000",  standard: "$79",    aggressive: "$99"    },
-  { size: "$25,000",  standard: "$149",   aggressive: "$189"   },
-  { size: "$50,000",  standard: "$249",   aggressive: "$329"   },
-  { size: "$100,000", standard: "$349",   aggressive: "$449"   },
-  { size: "$200,000", standard: "$599",   aggressive: "$799"   },
-  { size: "$400,000", standard: "$999",   aggressive: "$1,299" },
+  { size: "$5,000",   standard: "$39",    aggressive: "—",      standardId: "forex-5k",       aggressiveId: undefined },
+  { size: "$10,000",  standard: "$79",    aggressive: "$99",    standardId: "forex-10k-std",  aggressiveId: "forex-10k-agg" },
+  { size: "$25,000",  standard: "$149",   aggressive: "$189",   standardId: "forex-25k-std",  aggressiveId: "forex-25k-agg" },
+  { size: "$50,000",  standard: "$249",   aggressive: "$329",   standardId: "forex-50k-std",  aggressiveId: "forex-50k-agg" },
+  { size: "$100,000", standard: "$349",   aggressive: "$449",   standardId: "forex-100k-std", aggressiveId: "forex-100k-agg" },
+  { size: "$200,000", standard: "$599",   aggressive: "$799",   standardId: "forex-200k-std", aggressiveId: "forex-200k-agg" },
+  { size: "$400,000", standard: "$999",   aggressive: "$1,299", standardId: "forex-400k-std", aggressiveId: "forex-400k-agg" },
 ];
+
+/* Buy deep-link under a price: lands on the app's plan builder with
+   this exact plan pre-selected (login first if needed). */
+const BuyLink = ({ planId, accent }: { planId: string; accent?: boolean }) => (
+  <a
+    href={appPlanUrl(planId)}
+    style={{
+      display: "inline-block", marginTop: "8px", padding: "7px 20px",
+      borderRadius: "8px", fontSize: "13px", fontWeight: 700,
+      letterSpacing: "0.02em", textDecoration: "none",
+      ...(accent
+        ? { background: "linear-gradient(135deg, #00D4AA, #00FFCC)", color: "#0F1117" }
+        : { border: "1px solid rgba(0,212,170,0.35)", color: "#00D4AA" }),
+    }}
+  >
+    {"Buy"}
+  </a>
+);
 
 /* ─── Futures subscription plans (mirror the product's futures plan data) ─── */
 interface FuturesPlan {
@@ -31,16 +52,18 @@ interface FuturesPlan {
   trailing: string;
   popular?: boolean;
   oneStep?: boolean;
+  /** Catalog plan id (app src/config/plans.ts) for the buy deep-link. */
+  planId: string;
 }
 
 const FUTURES_PLANS: FuturesPlan[] = [
-  { size: "$25,000",  price: "$67",  step1: "$1,500 (6%)", step2: "$750 (3%)",   trailing: "$1,250" },
-  { size: "$50,000",  price: "$149", step1: "$3,000 (6%)", step2: "$1,500 (3%)", trailing: "$2,500", popular: true },
-  { size: "$100,000", price: "$249", step1: "$6,000 (6%)", step2: "$3,000 (3%)", trailing: "$5,000" },
-  { size: "$150,000", price: "$327", step1: "$9,000 (6%)", step2: "$4,500 (3%)", trailing: "$7,500" },
+  { size: "$25,000",  price: "$67",  step1: "$1,500 (6%)", step2: "$750 (3%)",   trailing: "$1,250", planId: "futures-25k" },
+  { size: "$50,000",  price: "$149", step1: "$3,000 (6%)", step2: "$1,500 (3%)", trailing: "$2,500", popular: true, planId: "futures-50k" },
+  { size: "$100,000", price: "$249", step1: "$6,000 (6%)", step2: "$3,000 (3%)", trailing: "$5,000", planId: "futures-100k" },
+  { size: "$150,000", price: "$327", step1: "$9,000 (6%)", step2: "$4,500 (3%)", trailing: "$7,500", planId: "futures-150k" },
   // futures-50k-1step: TRUE 1-step — single 8% target, no Step 2,
   // otherwise the standard futures rules.
-  { size: "$50,000", price: "$199", step1: "$4,000 (8%)", step2: "", trailing: "$2,500", oneStep: true },
+  { size: "$50,000", price: "$199", step1: "$4,000 (8%)", step2: "", trailing: "$2,500", oneStep: true, planId: "futures-50k-1step" },
 ];
 
 /* ─── Primitives ─── */
@@ -185,6 +208,7 @@ export default function PricingPage() {
                 <div style={{ fontSize: "11px", color: "#4A5268", marginTop: "2px" }}>
                   {"one-time fee"}
                 </div>
+                <BuyLink planId={row.standardId} />
               </div>
 
               {/* Aggressive */}
@@ -195,6 +219,7 @@ export default function PricingPage() {
                 <div style={{ fontSize: "11px", color: "#3A6858", marginTop: "2px" }}>
                   {row.aggressive === "—" ? ("Standard only") : ("one-time fee")}
                 </div>
+                {row.aggressiveId && <BuyLink planId={row.aggressiveId} accent />}
               </div>
             </div>
           ))}
@@ -385,7 +410,7 @@ export default function PricingPage() {
                     ))}
                   </div>
                   <a
-                    href={TRIAL_SIGNUP_URL}
+                    href={appPlanUrl(plan.planId)}
                     style={{
                       marginTop: "auto",
                       display: "block", textAlign: "center" as const, padding: "14px 24px",

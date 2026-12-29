@@ -1,6 +1,17 @@
 import { useState } from "react";
 import { useLang } from "../i18n/LangContext";
-import { TRIAL_SIGNUP_URL } from "../lib/links";
+import { appPlanUrl } from "../lib/links";
+
+/** Catalog plan ids per size/tier (app src/config/plans.ts). */
+const PLAN_IDS: Record<string, { standard: string; aggressive?: string }> = {
+  "$5,000":   { standard: "forex-5k" },
+  "$10,000":  { standard: "forex-10k-std",  aggressive: "forex-10k-agg" },
+  "$25,000":  { standard: "forex-25k-std",  aggressive: "forex-25k-agg" },
+  "$50,000":  { standard: "forex-50k-std",  aggressive: "forex-50k-agg" },
+  "$100,000": { standard: "forex-100k-std", aggressive: "forex-100k-agg" },
+  "$200,000": { standard: "forex-200k-std", aggressive: "forex-200k-agg" },
+  "$400,000": { standard: "forex-400k-std", aggressive: "forex-400k-agg" },
+};
 
 const accountSizes = ["$5,000", "$10,000", "$25,000", "$50,000", "$100,000", "$200,000", "$400,000"];
 const prices: Record<string, { standard: number; aggressive?: number }> = {
@@ -158,7 +169,7 @@ export default function Challenges() {
 
               <button
                 className="w-full py-3.5 rounded-xl text-[15px] font-bold transition-all duration-200"
-                onClick={() => window.open(TRIAL_SIGNUP_URL, "_blank")}
+                onClick={() => window.open(appPlanUrl(PLAN_IDS[selectedSize][plan.id] ?? PLAN_IDS[selectedSize].standard), "_blank")}
                 style={plan.highlight
                   ? { background: "linear-gradient(135deg, #00D4AA, #00FFCC)", color: "#0F1117", boxShadow: "0 4px 20px rgba(0,212,170,0.25)" }
                   : { background: "transparent", border: "1px solid rgba(0,212,170,0.3)", color: "#00D4AA" }}

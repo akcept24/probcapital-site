@@ -122,8 +122,7 @@ export default function PricingPage() {
         </div>
 
         {/* ── US availability note (EN) ── */}
-        {!ru && (
-          <div style={{
+        <div style={{
             background: "rgba(0,140,255,0.05)", border: "1px solid rgba(0,140,255,0.22)",
             borderRadius: "14px", padding: "18px 24px", marginBottom: "36px",
             display: "flex", gap: "14px", alignItems: "flex-start",
@@ -132,8 +131,7 @@ export default function PricingPage() {
             <p style={{ color: "#B8C4DE", fontSize: "14px", lineHeight: 1.85, margin: 0, fontWeight: 600 }}>
               United States: Futures simulation subscription only, via Web Terminal. Not available in AR, DE, LA, MT, SC.
             </p>
-          </div>
-        )}
+        </div>
 
         {/* ── Plan labels ── */}
         <div style={{

@@ -1,6 +1,7 @@
 import { Suspense, lazy, useEffect } from "react";
 import { Route, Switch, Redirect, useLocation } from "wouter";
 import LiveChat from "./components/LiveChat";
+import CookieConsent from "./components/CookieConsent";
 import { Provider } from "./components/provider";
 import { LangProvider } from "./i18n/LangContext";
 
@@ -161,6 +162,10 @@ function App() {
         {/* Global support chat bubble — mounted once for every route so the
             contact page "Open Chat" button always has a listener. */}
         <LiveChat />
+
+        {/* Cookie consent — also the gate for analytics: OneDollarStats is
+            loaded only after the visitor accepts (see CookieConsent.tsx). */}
+        <CookieConsent />
       </LangProvider>
     </Provider>
   );

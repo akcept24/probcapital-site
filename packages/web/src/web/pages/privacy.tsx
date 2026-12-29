@@ -38,7 +38,7 @@ const sectionsEn = [
   },
   {
     title: "9. Cookies",
-    text: `We use cookies and similar technologies to operate and improve the Service. Strictly necessary cookies are required for the website to function and cannot be disabled. Analytical and performance cookies help us understand how users interact with the platform; these are only set with your consent where required by applicable law, and may be disabled at any time via your browser settings. We do not use third-party advertising or behavioural tracking cookies. For users in the EU/EEA/UK, we obtain consent before placing non-essential cookies.`,
+    text: `We use cookies and similar technologies to operate and improve the Service. Strictly necessary cookies are required for the website to function and cannot be disabled. Analytical and performance cookies help us understand how users interact with the platform; these are only set with your consent where required by applicable law, and may be disabled at any time via your browser settings. We do not use third-party advertising or behavioural tracking cookies. On this website, our analytics tool is not loaded at all until you click "Accept" in the cookie banner shown on your first visit; if you decline, no analytics is loaded and only strictly necessary storage is used.`,
   },
   {
     title: "10. Security",
@@ -55,6 +55,8 @@ const sectionsEn = [
   {
     title: "13. Third-Party Sub-Processors",
     text: `The following third-party service providers may process your personal data on our behalf under data processing agreements. This list may be updated as our service providers change.
+
+— OneDollarStats (website analytics): processes page-view data — pages visited, referrer and UTM parameters — only if you accept analytics in the cookie banner; it is not loaded before your consent, and you can withdraw consent at any time by clearing this site's data in your browser and declining the banner on your next visit.
 
 — Other providers (for example identity verification, cloud hosting and platform analytics vendors) process data only under written data processing agreements and only for the purposes described in this policy.
 

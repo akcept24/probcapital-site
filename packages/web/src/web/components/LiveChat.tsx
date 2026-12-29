@@ -8,7 +8,7 @@ export const OPEN_CHAT_EVENT = "probcapital:open-chat";
 
 const labels = {
   en: {
-    tooltip: "Live Support",
+    tooltip: "Support",
     close: "Close",
     title: "How can we help?",
     email: "Email us",

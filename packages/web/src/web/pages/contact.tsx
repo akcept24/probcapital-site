@@ -19,7 +19,7 @@ export default function ContactPage() {
   const openChat = () => window.dispatchEvent(new CustomEvent(OPEN_CHAT_EVENT));
 
   const channels = [
-    { icon: "💬", title: "Live Chat", desc: "For anything urgent, email or Telegram is faster — replies within 1–2 business days", action: "Open Chat", onClick: openChat },
+    { icon: "💬", title: "Support", desc: "Reach us by email or Telegram — replies within 1–2 business days", action: "Contact us", onClick: openChat },
     { icon: "📧", title: "Email", desc: "support@probcapital.com", action: "Send Email", href: "mailto:support@probcapital.com" },
     { icon: "📱", title: "Telegram", desc: "@probcapital_support_bot", action: "Message on Telegram", href: "https://t.me/probcapital_support_bot" },
   ];

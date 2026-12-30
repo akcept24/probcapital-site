@@ -7,7 +7,7 @@ export default function PayoutsPage() {
   const { lang, tr } = useLang();
   usePageHead({
     title: "ProbCapital Performance Rewards — How Rewards Work",
-    description: "How ProbCapital performance rewards work: up to 90% splits, $50 minimum, processed within 24–48 hours after approval.",
+    description: "How ProbCapital performance rewards work: up to 90% splits, $50 minimum, manual review of every request, paid by USDT or Wise.",
     path: "/payouts",
     lang,
   });
@@ -16,7 +16,7 @@ export default function PayoutsPage() {
     { n: "01", title: "Open Dashboard", desc: "Log in at app.probcapital.com and go to the Finance section." },
     { n: "02", title: "Select Amount", desc: "Enter the reward amount. Minimum is $50. Maximum is your full accumulated simulated profit share." },
     { n: "03", title: "Choose Method", desc: "USDT (TRC-20 or ERC-20) or Wise, to a wallet or account registered in your name." },
-    { n: "04", title: "Receive Reward", desc: "Processed within 24–48 hours after approval." },
+    { n: "04", title: "Receive Reward", desc: "Once approved, the transfer is sent by the method you selected." },
   ];
 
   const splits = [
@@ -101,9 +101,9 @@ export default function PayoutsPage() {
         <h2 style={{ fontSize: "20px", fontWeight: 700, marginBottom: "20px" }}>{"Reward Payment Methods"}</h2>
         <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(200px,1fr))", gap: "12px" }}>
           {[
-            { icon: "₮", name: "USDT (TRC-20)", detail: "TRON network, wallet in your name", time: "24–48 hours after approval" },
-            { icon: "₮", name: "USDT (ERC-20)", detail: "Ethereum network, wallet in your name", time: "24–48 hours after approval" },
-            { icon: "🏦", name: "Wise", detail: "To an account in your name", time: "24–48 hours after approval" },
+            { icon: "₮", name: "USDT (TRC-20)", detail: "TRON network, wallet in your name", time: "Sent once approved" },
+            { icon: "₮", name: "USDT (ERC-20)", detail: "Ethereum network, wallet in your name", time: "Sent once approved" },
+            { icon: "🏦", name: "Wise", detail: "To an account in your name", time: "Sent once approved" },
           ].map((m) => (
             <div key={m.name} style={{ background: "#1A1D27", border: "1px solid rgba(255,255,255,0.07)", borderRadius: "16px", padding: "20px" }}>
               <div style={{ fontSize: "28px", marginBottom: "8px" }}>{m.icon}</div>
@@ -166,7 +166,7 @@ export default function PayoutsPage() {
             ⚠️ &nbsp;{"Important Reward Disclosure"}
           </div>
           <p style={{ color: "#C8BEA8", fontSize: "13.5px", lineHeight: 1.85, margin: 0 }}>
-            {"All performance rewards are discretionary payments made by Probcapital LLC from its own operating funds. They do not constitute investment returns, securities income, or any form of guaranteed earnings. Rewards are subject to successful completion of all required evaluation phases, KYC identity verification, compliance with all trading rules, and no outstanding account violations. Rewards may be subject to caps, minimum thresholds, review periods, and conditions set out in the Trading Rules and evaluation program agreement. ProbCapital reserves the right to conduct additional review before processing any reward request. Past evaluation performance does not guarantee future rewards."}
+            {"All performance rewards are payments made by Probcapital LLC from its own operating funds under the Payout Policy above. They do not constitute investment returns, securities income, or any form of guaranteed earnings. Rewards are subject to successful completion of all required evaluation phases, KYC identity verification, compliance with all trading rules, and no outstanding account violations. Reward requests are subject to the minimum amount and the review set out in the Payout Policy and the Trading Rules. ProbCapital may conduct additional review before processing any reward request. Past evaluation performance does not guarantee future rewards."}
           </p>
         </div>
       </div>

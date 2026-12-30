@@ -37,6 +37,7 @@ export default function Footer() {
       title: "Legal",
       items: [
         { label: "Terms of Service", href: "/terms" },
+        { label: "Funded Account Agreement", href: "/funded-agreement" },
         { label: "Privacy Policy", href: "/privacy" },
         { label: "Refund Policy", href: "/refund" },
         { label: "Risk Disclosure", href: "/risk" },
@@ -136,7 +137,7 @@ export default function Footer() {
           <strong style={{ color: "#B0B4C8", display: "block", marginBottom: "6px" }}>
             {"Simulated (Hypothetical) Performance Disclosure"}
           </strong>
-          {"All trading on ProbCapital takes place in a simulated environment. Hypothetical and simulated performance results have certain inherent limitations. Unlike the results shown in an actual performance record, simulated results do not represent actual trading. Because the trades have not actually been executed, the results may have under- or over-compensated for the impact, if any, of certain market factors, such as lack of liquidity. Simulated trading programs in general are also subject to the fact that they are designed with the benefit of hindsight. No representation is being made that any account will or is likely to achieve profits or losses similar to those shown. The trading is simulated; performance rewards, when approved under the reward rules, are discretionary payments by Probcapital LLC based on simulated results — they are not profits from live-market trading."}
+          {"All trading on ProbCapital takes place in a simulated environment. Hypothetical and simulated performance results have certain inherent limitations. Unlike the results shown in an actual performance record, simulated results do not represent actual trading. Because the trades have not actually been executed, the results may have under- or over-compensated for the impact, if any, of certain market factors, such as lack of liquidity. Simulated trading programs in general are also subject to the fact that they are designed with the benefit of hindsight. No representation is being made that any account will or is likely to achieve profits or losses similar to those shown. The trading is simulated; performance rewards, when approved under the Payout Policy, are payments by Probcapital LLC based on simulated results — they are not profits from live-market trading."}
         </div>
 
         {/* Testimonial disclaimer */}

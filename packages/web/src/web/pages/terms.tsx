@@ -159,19 +159,19 @@ export default function TermsPage() {
           <S title="6. How the Evaluation Works">
             <p>6.1. Each plan has published parameters — profit target(s), maximum loss limits (overall and, where applicable, daily), minimum trading days, and consistency requirements — set out on the Pricing page and in the Trading Rules. Those parameters are part of these Terms.</p>
             <p style={{ marginTop: "12px" }}>6.2. Breaching any loss limit ends the Evaluation immediately, regardless of the account's other results. Reaching a profit target does not by itself guarantee progression or any payment; results are reviewed for compliance with the Trading Rules before any decision is made.</p>
-            <p style={{ marginTop: "12px" }}>6.3. On successful completion of an Evaluation, you may be granted access to a Simulated Funded account. Progression to a Simulated Funded account is <strong style={{ color: "#E0E8FF" }}>not automatic</strong>: it is granted at the Company's sole discretion following the compliance review described in Section 6.2, and the Simulated Funded stage is governed by these Terms, the Trading Rules, and the Payout Policy. A Simulated Funded account remains a simulation under Section 2.2; the word "funded" in product names refers exclusively to the simulated environment and to the reward programme described in Section 7.</p>
+            <p style={{ marginTop: "12px" }}>6.3. On successful completion of an Evaluation, you may be granted access to a Simulated Funded account. Progression to a Simulated Funded account is <strong style={{ color: "#E0E8FF" }}>not automatic</strong>: it is granted at the Company's sole discretion following the compliance review described in Section 6.2, and the Simulated Funded stage is governed by the Funded Account Agreement — which you accept before the stage begins — together with these Terms, the Trading Rules, and the Payout Policy. A Simulated Funded account remains a simulation under Section 2.2; the word "funded" in product names refers exclusively to the simulated environment and to the reward programme described in Section 7.</p>
           </S>
 
           <S title="7. Performance Rewards">
             <p>7.1. Users whose simulated performance satisfies all applicable parameters may become eligible to request a <strong style={{ color: "#E0E8FF" }}>performance reward</strong> — a payment by the Company calculated by reference to simulated results, at the profit-share percentage published for the relevant plan (up to 90%).</p>
-            <p style={{ marginTop: "12px" }}>7.2. <strong style={{ color: "#E0E8FF" }}>Rewards are discretionary.</strong> A reward is not a salary, not trading profit, not a return on any deposit (no deposit exists), and not a contractual entitlement that arises automatically from simulated results. Each request is reviewed individually, and the Company may approve, reduce, defer, or decline a request where:</p>
+            <p style={{ marginTop: "12px" }}>7.2. <strong style={{ color: "#E0E8FF" }}>Rewards are governed by the Payout Policy.</strong> A reward is not a salary, not trading profit, and not a return on any deposit (no deposit exists). Simulated results alone do not entitle you to a payment: each request is reviewed individually under the Payout Policy, and the Company may approve, reduce, defer, or decline a request where:</p>
             <Ul items={[
               "any provision of these Terms or the Trading Rules has been breached, whether or not the breach was detected in real time;",
               "results were produced by prohibited strategies or by activity inconsistent with genuine, independent, risk-managed trading;",
               "identity, tax, or verification requirements are incomplete;",
               "a payment dispute or chargeback involving the User is open (see Section 11).",
             ]} />
-            <p style={{ marginTop: "12px" }}>7.3. Reward requests are processed only after completion of KYC under Section 4.6. The Company may set minimum reward amounts, payout schedules, and per-period caps, as published in the client area.</p>
+            <p style={{ marginTop: "12px" }}>7.3. Reward requests are processed only after completion of KYC under Section 4.6. The minimum reward amount, the request procedure, and the review of requests are set out in the Payout Policy.</p>
             <p style={{ marginTop: "12px" }}>7.4. You are solely responsible for any taxes arising from rewards you receive.</p>
           </S>
 

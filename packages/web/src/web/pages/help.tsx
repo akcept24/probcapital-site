@@ -26,7 +26,7 @@ const faqs = [
     category: "Rewards",
     
     items: [
-      { q: "How do I request a performance reward?",  a: "Log in to your dashboard, go to the Finance section, and request a performance reward with the amount and your payment details. Approved reward requests are processed within 24–48 hours.",  },
+      { q: "How do I request a performance reward?",  a: "Log in to your dashboard, go to the Finance section, and request a performance reward with the amount and your payment details. Every request is reviewed by our team, and approved rewards are sent by the method you selected.",  },
       { q: "What reward payment methods are available?",  a: "Approved performance-based rewards are sent in USDT (TRC-20 or ERC-20) or via Wise, to a wallet or account registered in your name. All rewards require completed KYC verification.",  },
       { q: "How is performance-based compensation calculated?",  a: "Performance-based compensation is paid by Probcapital LLC from its own operating funds based on your Evaluation Process metrics. The applicable rate depends on your selected evaluation plan.",  },
     ],

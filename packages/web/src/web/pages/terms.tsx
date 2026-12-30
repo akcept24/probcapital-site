@@ -79,7 +79,7 @@ export default function TermsPage() {
             {"Terms & Conditions"}
           </h1>
           <p style={{ color: "#606880", fontSize: "13px", lineHeight: 1.7 }}>
-            {"Last updated: December 28, 2026 · Probcapital LLC · Delaware, USA · File #10541343"}
+            {"Last updated: December 30, 2026 · Probcapital LLC · Delaware, USA · File #10541343"}
           </p>
         </div>
 
@@ -130,7 +130,7 @@ export default function TermsPage() {
               "performance analytics, dashboards, and educational materials supporting the evaluation process.",
             ]} />
             <p style={{ marginTop: "12px" }}>2.2. <strong style={{ color: "#E0E8FF" }}>Everything on the platform is simulated.</strong> Every account — evaluation accounts and "Simulated Funded" accounts alike — is a software simulation. No orders are routed to any exchange or live market on your behalf, no real instruments are bought or sold, and no real capital is allocated to you or traded by you.</p>
-            <p style={{ marginTop: "12px" }}>2.3. Account sizes shown on the website (for example "$100K") are <strong style={{ color: "#E0E8FF" }}>nominal simulated balances</strong> used solely to measure simulated performance. They are not deposits, not funds held for you, and not an extension of credit.</p>
+            <p style={{ marginTop: "12px" }}>2.3. Account sizes shown on the website (for example "$100K") are <strong style={{ color: "#E0E8FF" }}>nominal simulated balances</strong> used solely to measure simulated performance. They are not deposits, not funds held for you, and not an extension of credit. The balances are <strong style={{ color: "#E0E8FF" }}>fictitious</strong>: they are bookkeeping figures inside the simulation, you acquire no right, title, or claim to them, and you are not entitled to withdraw or be paid the balance of any simulated account, except through the performance-reward programme described in Section 7.</p>
           </S>
 
           <S title="3. What the Company Is Not">
@@ -143,7 +143,7 @@ export default function TermsPage() {
             <p>4.1. You must be at least 18 years old (or the age of majority in your jurisdiction, if higher) and legally capable of entering into this agreement.</p>
             <p style={{ marginTop: "12px" }}>4.2. One person — one account. Registering multiple accounts, or registering on behalf of another person, is prohibited.</p>
             <p style={{ marginTop: "12px" }}>4.3. You must not be a resident of, or located in, any jurisdiction subject to comprehensive sanctions administered by the United States (OFAC), the European Union, or the United Nations, and you must not appear on any applicable sanctions list.</p>
-            <p style={{ marginTop: "12px" }}>4.4. <strong style={{ color: "#E0E8FF" }}>United States residents.</strong> For users located in the United States, the Service is offered <strong style={{ color: "#E0E8FF" }}>only</strong> in the form of the Futures simulation subscription, delivered through the Company's web-based terminal. The FX Challenge products are not offered to U.S. residents. The Service is not offered at all to residents of Arkansas, Delaware, Louisiana, Montana, or South Carolina.</p>
+            <p style={{ marginTop: "12px" }}>4.4. <strong style={{ color: "#E0E8FF" }}>United States residents.</strong> For users located in the United States, the Service is offered <strong style={{ color: "#E0E8FF" }}>only</strong> in the form of the Futures simulation subscription, delivered through the Company's web-based terminal. The FX Challenge products are not offered to U.S. residents.</p>
             <p style={{ marginTop: "12px" }}>4.5. You are responsible for confirming that your use of the Service is lawful in your jurisdiction of residence.</p>
             <p style={{ marginTop: "12px" }}>4.6. Before any performance reward can be paid, you must complete identity verification (KYC) and provide a completed IRS Form W-9 (U.S. persons) or Form W-8BEN (non-U.S. persons), as applicable. The name on your verification documents must match the name on your payout method.</p>
           </S>
@@ -159,7 +159,7 @@ export default function TermsPage() {
           <S title="6. How the Evaluation Works">
             <p>6.1. Each plan has published parameters — profit target(s), maximum loss limits (overall and, where applicable, daily), minimum trading days, and consistency requirements — set out on the Pricing page and in the Trading Rules. Those parameters are part of these Terms.</p>
             <p style={{ marginTop: "12px" }}>6.2. Breaching any loss limit ends the Evaluation immediately, regardless of the account's other results. Reaching a profit target does not by itself guarantee progression or any payment; results are reviewed for compliance with the Trading Rules before any decision is made.</p>
-            <p style={{ marginTop: "12px" }}>6.3. On successful completion of an Evaluation, you may be granted access to a Simulated Funded account. A Simulated Funded account remains a simulation under Section 2.2; the word "funded" in product names refers exclusively to the simulated environment and to the reward programme described in Section 7.</p>
+            <p style={{ marginTop: "12px" }}>6.3. On successful completion of an Evaluation, you may be granted access to a Simulated Funded account. Progression to a Simulated Funded account is <strong style={{ color: "#E0E8FF" }}>not automatic</strong>: it is granted at the Company's sole discretion following the compliance review described in Section 6.2, and the Simulated Funded stage is governed by these Terms, the Trading Rules, and the Payout Policy. A Simulated Funded account remains a simulation under Section 2.2; the word "funded" in product names refers exclusively to the simulated environment and to the reward programme described in Section 7.</p>
           </S>
 
           <S title="7. Performance Rewards">
@@ -217,6 +217,7 @@ export default function TermsPage() {
             <p>13.1. The Service is provided "as is" and "as available", without warranties of any kind, express or implied, including fitness for a particular purpose and uninterrupted operation.</p>
             <p style={{ marginTop: "12px" }}>13.2. Simulated performance is not indicative of real-market results. Hypothetical and simulated performance results have inherent limitations, as described in the Risk Disclosure.</p>
             <p style={{ marginTop: "12px" }}>13.3. To the maximum extent permitted by law, the Company's aggregate liability arising from or relating to the Service is limited to the fees you paid to the Company in the three months preceding the event giving rise to the claim. The Company is not liable for indirect, incidental, or consequential damages, or for lost profits or lost opportunities.</p>
+            <p style={{ marginTop: "12px" }}>13.4. <strong style={{ color: "#E0E8FF" }}>Simulated performance (CFTC Rule 4.41).</strong> <strong style={{ color: "#E0E8FF" }}>CFTC RULE 4.41 — HYPOTHETICAL OR SIMULATED PERFORMANCE RESULTS HAVE CERTAIN LIMITATIONS. UNLIKE AN ACTUAL PERFORMANCE RECORD, SIMULATED RESULTS DO NOT REPRESENT ACTUAL TRADING. ALSO, SINCE THE TRADES HAVE NOT BEEN EXECUTED, THE RESULTS MAY HAVE UNDER-OR-OVER COMPENSATED FOR THE IMPACT, IF ANY, OF CERTAIN MARKET FACTORS, SUCH AS LACK OF LIQUIDITY. SIMULATED TRADING PROGRAMS IN GENERAL ARE ALSO SUBJECT TO THE FACT THAT THEY ARE DESIGNED WITH THE BENEFIT OF HINDSIGHT. NO REPRESENTATION IS BEING MADE THAT ANY ACCOUNT WILL OR IS LIKELY TO ACHIEVE PROFIT OR LOSSES SIMILAR TO THOSE SHOWN.</strong></p>
           </S>
 
           <S title="14. Amendments">
@@ -243,7 +244,7 @@ export default function TermsPage() {
           background: "rgba(255,255,255,0.02)", border: "1px solid rgba(255,255,255,0.06)",
           fontSize: "13px", color: "#4A5268", lineHeight: 1.7,
         }}>
-          {"These Terms are available in English and Russian. In the event of any discrepancy, the English language version shall prevail. Effective date: December 28, 2026. Last amended: December 28, 2026."}
+          {"These Terms are available in English and Russian. In the event of any discrepancy, the English language version shall prevail. Effective date: December 28, 2026. Last amended: December 30, 2026."}
 
           <div style={{ display: "flex", flexWrap: "wrap", gap: "6px", marginTop: "12px" }}>
             <span>{"Related documents:"}</span>

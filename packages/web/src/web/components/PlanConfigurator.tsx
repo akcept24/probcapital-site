@@ -2,7 +2,7 @@ import { useMemo, useState } from "react";
 import { Info, Undo2 } from "lucide-react";
 import {
   PLAN_MODELS,
-  SPLIT_OPTIONS,
+  splitOptionsFor,
   finalPrice,
   savings,
   formatUsd,
@@ -34,8 +34,6 @@ const TIP = {
     "The number of days on which you need to place at least one trade before the phase can be passed. It proves the result was not a single lucky day.",
   minDaysNone:
     "No minimum — pass as fast as your trading allows.",
-  split:
-    "Your share of an approved performance reward. At an 80% split, a $1,000 reward pays you $800.",
   reward:
     "A discretionary payment by Probcapital LLC from its own operating funds, based on your simulated results. Rewards are not profits from live-market trading.",
   leverage:
@@ -61,7 +59,7 @@ function rulesFor(modelId: PlanModelId, plan: PlanOption, split: number): RuleRo
     label: "Performance Split",
     value: `${split}%`,
     good: true,
-    tip: TIP.split,
+    tip: `Your share of an approved performance reward. At a ${split}% split, a $1,000 reward pays you $${split * 10}.`,
   };
   const rewardRow: RuleRow = { label: "Rewards", value: "On demand", good: true, tip: TIP.reward };
 
@@ -200,7 +198,9 @@ export default function PlanConfigurator({ home = false }: { home?: boolean }) {
     () => model.plans.find((p) => p.planId === planId) ?? model.plans[0],
     [model, planId],
   );
-  const split = SPLIT_OPTIONS[splitIdx];
+  const splitOptions = splitOptionsFor(model);
+  const activeSplitIdx = Math.min(splitIdx, splitOptions.length - 1);
+  const split = splitOptions[activeSplitIdx];
   const total = finalPrice(plan, split);
   const save = savings(plan, split);
   const rules = rulesFor(model.id, plan, split.split);
@@ -210,6 +210,7 @@ export default function PlanConfigurator({ home = false }: { home?: boolean }) {
     const next = PLAN_MODELS.find((m) => m.id === id) ?? PLAN_MODELS[0];
     setModelId(id);
     setPlanId(next.plans[Math.min(2, next.plans.length - 1)].planId);
+    setSplitIdx(0);
   };
 
   const inner = (
@@ -363,8 +364,8 @@ export default function PlanConfigurator({ home = false }: { home?: boolean }) {
         Your share of performance rewards
       </div>
       <div style={{ display: "flex", flexWrap: "wrap", gap: "10px", marginBottom: "28px" }}>
-        {SPLIT_OPTIONS.map((s, i) => {
-          const active = i === splitIdx;
+        {splitOptions.map((s, i) => {
+          const active = i === activeSplitIdx;
           return (
             <button
               key={s.split}

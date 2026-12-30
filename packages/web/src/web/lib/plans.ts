@@ -8,6 +8,11 @@
  *
  * Sale prices are the live catalog prices and do not change in this wave.
  * Anchors were set by the owner decision of 2026-12-29.
+ *
+ * Paid split (owner decision 2026-12-29, variant 2): no plan is ever
+ * downgraded — each model's base is its native split from the app catalog
+ * (FX Standard 80%, FX Aggressive 90%, Futures 90%), and paid steps only
+ * go up, at +10% on the fee per +10 p.p. of split.
  */
 
 export type PlanModelId = "fx-standard" | "fx-aggressive" | "futures";
@@ -24,22 +29,39 @@ export interface PlanOption {
 
 export interface SplitOption {
   split: number;
-  /** Price multiplier vs the base (80% split) sale price. */
+  /** Price multiplier vs the plan's native-split sale price. */
   multiplier: number;
   label: string;
 }
 
-/** Paid profit-split ladder: 80% included, 90% +10%, 100% +20%. */
-export const SPLIT_OPTIONS: SplitOption[] = [
-  { split: 80, multiplier: 1, label: "80%" },
-  { split: 90, multiplier: 1.1, label: "90%" },
-  { split: 100, multiplier: 1.2, label: "100%" },
-];
+/** Top of the paid split ladder — no plan sells above a 100% split. */
+export const MAX_SPLIT = 100;
+
+/**
+ * Paid profit-split options for a model, derived from its native split.
+ * The native split is always included at the base price; each +10 p.p.
+ * step above it costs +10% on the fee.
+ *   FX Standard (native 80): 80 included / 90 +10% / 100 +20%
+ *   FX Aggressive, Futures (native 90): 90 included / 100 +10%
+ */
+export function splitOptionsFor(model: PlanModel): SplitOption[] {
+  const options: SplitOption[] = [];
+  for (let split = model.nativeSplit; split <= MAX_SPLIT; split += 10) {
+    options.push({
+      split,
+      multiplier: 1 + (split - model.nativeSplit) / 100,
+      label: `${split}%`,
+    });
+  }
+  return options;
+}
 
 export interface PlanModel {
   id: PlanModelId;
   label: string;
   tagline: string;
+  /** Native profit split from the app catalog — the included base split. */
+  nativeSplit: number;
   plans: PlanOption[];
 }
 
@@ -48,6 +70,7 @@ export const PLAN_MODELS: PlanModel[] = [
     id: "fx-standard",
     label: "FX Standard",
     tagline: "Two phases, steady rules — the classic evaluation.",
+    nativeSplit: 80,
     plans: [
       { planId: "forex-5k", sizeLabel: "$5,000", salePrice: 39, listPrice: 65 },
       { planId: "forex-10k-std", sizeLabel: "$10,000", salePrice: 79, listPrice: 129 },
@@ -62,6 +85,7 @@ export const PLAN_MODELS: PlanModel[] = [
     id: "fx-aggressive",
     label: "FX Aggressive",
     tagline: "Wider drawdown room and no minimum trading days.",
+    nativeSplit: 90,
     plans: [
       { planId: "forex-10k-agg", sizeLabel: "$10,000", salePrice: 99, listPrice: 165 },
       { planId: "forex-25k-agg", sizeLabel: "$25,000", salePrice: 189, listPrice: 315 },
@@ -75,6 +99,7 @@ export const PLAN_MODELS: PlanModel[] = [
     id: "futures",
     label: "Futures",
     tagline: "CME futures simulation with an end-of-day trailing threshold.",
+    nativeSplit: 90,
     plans: [
       { planId: "futures-25k", sizeLabel: "$25,000", salePrice: 67, listPrice: 112 },
       { planId: "futures-50k", sizeLabel: "$50,000", salePrice: 149, listPrice: 249 },

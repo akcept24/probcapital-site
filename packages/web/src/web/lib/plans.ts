@@ -9,6 +9,13 @@
  * Sale prices are the live catalog prices and do not change in this wave.
  * Anchors were set by the owner decision of 2026-12-29.
  *
+ * Futures repricing wave (owner decision 2026-12-30, after the
+ * futures pricing study): 100K base $249 → $299 (anchor $499),
+ * 150K base $327 → $399 (anchor $665), and a dated New Year Sale
+ * promo on the 50K — $99 from 2026-12-30 through 2027-01-15 on top
+ * of the unchanged $149 base (anchor $249). 25K and the 1-Step are
+ * unchanged.
+ *
  * Paid split (owner decision 2026-12-29, variant 2): no plan is ever
  * downgraded — each model's base is its native split from the app catalog
  * (FX Standard 80%, FX Aggressive 90%, Futures 90%), and paid steps only
@@ -23,8 +30,55 @@ export interface PlanOption {
   sizeLabel: string;
   /** Short variant tag shown next to the size (e.g. "1-Step" futures). */
   variant?: string;
+  /** Base sale price — mirrors the app catalog base. */
   salePrice: number;
   listPrice: number;
+  /**
+   * Dated promo (mirrors the app catalog's Plan.promo): inside the
+   * window the effective sale price is promoPrice; outside, salePrice.
+   * The window is evaluated client-side by calendar date (UTC), so
+   * the storefront reverts to the base price on its own the day
+   * after promoEndsOn — no redeploy needed.
+   */
+  promoPrice?: number;
+  promoStartsOn?: string;
+  promoEndsOn?: string;
+  promoLabel?: string;
+}
+
+/** Is the plan's dated promo live on the given date (UTC, inclusive)? */
+export function isPromoActive(plan: PlanOption, now: Date = new Date()): boolean {
+  if (plan.promoPrice == null || !plan.promoEndsOn) return false;
+  const today = now.toISOString().slice(0, 10);
+  if (plan.promoStartsOn && today < plan.promoStartsOn) return false;
+  return today <= plan.promoEndsOn;
+}
+
+/** The price the storefront charges/displays right now (promo-aware). */
+export function effectiveSalePrice(plan: PlanOption, now: Date = new Date()): number {
+  return isPromoActive(plan, now) ? plan.promoPrice! : plan.salePrice;
+}
+
+/** Promo state of a catalog plan by id (null when the plan has none). */
+export function planPromo(planId: string, now: Date = new Date()): {
+  active: boolean;
+  price: number;
+  endsOn: string;
+  label: string;
+} | null {
+  for (const model of PLAN_MODELS) {
+    const plan = model.plans.find((p) => p.planId === planId);
+    if (plan) {
+      if (plan.promoPrice == null || !plan.promoEndsOn) return null;
+      return {
+        active: isPromoActive(plan, now),
+        price: plan.promoPrice,
+        endsOn: plan.promoEndsOn,
+        label: plan.promoLabel ?? "Sale",
+      };
+    }
+  }
+  return null;
 }
 
 export interface SplitOption {
@@ -102,9 +156,17 @@ export const PLAN_MODELS: PlanModel[] = [
     nativeSplit: 90,
     plans: [
       { planId: "futures-25k", sizeLabel: "$25,000", salePrice: 67, listPrice: 112 },
-      { planId: "futures-50k", sizeLabel: "$50,000", salePrice: 149, listPrice: 249 },
-      { planId: "futures-100k", sizeLabel: "$100,000", salePrice: 249, listPrice: 419 },
-      { planId: "futures-150k", sizeLabel: "$150,000", salePrice: 327, listPrice: 545 },
+      // New Year Sale (owner decision 2026-12-30): $99 from
+      // 2026-12-30 through 2027-01-15 on top of the $149 base —
+      // mirrors the app catalog promo; anchor stays $249.
+      {
+        planId: "futures-50k", sizeLabel: "$50,000", salePrice: 149, listPrice: 249,
+        promoPrice: 99, promoStartsOn: "2026-12-30", promoEndsOn: "2027-01-15", promoLabel: "New Year Sale",
+      },
+      // Repricing 2026-12-30: 100K $249 → $299 (anchor $499),
+      // 150K $327 → $399 (anchor $665) — mirrors the app catalog.
+      { planId: "futures-100k", sizeLabel: "$100,000", salePrice: 299, listPrice: 499 },
+      { planId: "futures-150k", sizeLabel: "$150,000", salePrice: 399, listPrice: 665 },
       { planId: "futures-50k-1step", sizeLabel: "$50,000", variant: "1-Step", salePrice: 199, listPrice: 329 },
     ],
   },
@@ -112,7 +174,7 @@ export const PLAN_MODELS: PlanModel[] = [
 
 /** Final price for a plan at a chosen split (whole dollars, as displayed). */
 export function finalPrice(plan: PlanOption, split: SplitOption): number {
-  return Math.round(plan.salePrice * split.multiplier);
+  return Math.round(effectiveSalePrice(plan) * split.multiplier);
 }
 
 /** Savings vs the list-price anchor at the final (split-adjusted) price. */

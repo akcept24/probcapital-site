@@ -1,9 +1,12 @@
 import { useState } from "react";
 import { useLang } from "../i18n/LangContext";
 import { TRIAL_SIGNUP_URL } from "../lib/links";
+import { planPromo } from "../lib/plans";
 
 interface FuturesPlanOption {
   key: string;
+  /** App catalog plan id (promo lookup in lib/plans). */
+  planId: string;
   size: string;
   oneStep?: boolean;
   price: number;
@@ -12,14 +15,17 @@ interface FuturesPlanOption {
   trailing: string;
 }
 
+// Prices mirror the app catalog (2026-12-30 repricing: 100K $299,
+// 150K $399; the 50K base stays $149 with a dated $99 New Year Sale
+// promo resolved from lib/plans).
 const futuresPlans: FuturesPlanOption[] = [
-  { key: "25k",       size: "$25,000",  price: 67,  step1: "$1,500 (6%)", step2: "$750 (3%)",   trailing: "$1,250" },
-  { key: "50k",       size: "$50,000",  price: 149, step1: "$3,000 (6%)", step2: "$1,500 (3%)", trailing: "$2,500" },
-  { key: "100k",      size: "$100,000", price: 249, step1: "$6,000 (6%)", step2: "$3,000 (3%)", trailing: "$5,000" },
-  { key: "150k",      size: "$150,000", price: 327, step1: "$9,000 (6%)", step2: "$4,500 (3%)", trailing: "$7,500" },
+  { key: "25k",       planId: "futures-25k",       size: "$25,000",  price: 67,  step1: "$1,500 (6%)", step2: "$750 (3%)",   trailing: "$1,250" },
+  { key: "50k",       planId: "futures-50k",       size: "$50,000",  price: 149, step1: "$3,000 (6%)", step2: "$1,500 (3%)", trailing: "$2,500" },
+  { key: "100k",      planId: "futures-100k",      size: "$100,000", price: 299, step1: "$6,000 (6%)", step2: "$3,000 (3%)", trailing: "$5,000" },
+  { key: "150k",      planId: "futures-150k",      size: "$150,000", price: 399, step1: "$9,000 (6%)", step2: "$4,500 (3%)", trailing: "$7,500" },
   // futures-50k-1step in the plan catalog: TRUE 1-step — a single 8%
   // target, no Step 2; every other futures rule is unchanged.
-  { key: "50k-1step", size: "$50,000",  oneStep: true, price: 199, step1: "$4,000 (8%)", step2: null, trailing: "$2,500" },
+  { key: "50k-1step", planId: "futures-50k-1step", size: "$50,000",  oneStep: true, price: 199, step1: "$4,000 (8%)", step2: null, trailing: "$2,500" },
 ];
 const POPULAR_KEY = "50k";
 
@@ -29,6 +35,11 @@ export default function FuturesPlans({ hideHeader = false }: { hideHeader?: bool
 
   const data = futuresPlans.find((plan) => plan.key === selectedKey) ?? futuresPlans[1];
   const isPopular = selectedKey === POPULAR_KEY;
+  // Dated promo (futures-50k New Year Sale): while the window is
+  // live the card shows the promo price with the base struck through
+  // in the note; after the window it reverts to the base on its own.
+  const promo = planPromo(data.planId);
+  const displayPrice = promo?.active ? promo.price : data.price;
 
   const rules = [
     { label: tr.fut_step1,    value: data.step1,            good: true },
@@ -101,10 +112,15 @@ export default function FuturesPlans({ hideHeader = false }: { hideHeader?: bool
                   fontSize: "52px", letterSpacing: "-0.03em", lineHeight: 1,
                   background: "linear-gradient(135deg, #00D4AA, #00FFCC)", WebkitBackgroundClip: "text", WebkitTextFillColor: "transparent",
                 }}>
-                  ${data.price}
+                  ${displayPrice}
                 </span>
                 <span className="text-[#555A72] text-[14px] mb-2">{tr.fut_per_month}</span>
               </div>
+              {promo?.active && (
+                <div className="text-[12px] font-semibold mt-1.5" style={{ color: "#00D4AA" }}>
+                  {promo.label} — ${promo.price} until January 15 · regular ${data.price}
+                </div>
+              )}
               <div className="text-[12px] text-[#22C55E] font-medium mt-1.5 flex items-center gap-1">
                 <span>↩</span> {tr.fut_feat_rebate}
               </div>

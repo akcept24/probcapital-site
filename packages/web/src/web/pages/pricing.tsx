@@ -1,6 +1,7 @@
 import Navbar from "../components/Navbar";
 import Footer from "../components/Footer";
 import PlanConfigurator from "../components/PlanConfigurator";
+import CostComparison from "../components/CostComparison";
 import MoneyFaq from "../components/MoneyFaq";
 import { FREE_TRIAL_URL } from "../lib/links";
 import { useLang } from "../i18n/LangContext";
@@ -113,6 +114,9 @@ export default function PricingPage() {
             {"The full evaluation fee is credited back as part of your first approved performance reward. This means your first reward includes your earned profit split plus an amount equal to the fee you paid. Conditions: all program rules must be met and KYC verification must be completed."}
           </p>
         </div>
+
+        {/* ── Full-cost comparison (50K futures, listed prices) ── */}
+        <CostComparison />
 
         {/* ── Spreads ── */}
         <div style={{ marginTop: "72px" }}>

@@ -6,6 +6,8 @@ import {
   finalPrice,
   savings,
   formatUsd,
+  effectiveSalePrice,
+  isPromoActive,
   type PlanModelId,
   type PlanOption,
 } from "../lib/plans";
@@ -270,7 +272,7 @@ export default function PlanConfigurator({ home = false }: { home?: boolean }) {
         }}
       >
         <div style={{ fontSize: "14px", fontWeight: 800, color: "#F0F2FF", letterSpacing: "0.01em" }}>
-          New Year Sale — up to {Math.max(...PLAN_MODELS.flatMap((m) => m.plans.map((p) => Math.round((1 - p.salePrice / p.listPrice) * 100))))}% off every plan
+          New Year Sale — up to {Math.max(...PLAN_MODELS.flatMap((m) => m.plans.map((p) => Math.round((1 - effectiveSalePrice(p) / p.listPrice) * 100))))}% off every plan
         </div>
         <div style={{ fontSize: "12px", color: "#00D4AA", fontWeight: 700 }}>
           Ends January 15 · applied automatically — no code needed
@@ -466,6 +468,12 @@ export default function PlanConfigurator({ home = false }: { home?: boolean }) {
             >
               {formatUsd(total)}
             </div>
+            {isPromoActive(plan) && (
+              <div style={{ fontSize: "12px", color: "#00D4AA", fontWeight: 700, marginBottom: "4px" }}>
+                {plan.promoLabel} — {formatUsd(effectiveSalePrice(plan))} until January 15
+                {" · "}regular {formatUsd(plan.salePrice)}
+              </div>
+            )}
             <div style={{ fontSize: "12px", color: "#555A72" }}>
               one-time fee
               {split.multiplier > 1 &&

@@ -1,7 +1,6 @@
 import { Suspense, lazy, useEffect } from "react";
 import { Route, Switch, Redirect, useLocation } from "wouter";
 import LiveChat from "./components/LiveChat";
-import CookieConsent from "./components/CookieConsent";
 import { Provider } from "./components/provider";
 import { LangProvider } from "./i18n/LangContext";
 
@@ -14,6 +13,7 @@ const ContactPage = lazy(() => import("./pages/contact"));
 const RulesPage = lazy(() => import("./pages/rules"));
 const PayoutsPage = lazy(() => import("./pages/payouts"));
 const TermsPage = lazy(() => import("./pages/terms"));
+const FundedAgreementPage = lazy(() => import("./pages/funded-agreement"));
 const PrivacyPage = lazy(() => import("./pages/privacy"));
 const RiskPage = lazy(() => import("./pages/risk"));
 const AmlPage = lazy(() => import("./pages/aml"));
@@ -97,6 +97,7 @@ function PrefetchRoutes() {
       () => import("./pages/blog"),
       () => import("./pages/blog-article"),
       () => import("./pages/terms"),
+      () => import("./pages/funded-agreement"),
       () => import("./pages/privacy"),
       () => import("./pages/risk"),
       () => import("./pages/aml"),
@@ -133,6 +134,7 @@ function App() {
             <Route path="/rules" component={RulesPage} />
             <Route path="/payouts" component={PayoutsPage} />
             <Route path="/terms" component={TermsPage} />
+            <Route path="/funded-agreement" component={FundedAgreementPage} />
             <Route path="/privacy" component={PrivacyPage} />
             <Route path="/risk" component={RiskPage} />
             <Route path="/aml" component={AmlPage} />
@@ -162,10 +164,6 @@ function App() {
         {/* Global support chat bubble — mounted once for every route so the
             contact page "Open Chat" button always has a listener. */}
         <LiveChat />
-
-        {/* Cookie consent — also the gate for analytics: OneDollarStats is
-            loaded only after the visitor accepts (see CookieConsent.tsx). */}
-        <CookieConsent />
       </LangProvider>
     </Provider>
   );

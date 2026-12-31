@@ -21,7 +21,7 @@ export const t = {
     hero_bullets_1: "✓ Evaluation fee rebate with your first approved performance reward",
     hero_bullets_2: "✓ Simulated Funded account review within 24 hours after passing",
     hero_bullets_3: "✓ 1 free re-take on Aggressive plans",
-    hero_trust_1: "Rewards paid 24–48 hours after approval",
+    hero_trust_1: "Rewards reviewed by our team, paid after approval",
     hero_trust_2: "No hidden fees",
     hero_trust_3: "Email & Telegram support",
     hero_trust_4: "ProbTrader terminal",
@@ -38,7 +38,7 @@ export const t = {
     stats_traders: "Simulated Funded Traders",
     stats_split: "Max Profit Split",
     stats_funding: "Max Funding",
-    stats_payout_time: "Reward After Approval",
+    stats_payout_time: "Minimum Reward Request",
     stats_rating: "Trustpilot Rating",
 
     // How It Works
@@ -228,7 +228,7 @@ export const t = {
     pop_1: "Profit split of up to 90%.",
     pop_2: "Performance rewards are requested from your trader dashboard.",
     pop_3: "Every reward request passes a compliance review and KYC identity verification before payment.",
-    pop_4: "All rewards are discretionary and are paid by Probcapital LLC from its own operating funds.",
+    pop_4: "All rewards are governed by the Payout Policy below and are paid by Probcapital LLC from its own operating funds.",
     pop_5: "Futures program: the monthly fee you paid is rebated once, with your first approved reward.",
 
     // Features
@@ -239,7 +239,7 @@ export const t = {
     feat_1_title: "ProbTrader Web Terminal",
     feat_1_desc: "Trade on our in-house ProbTrader web terminal with access to 50+ instruments including Forex, Metals, and Indices within our simulation environment.",
     feat_2_title: "Fast Performance Rewards",
-    feat_2_desc: "Request performance-based compensation and receive it within 24–48 hours after approval, in USDT (TRC-20/ERC-20) or via Wise.",
+    feat_2_desc: "Request performance-based compensation and, once it is approved, receive it by your chosen method — USDT (TRC-20/ERC-20) or Wise.",
     feat_3_title: "Scaling Program",
     feat_3_desc: "Grow your Simulated Funded account up to $2,000,000. Each +10% of net profit earns a +25% increase after review.",
     feat_4_title: "Expert Support",
@@ -264,7 +264,7 @@ export const t = {
       },
       {
         q: "How fast do I get paid?",
-        a: "Approved performance compensation requests are processed within 24–48 hours after approval. Rewards are sent in USDT (TRC-20 or ERC-20) or via Wise. All rewards require completed KYC verification.",
+        a: "Every performance compensation request is reviewed by our team. Approved rewards are sent in USDT (TRC-20 or ERC-20) or via Wise. All rewards require completed KYC verification.",
       },
       {
         q: "Can I use EAs and copy trading?",

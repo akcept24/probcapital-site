@@ -142,7 +142,7 @@ We don't micromanage your strategy. If it performs within the risk limits, trade
 
 - **Rewards from company funds** — performance rewards are paid by Probcapital LLC from its own funds under published terms
 - **Simulated accounts** — every account is a simulated trading environment
-- **24–48 hours after approval** — standard reward processing time
+- **Manual review of every request** — approved rewards are sent by the method you selected (USDT or Wise)
 
 ### Reward Methods
 

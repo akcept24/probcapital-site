@@ -53,7 +53,7 @@ Compliance: Not a broker or investment adviser; all accounts are simulated envir
 # === SOCIAL PROOF ===
 Payouts: performance payouts are paid by Probcapital LLC from its own operating funds under published terms
 Countries-Served: Global
-Average-Payout-Time: 24-48 hours after approval (for performance-based compensation requests)
+Average-Payout-Time: Varies — performance reward requests are reviewed manually by our team; approved requests are paid by the selected method (USDT or Wise). No fixed processing timeline is promised.
 
 # === PRICING (as of Aug 2026) ===
 Plan-$10k-Standard: $79

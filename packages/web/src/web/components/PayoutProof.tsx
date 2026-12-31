@@ -11,7 +11,7 @@ const labels = {
       { n: "01", t: "Pass the Evaluation", d: "Reach the profit target inside the drawdown rules — 10% target, 10% max drawdown, 5% daily loss on Standard." },
       { n: "02", t: "Request in the Dashboard", d: "One request in your account: the amount and a payment method registered in your name." },
       { n: "03", t: "Compliance Check", d: "Rule compliance and KYC identity verification — the same checks described in the Terms, no surprises after the fact." },
-      { n: "04", t: "Receive Your Reward", d: "Reward requests anytime on every plan, processed within 24–48 hours after approval. Your evaluation fee rebate lands with your first approved reward." },
+      { n: "04", t: "Receive Your Reward", d: "Reward requests anytime on every plan; each request is reviewed by our team, and approved rewards are sent by your chosen method. Your evaluation fee rebate lands with your first approved reward." },
     ],
     stripBig: "Up to 90%",
     stripText: "of your performance is yours — the split depends on your plan and is fixed before you start",

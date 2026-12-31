@@ -18,7 +18,7 @@ const labels = {
     sub: "No trader screenshots and no invented totals. Just the reward terms of the program — published here and in the Terms before you pay a cent.",
     stat1: "90%", label1: "Max Performance Split",
     stat2: "$400K", label2: "Max Simulated Capital",
-    stat3: "24–48h", label3: "Reward After Approval",
+    stat3: "$50", label3: "Minimum Reward Request",
     stat4: "15%", label4: "Max Affiliate Commission",
   },
   
